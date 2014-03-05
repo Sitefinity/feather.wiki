@@ -1,1 +1,1 @@
-Welcome to the feather wiki!
+[Setup instructions](https://github.com/Sitefinity/feather/wiki/Setup-instructions)
