@@ -6,12 +6,12 @@ For example if you create an HTML file with the following content:
 `<div class="sf_colsOut sf_2cols_1_25">`
     `<div class="sf_colsIn sf_2cols_1in_25">`
             
-    </div>
-</div>
-<div class="sf_colsOut sf_2cols_2_75">
-    <div class="sf_colsIn sf_2cols_2in_75">
+    `</div>`
+`</div>`
+`<div class="sf_colsOut sf_2cols_2_75">`
+    `<div class="sf_colsIn sf_2cols_2in_75">`
         
-    </div>
+    `</div>`
 `</div>`
 The classes in this sample are usually include by default in Sitefinity by its current theme.
 
