@@ -1,4 +1,4 @@
-Two ways of basing a page template on a layout file exists:
+Two ways of basing a page template on a layout file exist:
 ## Explicit layout file selection.
 New button was introduced inside the Template selector dialog which allows the user to choose external layout file found inside the project folder. Files can be of all types used by the View engines available in Sitefinity. 
 ## Layout files found by convention.
