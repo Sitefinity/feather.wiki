@@ -6,21 +6,19 @@ Templates can be based on layout by convention. The only thing that a user must 
 ## Structure of the layout file.
 ### The layout file must contain well-formed html which includes:
 * Using directive for the Telerik.Sitefinity.frontend.Mvc.Helpers namespace.
-* A head tag with runat=”server” attribute. (the automatically addition of the runat=”server” attribute is under construction)
-* A form tag with runat=”server” inside the body tag wrapping the entire content. (the automatically addition of the wrapper form tag is under construction)
-* One content place holder which is done by using a helper method @Html.SfPlaceHolder(). The helper method accepts a name of the place holder as an optional parameter.
+* Document type tag: <!DOCTYPE html>
+* Head tag.
+* Body tag. 
+* One content place holder inside the body tag which is done by using a helper method @Html.SfPlaceHolder(). The helper method accepts a name of the place holder as an optional parameter.
 
 ## Example for a simple base layout file using the Razor syntax. 
-`@using Telerik.Sitefinity.Frontend.Mvc.Helpers
-<!DOCTYPE html>
-  <html xmlns="http://www.w3.org/1999/xhtml">
-    <head runat="server">
-      <title></title>
-    </head>
-    <body>
-      <form runat="server" >
-        @Html.SfPlaceHolder()
-      </form>
-    </body>
-</html>
-`
+    @using Telerik.Sitefinity.Frontend.Mvc.Helpers
+    <!DOCTYPE html>
+      <html xmlns="http://www.w3.org/1999/xhtml">
+        <head>
+          <title></title>
+        </head>
+        <body>
+          @Html.SfPlaceHolder()
+        </body>
+    </html>
