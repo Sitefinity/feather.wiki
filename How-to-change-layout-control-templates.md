@@ -2,7 +2,7 @@ The templates of the layout controls that are in the new "HTML Layouts" section 
 `~/LayoutControlTemplates`
 
 For example if you create an HTML file with the following content:
-
+```HTML
     <h1>My Custom HTML Layout</h1>
     <div class="sf_colsOut sf_2cols_1_25">
         <div class="sf_colsIn sf_2cols_1in_25">
@@ -14,7 +14,7 @@ For example if you create an HTML file with the following content:
         
         </div>
     </div>
-
+```
 The classes in this sample are usually include by default in Sitefinity by its current theme.
 
 And save it as
