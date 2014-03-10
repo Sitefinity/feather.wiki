@@ -10,6 +10,11 @@
 3. Put the following markup inside _SystemConfig.config_:
 ```xml
 <systemServices>
-    <add title="Telerik.Sitefinity.Frontend" description="Telerik.Sitefinity.Frontend" moduleId="00000000-0000-0000-0000-000000000000" type="Telerik.Sitefinity.Frontend.Service.SitefinityService, Telerik.Sitefinity.Frontend" startupType="OnApplicationStart" name="Telerik.Sitefinity.Frontend" />
+    <add title="Telerik.Sitefinity.Frontend" 
+         description="Telerik.Sitefinity.Frontend" 
+         moduleId="00000000-0000-0000-0000-000000000000"   
+         type="Telerik.Sitefinity.Frontend.Service.SitefinityService, Telerik.Sitefinity.Frontend" 
+         startupType="OnApplicationStart" 
+         name="Telerik.Sitefinity.Frontend" />
 </systemServices>
 ```
