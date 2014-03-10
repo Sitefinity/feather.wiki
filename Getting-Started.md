@@ -8,6 +8,8 @@
 2. Install a _Telerik.Sitefinity.Frontend_ nuget package. Note that version of the nuget package should be the same as the version of Sitefinity. For instance you can type the following command in the Package Manager Console:
 `Install-Package -Source FeatherPackages -Id Telerik.Sitefinity.Frontend -Version 7.0.5524.0`
 3. Put the following markup inside _SystemConfig.config_:
-`<systemServices>
+```xml
+<systemServices>
     <add title="Telerik.Sitefinity.Frontend" description="Telerik.Sitefinity.Frontend" moduleId="00000000-0000-0000-0000-000000000000" type="Telerik.Sitefinity.Frontend.Service.SitefinityService, Telerik.Sitefinity.Frontend" startupType="OnApplicationStart" name="Telerik.Sitefinity.Frontend" />
-</systemServices>`
+</systemServices>
+```
