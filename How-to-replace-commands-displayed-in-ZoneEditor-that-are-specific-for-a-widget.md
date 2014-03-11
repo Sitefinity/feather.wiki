@@ -7,16 +7,19 @@ In order to add some of the default commands the following records should be ins
 
 * For delete:
 
-`Commands.Add(new WidgetMenuItem() { Text = Res.Get<Labels>("Delete", Res.CurrentBackendCulture), CommandName = "beforedelete", CssClass = "sfDeleteItm" });`
+```HTML
+Commands.Add(new WidgetMenuItem() { Text = Res.Get<Labels>("Delete", Res.CurrentBackendCulture), CommandName = "beforedelete", CssClass = "sfDeleteItm" });
+```
 
 * For duplicate:
-
-`Commands.Add(new WidgetMenuItem() { Text = Res.Get<Labels>("Duplicate", Res.CurrentBackendCulture), CommandName = "duplicate", CssClass = "sfDuplicateItm" });`
-
+```HTML
+`Commands.Add(new WidgetMenuItem() { Text = Res.Get<Labels>("Duplicate", Res.CurrentBackendCulture), CommandName = "duplicate", CssClass = "sfDuplicateItm" });
+```
 * For permissions:
-
-`Commands.Add(new WidgetMenuItem() { Text = Res.Get<Labels>("Permissions", Res.CurrentBackendCulture), CommandName = "permissions", CssClass = "sfPermItm" });`
-
+```HTML
+Commands.Add(new WidgetMenuItem() { Text = Res.Get<Labels>("Permissions", Res.CurrentBackendCulture), CommandName = "permissions", CssClass = "sfPermItm" });
+```
 To specify custom command pointing to Mvc action the CommandName property should be left empty and instead the ActionUrl should be specified:
-
-`Commands.Add(new WidgetMenuItem() { Text = "Share", ActionUrl = shareActionLink, NeedsModal = true });`
+```HTML
+Commands.Add(new WidgetMenuItem() { Text = "Share", ActionUrl = shareActionLink, NeedsModal = true });
+```
