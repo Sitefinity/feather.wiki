@@ -2,6 +2,7 @@ The default widget designers use Bootstrap window. You can have a different UI c
 
 In the Views folder of your widget put a file named Master.Designer.cshtml. Here is how the template would look with a Kendo Window:
 
+```HTML
     <div id="kendoWindow">
         <h1>Hello!</h1>
     </div>
@@ -25,6 +26,7 @@ In the Views folder of your widget put a file named Master.Designer.cshtml. Here
             window.center().open();
         });
     </script>
+```
 
 A script in the Zone Editor will get the content of the designer (including the script) and then put it inside the body of the page when "Edit" is clicked. It is important to trigger "modalDialogClosed" so that the script that added the markup can know it can delete it.
 
