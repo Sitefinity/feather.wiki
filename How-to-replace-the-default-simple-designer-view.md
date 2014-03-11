@@ -15,12 +15,13 @@ And set it to embedded resource. This view will be automatically resolved by the
 
 * Add the new module as dependency for the “designer” module
 
-```HTML
-var designerModule = angular.module('designer', ['masterDesigner', 'advancedDesignerModule', 'newSimpleDesignerModule', 'controlPropertyServices', 'ngRoute']);
+```javascript
+var requiredModules = ['masterDesigner', 'advancedDesignerModule', 'newSimpleDesignerModule', 'controlPropertyServices', 'ngRoute'];
+var designerModule = angular.module('designer', requiredModules);
 ```
 
 * Change the controller that will be invoked on a route change with the new controller:
-```HTML
+```javascript
         designerModule.config(function ($routeProvider) {
             $routeProvider
                 //the route points to a MVC controller action that returns a proper view
@@ -36,7 +37,7 @@ var designerModule = angular.module('designer', ['masterDesigner', 'advancedDesi
         });
 ```
 * Create your own module 'newsimpleDesignerModule'. Please have in mind that it you can use the default PropertyDataService that we provide in order to automatically reuse the save of the properties when user edit them and click Save. For this purpose the new module could look like this:
-```HTML
+```javascript
         var newSimpleDesignerModule = angular.module('newSimpleDesignerModule', ['controlPropertyServices']); 
 
         newSimpleDesignerModule.controller('NewSimpleDesignerModuleCtrl', ['$scope', 'PropertyDataService',
