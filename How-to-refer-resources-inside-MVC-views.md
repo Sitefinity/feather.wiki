@@ -1,12 +1,20 @@
 A new helper method for MVC views was introduced: Url.WidgetContent. It is similar to Url.Content, resolves URLs.
 
 For the following cases it will have the same output as Url.Content:
-`<script src='@Url.WidgetContent("~/Mvc/Scripts/Angular/angular-route.js")'></script>`
-`<script src='@Url.WidgetContent("/Mvc/Scripts/Angular/angular-route.js")'></script>`
-`<script src='@Url.WidgetContent("http://www.sitefinity.com")'></script>`
+```HTML
+<script src='@Url.WidgetContent("~/Mvc/Scripts/Angular/angular-route.js")'></script>
+```
+```HTML
+<script src='@Url.WidgetContent("/Mvc/Scripts/Angular/angular-route.js")'></script>
+```
+```HTML
+<script src='@Url.WidgetContent("http://www.sitefinity.com")'></script>
+```
 
 Use Url.WidgetContent to refer widget resources by not having "~/" or "/" in the beginning of the URL.
-`<script src='@Url.WidgetContent("Mvc/Scripts/Angular/angular-route.js")'></script>`
+```HTML
+<script src='@Url.WidgetContent("Mvc/Scripts/Angular/angular-route.js")'></script>
+```
 
 Referencing resources with this method will enable the application to try and get the resource first from root application path and then from the current widget's assembly as embedded resource.
 
