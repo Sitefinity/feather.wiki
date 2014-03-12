@@ -7,19 +7,35 @@ In order to add some of the default commands the following records should be ins
 
 * For delete:
 
-```HTML
-Commands.Add(new WidgetMenuItem() { Text = Res.Get<Labels>("Delete", Res.CurrentBackendCulture), CommandName = "beforedelete", CssClass = "sfDeleteItm" });
+```CSharp
+Commands.Add(new WidgetMenuItem() { 
+    Text = Res.Get<Labels>("Delete", Res.CurrentBackendCulture), 
+    CommandName = "beforedelete", 
+    CssClass = "sfDeleteItm" 
+});
 ```
 
 * For duplicate:
-```HTML
-`Commands.Add(new WidgetMenuItem() { Text = Res.Get<Labels>("Duplicate", Res.CurrentBackendCulture), CommandName = "duplicate", CssClass = "sfDuplicateItm" });
+```CSharp
+Commands.Add(new WidgetMenuItem() { 
+    Text = Res.Get<Labels>("Duplicate", Res.CurrentBackendCulture), 
+    CommandName = "duplicate", 
+    CssClass = "sfDuplicateItm" 
+});
 ```
 * For permissions:
-```HTML
-Commands.Add(new WidgetMenuItem() { Text = Res.Get<Labels>("Permissions", Res.CurrentBackendCulture), CommandName = "permissions", CssClass = "sfPermItm" });
+```CSharp
+Commands.Add(new WidgetMenuItem() {
+    Text = Res.Get<Labels>("Permissions", Res.CurrentBackendCulture), 
+    CommandName = "permissions", 
+    CssClass = "sfPermItm" 
+});
 ```
 To specify custom command pointing to Mvc action the CommandName property should be left empty and instead the ActionUrl should be specified:
-```HTML
-Commands.Add(new WidgetMenuItem() { Text = "Share", ActionUrl = shareActionLink, NeedsModal = true });
+```CSharp
+Commands.Add(new WidgetMenuItem() { 
+    Text = "Share", 
+    ActionUrl = shareActionLink, 
+    NeedsModal = true 
+});
 ```
