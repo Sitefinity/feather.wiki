@@ -1,4 +1,5 @@
 * [Getting Started] (https://github.com/Sitefinity/feather/wiki/Getting-Started)
+* ## How to...##
 * [How to change MVC widget templates] (https://github.com/Sitefinity/feather/wiki/How-to-change-MVC-widget-templates)
 * [How to replace the default simple designer view] (https://github.com/Sitefinity/feather/wiki/How-to-replace-the-default-simple-designer-view)
 * [How to refer resources inside MVC views] (https://github.com/Sitefinity/feather/wiki/How-to-refer-resources-inside-MVC-views)
