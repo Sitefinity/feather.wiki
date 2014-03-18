@@ -8,6 +8,7 @@
 * [change layout control templates] (https://github.com/Sitefinity/feather/wiki/How-to-change-layout-control-templates)
 * [replace commands displayed in ZoneEditor that are specific for a widget] (https://github.com/Sitefinity/feather/wiki/How-to-replace-commands-displayed-in-ZoneEditor-that-are-specific-for-a-widget)
 * [use a custom client window for designers] (https://github.com/Sitefinity/feather/wiki/How-to-use-a-custom-client-window-for-designers)
+* [use resource from a package] (https://github.com/Sitefinity/feather/wiki/How-to-use-resource-from-a-package)
 
 > **Advanced topics**
 * [Page templates based on layout files explained] (https://github.com/Sitefinity/feather/wiki/Page-templates-based-on-layout-files-explained)
