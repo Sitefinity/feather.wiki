@@ -13,7 +13,7 @@
     <add title="Telerik.Sitefinity.Frontend" 
          description="Telerik.Sitefinity.Frontend" 
          moduleId="00000000-0000-0000-0000-000000000000"   
-         type="Telerik.Sitefinity.Frontend.Service.SitefinityService, Telerik.Sitefinity.Frontend" 
+         type="Telerik.Sitefinity.Frontend.FrontendService, Telerik.Sitefinity.Frontend" 
          startupType="OnApplicationStart" 
          name="Telerik.Sitefinity.Frontend" />
 </systemServices>
