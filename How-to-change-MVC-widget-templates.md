@@ -4,4 +4,4 @@ View templates are expected to be at `~/Mvc/Views/[Controller Name]/[View Name].
 
 For example if you want to change the template of the Content Block widget you should have a new template added here:
 `~/Mvc/Views/ContentBlock/Default.cshtml`
-It's "Default.cshtml" because the ContentBlockController renders a view names "Default".
+It's "Default.cshtml" because the ContentBlockController renders a view named "Default".
