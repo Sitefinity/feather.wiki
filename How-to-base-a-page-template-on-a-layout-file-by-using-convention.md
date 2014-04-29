@@ -1,6 +1,6 @@
 * Navigate to the ~/Mvc/Views/Layouts/ folder inside your project. If the Layouts folder does not exist you need to create it.
 * Create a new cshtml file with a name matching the name of the pure mvc page template you want to base on this layout file. For example if the page template name is mypagetemplate the name of the file will be mypagetemplate.cshtml
-* Open the cshtml file you just create and paste the following markup:
+* Open the cshtml file you just created and paste the following markup:
 
 ```HTML
 @using Telerik.Sitefinity.Frontend.Mvc.Helpers
