@@ -8,7 +8,8 @@ Add a custom nuget feed in VisualStudio:
 1. Create a blank Sitefinity installation using Sitefinity.exe 
 2. Install a _Telerik.Sitefinity.Frontend_ nuget package. Note that version of the nuget package should be the same as the version of Sitefinity. For instance you can type the following command in the Package Manager Console:
 `Install-Package -Source FeatherPackages -Id Telerik.Sitefinity.Frontend -Version 7.0.5621.0`
-3. Put the following markup inside _SystemConfig.config_:
+3. Open the AssemblyInfo.cs file inside the SitefinityWebApp project and add the following line at the bottom: `[assembly: ControllerContainer]`
+4. Put the following markup inside _SystemConfig.config_:
 ```xml
 <systemServices>
     <add title="Telerik.Sitefinity.Frontend" 
@@ -18,8 +19,4 @@ Add a custom nuget feed in VisualStudio:
          startupType="OnApplicationStart" 
          name="Telerik.Sitefinity.Frontend" />
 </systemServices>
-```
-4. Open the AssemblyInfo.cs file inside the SitefinityWebApp project and add the following line at the bottom:
-```C#
-[assembly: ControllerContainer]
 ```
