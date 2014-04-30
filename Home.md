@@ -16,4 +16,4 @@
 
 [Page templates based on layout files explained](https://github.com/Sitefinity/feather/wiki/Page-templates-based-on-layout-files-explained)
 
-[Virtual File Structure](https://github.com/Sitefinity/feather/wiki/Virtual-File-Structure)
+[VirtualFile structure explained](https://github.com/Sitefinity/feather/wiki/VirtualFile-structure-explained)
