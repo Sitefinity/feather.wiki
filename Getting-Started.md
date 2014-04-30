@@ -1,9 +1,8 @@
 The feather project is still under development and it is not for commercial usage. As a CTP release the project is in a state suitable only for testing purposes.
-
 ## Prerequisites
-Add a custom nuget feed in VisualStudio. Details: 
-1. In VS open Tools -> Options -> Package Manager -> Package Sources
-2. Add new package source: Name: FeatherPackages | Source: http://nuget.sitefinity.com/nuget
+Add a custom nuget feed in VisualStudio:
+* In VS open Tools -> Options -> Package Manager -> Package Sources
+* Add new package source: Name: FeatherPackages | Source: http://nuget.sitefinity.com/nuget
 
 ## Install Feather
 1. Create a blank Sitefinity installation using Sitefinity.exe 
