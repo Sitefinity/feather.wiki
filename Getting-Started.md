@@ -1,4 +1,7 @@
-The feather project is still under development and it is not for commercial usage. As a CTP release the project is in a state suitable only for testing purposes.
+Please note that the Feather project is still under development and it is not intended for commercial usage. The intention behind this version of the Feather projected are related to receiving feedback and creating the needed infrastructure changes for support of external UI frameworks. Please use it for reviewing and testing purposes only.
+
+Following you can read the steps required for installing the Feather project for a first time.
+
 ## Prerequisites
 Add a custom nuget feed in VisualStudio:
 * In VS open Tools -> Options -> Package Manager -> Package Sources
@@ -6,8 +9,8 @@ Add a custom nuget feed in VisualStudio:
 
 ## Install Feather
 1. Create a blank Sitefinity installation using Sitefinity.exe 
-2. Install a _Telerik.Sitefinity.Frontend_ nuget package. Note that version of the nuget package should be the same as the version of Sitefinity. For instance you can type the following command in the Package Manager Console:
-`Install-Package -Source FeatherPackages -Id Telerik.Sitefinity.Frontend -Version 7.0.5621.0`
+2. Install a _Telerik.Sitefinity.Frontend_ nuget package. For instance you can type the following command in the Package Manager Console:
+`Install-Package -Source FeatherPackages -Id Telerik.Sitefinity.Feather`
 3. Open the AssemblyInfo.cs file inside the SitefinityWebApp project and add the following line at the bottom: `[assembly: ControllerContainer]`
 4. Put the following markup inside _SystemConfig.config_:
 ```xml
