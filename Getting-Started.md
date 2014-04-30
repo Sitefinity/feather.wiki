@@ -29,19 +29,19 @@ Add a custom nuget feed in VisualStudio:
     <assemblyBinding xmlns="urn:schemas-microsoft-com:asm.v1">
       <dependentAssembly>
         <assemblyIdentity name="Telerik.Sitefinity" publicKeyToken="b28c218413bdf563" culture="neutral" />
-        <bindingRedirect oldVersion="0.0.0.0-7.0.5100.0" newVersion="7.0.****.0" />
+        <bindingRedirect oldVersion="7.0.5100.0" newVersion="7.0.****.*" />
       </dependentAssembly>
       <dependentAssembly>
         <assemblyIdentity name="Telerik.Sitefinity.Model" publicKeyToken="b28c218413bdf563" culture="neutral" />
-        <bindingRedirect oldVersion="0.0.0.0-7.0.5100.0" newVersion="7.0.****.0" />
+        <bindingRedirect oldVersion="7.0.5100.0" newVersion="7.0.****.*" />
       </dependentAssembly>
       <dependentAssembly>
         <assemblyIdentity name="Telerik.Sitefinity.Utilities" publicKeyToken="b28c218413bdf563" culture="neutral" />
-        <bindingRedirect oldVersion="0.0.0.0-7.0.5100.0" newVersion="7.0.****.0" />
+        <bindingRedirect oldVersion="7.0.5100.0" newVersion="7.0.****.*" />
       </dependentAssembly>
       <dependentAssembly>
         <assemblyIdentity name="Telerik.Sitefinity.Services.Events" publicKeyToken="b28c218413bdf563" culture="neutral" />
-        <bindingRedirect oldVersion="0.0.0.0-7.0.5100.0" newVersion="7.0.****.0" />
+        <bindingRedirect oldVersion="7.0.5100.0" newVersion="7.0.****.*" />
       </dependentAssembly>
     </assemblyBinding>
   </runtime>
