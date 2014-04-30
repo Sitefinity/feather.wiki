@@ -41,7 +41,7 @@ var designerModule = angular.module('designer', requiredModules);
                 });
         });
 ```
-* Create your own module 'newsimpleDesignerModule'. Please have in mind that it you can use the default PropertyDataService that we provide in order to automatically reuse the save of the properties when user edit them and click Save. For this purpose the new module could look like this:
+* Create your own module 'newSimpleDesignerModule'. Please have in mind that it you can use the default PropertyDataService that we provide in order to automatically reuse the save of the properties when user edit them and click Save. For this purpose the new module could look like this:
 ```javascript
         var newSimpleDesignerModule = angular.module('newSimpleDesignerModule', ['controlPropertyServices']); 
 
