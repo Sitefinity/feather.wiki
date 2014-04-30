@@ -4,7 +4,6 @@ Instructions how to install the Feather project are below.
 
 
 ## Prerequisites
-*
 
 Add a custom nuget feed in VisualStudio:
 * In VS open Tools -> Options -> Package Manager -> Package Sources
