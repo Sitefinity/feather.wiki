@@ -6,8 +6,13 @@ Inside the Master.Designer we load simple and advanced views which provide inter
 
 Let’s say you want to replace the default simple view.
 
-* Add new file named Simple.Designer.cshtml inside the following widget folder:
+* Add new file named Master.Designer.cshtml inside the following widget folder:
 [Widget assembly]/Mvc/Views/[widget name]/
+
+And set it to embedded resource. Copy in the content of the file ContentBlock/Mvc/Views/ContentBlock/Master.Designer.cshtml
+
+* Add new file named Simple.Designer.cshtml inside the following widget folder:
+/Mvc/Views/[widget name]/
 
 And set it to embedded resource. This view will be automatically resolved by the Master.Designer. For replacing the default Advanced view this file should be named “Advanced.Designer.cshtml”.
 
