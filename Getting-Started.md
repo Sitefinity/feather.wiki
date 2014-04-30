@@ -25,7 +25,7 @@ Add a custom nuget feed in VisualStudio:
          name="Telerik.Sitefinity.Frontend" />
 </systemServices>
 ```
-5. If after runing your wbesite you get errors related to difference int he version of Sitefinity that you use and the assemblies in the Feather project please add the following binding redirects in your web.config file (replace ****.* with your specific version):
+5. If after runing your website you get errors related to difference int he version of Sitefinity that you use and the assemblies in the Feather project please add the following binding redirects in your web.config file (replace ****.* with your specific version):
 ```
  <runtime>
     <assemblyBinding xmlns="urn:schemas-microsoft-com:asm.v1">
