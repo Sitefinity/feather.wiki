@@ -1,6 +1,6 @@
-Please note that the Feather project is still under development and it is not intended for commercial usage. The intention behind this version of the Feather projected are related to receiving feedback and creating the needed infrastructure changes for support of external UI frameworks. Please use it for reviewing and testing purposes only.
+Please, note that the Feather project is still under development and is not intended for commercial use. The intention behind this version is to receive feedback and create the needed infrastructure changes to support external UI frameworks. Please, use it for review and testing purposes only.
 
-Following you can read the steps required for installing the Feather project for a first time.
+Instructions how to install the Feather project are below.
 
 ## Prerequisites
 Add a custom nuget feed in VisualStudio:
