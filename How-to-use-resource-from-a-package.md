@@ -1,4 +1,4 @@
-Now you have the ability to group your resources in a separate packages and Sitefinity will automatically apply this packages over your templates based on their naming. A package can contains stylesheets, scripts, images, even whole layout templates.
+Now you have the ability to group your resources in a separate packages and Sitefinity will automatically apply these packages over your templates based on their naming. A package can contain stylesheets, scripts, images, even whole layout templates.
 
 A new folder structure is introduced in the web application to enable packaging of resources.
 ~/ResourcePackages/[Package Name]/
