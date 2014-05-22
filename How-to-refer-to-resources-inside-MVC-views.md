@@ -1,4 +1,4 @@
-A new helper method for MVC views was introduced: Url.WidgetContent. It is similar to Url.Content, resolves URLs.
+A new helper method for MVC views was introduced: Url.WidgetContent. It resolves URLs similar to the way that Url.Content resolves URLs.
 
 For the following cases it will have the same output as Url.Content:
 ```HTML
