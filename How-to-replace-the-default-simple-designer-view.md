@@ -1,8 +1,8 @@
-The default MVC widget designer is highly customizable and provide multiple extensibility points for replacing and modifying its components. The whole designer could be replaced for the specific widget, the modal dialog which opens it could be replaced, and even the advanced and simple edit view could be modified separately.
+The default MVC widget designer is highly customizable and provides multiple extensibility points for replacing and modifying it's components. The whole designer can be replaced for a specific widget, the modal dialog which opens it can be replaced, and even the advanced and simple edit view can be modified separately.
 
-Currently when try to edit the MVC widget a bootstrap modal dialog is opened. In this bootstrap dialog by default we display Master.Designer.cshtml template. It provides basic functionality needed for the designer - Save, Close buttons, property list and references to the controlPropertiesServices angular module which handles extracting and persisting of the widget properties.
+Currently when trying to edit the MVC widget a bootstrap modal dialog is opened. In this bootstrap dialog we display the Master.Designer.cshtml template by default. It provides basic functionality needed for the designer - Save, Close buttons, property list and references to the controlPropertiesServices angular module which handles extracting and persisting of the widget properties.
 
-Inside the Master.Designer we load simple and advanced views which provide interface for editing of the widget properties. Both of these views can be easily customized by following these steps:
+Inside the Master.Designer we load simple and advanced views which provide an interface for editing the widget properties. Both of these views can be easily customized by following these steps:
 
 Let’s say you want to replace the default simple view.
 
@@ -41,7 +41,7 @@ var designerModule = angular.module('designer', requiredModules);
                 });
         });
 ```
-* Create your own module 'newSimpleDesignerModule'. Please have in mind that it you can use the default PropertyDataService that we provide in order to automatically reuse the save of the properties when user edit them and click Save. For this purpose the new module could look like this:
+* Create your own module 'newSimpleDesignerModule'. Please have in mind that you can use the default PropertyDataService that we provide in order to automatically reuse the save of the properties when user edits them and clicks Save. For this purpose the new module could look like this:
 ```javascript
         var newSimpleDesignerModule = angular.module('newSimpleDesignerModule', ['controlPropertyServices']); 
 
