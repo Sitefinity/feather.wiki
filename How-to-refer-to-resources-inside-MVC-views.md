@@ -16,6 +16,6 @@ Use Url.WidgetContent to refer widget resources by not having "~/" or "/" in the
 <script src='@Url.WidgetContent("Mvc/Scripts/Angular/angular-route.js")'></script>
 ```
 
-Referencing resources with this method will enable the application to try and get the resource first from root application path and then from the current widget's assembly as embedded resource.
+Referencing resources with this method will enable the application to try and get the resource first from the root application path and then from the current widget's assembly as an embedded resource.
 
 When used inside a widget designer view the resource will be first requested as it was referred from the edited widget and if not found there then it will be requested from the designer's resources.
