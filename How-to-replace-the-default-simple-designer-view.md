@@ -2,7 +2,7 @@ The default MVC widget designer is highly customizable and provides multiple ext
 
 Currently when trying to edit the MVC widget a bootstrap modal dialog is opened. In this bootstrap dialog we display the Master.Designer.cshtml template by default. It provides basic functionality needed for the designer - Save, Close buttons, property list and references to the controlPropertiesServices angular module which handles extracting and persisting of the widget properties.
 
-Inside the Master.Designer we load simple and advanced views which provide an interface for editing the widget properties. Both of these views can be easily customized by following these steps:
+Inside the Master.Designer we load simple and advanced views that provide an interface for editing the widget properties. Both of these views can be easily customized by following these steps:
 
 Let’s say you want to replace the default simple view.
 
