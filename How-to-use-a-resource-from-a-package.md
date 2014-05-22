@@ -11,7 +11,7 @@ Example:
 You have a page template named `My Package.My Template`.
 A page based on this template has a widget on it that references a stylesheet like this:
 `<link rel="stylesheet" href='@Url.WidgetContent("Mvc/Styles/Css/sitefinity-theme.css")'>`
-(this is the way all default widget reference their resources).
+(this is the way all default widgets reference their resources).
 The site can have the following files:
 `~/Mvc/Styles/Css/sitefinity-theme.css`
 `~/ResourcePackages/My Template/Mvc/Styles/Css/sitefinity-theme.css`
