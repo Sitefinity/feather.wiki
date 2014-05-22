@@ -10,7 +10,7 @@ using Telerik.Sitefinity.Frontend.Mvc.Infrastructure.Controllers.Attributes;
 [assembly: ControllerContainer] 
 ```
 * Add a reference to the new class library in your application.
-* Create Mvc folder structure in the class library with following code:
+* Create an Mvc folder structure in the class library with the following code:
   *  In the Controllers folder
 
 ```CSharp
@@ -58,7 +58,7 @@ using Telerik.Sitefinity.Frontend.Mvc.Infrastructure.Controllers.Attributes;
 
 ```
  
-  *  In the Views folder create subfolder named "MessageWidget" and place the following code in the fiew named "Default":
+  *  In the Views folder create a subfolder named "MessageWidget" and place the following code in the fiew named "Default":
 
 ```CSharp
 
