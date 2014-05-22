@@ -58,7 +58,7 @@ using Telerik.Sitefinity.Frontend.Mvc.Infrastructure.Controllers.Attributes;
 
 ```
  
-  *  In the Views folder create a subfolder named "MessageWidget" and place the following code in the fiew named "Default":
+  *  In the Views folder create a subfolder named "MessageWidget" and place the following code in the view named "Default":
 
 ```CSharp
 
