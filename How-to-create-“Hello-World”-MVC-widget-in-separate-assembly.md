@@ -1,4 +1,4 @@
-Now you have the ability to create custom widgets in a separate asseblies. This could be achieved by executing the following steps:
+Now you have the ability to create custom widgets in a separate assembly. This can be achieved by executing the following steps:
 * Create new class library which will contain your new widget.
 * Reference the following assemblies in it
   *  System.Web
