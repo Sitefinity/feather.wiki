@@ -6,7 +6,7 @@
 
 [How to replace the default simple designer view](https://github.com/Sitefinity/feather/wiki/How-to-replace-the-default-simple-designer-view)
 
-[How to refer resources inside MVC views](https://github.com/Sitefinity/feather/wiki/How-to-refer-resources-inside-MVC-views)
+[How to refer resources inside MVC views](https://github.com/Sitefinity/feather/wiki/How-to-refer-to-resources-inside-MVC-views)
 
 [How to base a page template on a layout file by using convention](https://github.com/Sitefinity/feather/wiki/How-to-base-a-page-template-on-a-layout-file-by-using-convention)
 
