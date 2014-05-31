@@ -16,7 +16,7 @@
 
 [How to use a custom client window for designers](https://github.com/Sitefinity/feather/wiki/How-to-use-a-custom-client-window-for-designers)
 
-[How to use resource from a package] (https://github.com/Sitefinity/feather/wiki/How-to-use-resource-from-a-package)
+[How to use a resource from a package] (https://github.com/Sitefinity/feather/wiki/How-to-use-a-resource-from-a-package)
 
 [Page templates based on layout files explained](https://github.com/Sitefinity/feather/wiki/Page-templates-based-on-layout-files-explained)
 
