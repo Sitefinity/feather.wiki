@@ -6,6 +6,8 @@
 
 [How to create a designer view](https://github.com/Sitefinity/feather/wiki/How-to-create-a-designer-view)
 
+[How to extend the designer with additional client logic](https://github.com/Sitefinity/feather/wiki/How-to-extend-the-designer-with-additional-client-logic)
+
 [How to refer resources inside MVC views](https://github.com/Sitefinity/feather/wiki/How-to-refer-to-resources-inside-MVC-views)
 
 [How to base a page template on a layout file by using convention](https://github.com/Sitefinity/feather/wiki/How-to-base-a-page-template-on-a-layout-file-by-using-convention)
