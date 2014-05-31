@@ -4,7 +4,7 @@
 
 [How to create “Hello World” MVC widget in separate assembly](https://github.com/Sitefinity/feather/wiki/How-to-create-%E2%80%9CHello-World%E2%80%9D-MVC-widget-in-separate-assembly)
 
-[How to replace the default simple designer view](https://github.com/Sitefinity/feather/wiki/How-to-replace-the-default-simple-designer-view)
+[How to create a designer view](https://github.com/Sitefinity/feather/wiki/How-to-create-a-designer-view)
 
 [How to refer resources inside MVC views](https://github.com/Sitefinity/feather/wiki/How-to-refer-to-resources-inside-MVC-views)
 
