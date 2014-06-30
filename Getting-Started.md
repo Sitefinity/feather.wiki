@@ -1,7 +1,11 @@
-Please, note that the Feather project is still under development and is not intended for commercial use. The intention behind this version is to receive feedback and create the needed infrastructure changes to support external UI frameworks. Please, use it for review and testing purposes only. Also, please note that currently Feather supports only Sitefinity 7.0.5100.0
+Sitefinity Feather introduces a modern, convention-based, mobile-first UI framework for Telerik Sitefinity CMS. Feather provides easy, fast, and intuitive methods for developing UI components. 
 
+Please, note that the Feather project is still under development and is not intended for commercial use. The intention behind this version is to receive feedback and create the needed infrastructure changes to support external UI frameworks. Please, use it for review and testing purposes only. Also, please note that currently Feather supports officially only Sitefinity 7.0.5100.0
 Instructions how to install the Feather project are below.
 
+## Requirements
+
+* [Sitefinity requirements](http://www.sitefinity.com/resources/system-requirements)
 
 ## Prerequisites
 
@@ -9,12 +13,30 @@ Add a custom nuget feed in VisualStudio:
 * In VS open Tools -> Options -> Package Manager -> Package Sources
 * Add new package source: Name: FeatherPackages | Source: http://nuget.sitefinity.com/nuget
 
+Clear the NuGet cache files. To do this:
+* In Windows Explorer, open the %localappdata%\NuGet\Cache folder.
+* Select all files and delete them.
+
+
 ## Install Feather
-1. Create a blank Sitefinity installation using Sitefinity.exe 
-2. Install a _Telerik.Sitefinity.Frontend_ nuget package. For instance you can type the following command in the Package Manager Console:
-`Install-Package -Source FeatherPackages -Id Telerik.Sitefinity.Feather`
-3. Open the AssemblyInfo.cs file inside the SitefinityWebApp project and add the following line at the bottom: `[assembly: ControllerContainer]`
-4. Put the following markup inside _SystemConfig.config_:
+
+To use Feather, you must install the respective Feather project package from the [Sitefinity NuGet Repository](http://nuget.sitefinity.com/nuget). Next, you manually register the Feather module in your project’s assembly.
+
+1. In Sitefinity Project Manager create a blank Sitefinity project.
+2. Install the NuGet package of the Feather project. 
+   To do so, in Visual Studio navigate to _View » Other Windows » Package Manager Console_. Use the following
+command to install Feather in your Sitefinity project:
+
+  Install-Package Telerik.Sitefinity.Feather
+3. In Visual Studio, open your SitefinityWebApp project
+
+4. Expand the Properties node and open the AssemblyInfo.cs file.
+
+   Add the following line at the end of the file:
+
+  `[assembly: ControllerContainer]`
+
+5. In the  _SystemConfig.config_ file, add the following markup before the closing tag of _<systemConfig>_:
 ```xml
 <systemServices>
     <add title="Telerik.Sitefinity.Frontend" 
@@ -25,7 +47,16 @@ Add a custom nuget feed in VisualStudio:
          name="Telerik.Sitefinity.Frontend" />
 </systemServices>
 ```
-*If after running your website you get errors related to difference in the version of Sitefinity and the assemblies in the Feather project please add the following binding redirects in your web.config file (replace ****.* with your specific version):
+
+__NOTE__: If you are using different versions of Sitefinity and the Feather project assemblies, there is a possibility to get errors after running your website. For more information, see Troubleshooting Guide.
+
+## Troubleshooting Guide
+
+### Errors when using different versions of Sitefinity and Feather project assemblies
+
+In case Sitefinity version you are using is a newer than 7.0.5100 and it differs from the version of the Feather project assemblies, after running your website, you may get errors. To avoid this, you force your Sitefinity project to use the correct version of Sitefinity, that is, the newer version.
+To do this, open your web.config file and add the following binding redirects:
+
 ```
  <runtime>
     <assemblyBinding xmlns="urn:schemas-microsoft-com:asm.v1">
@@ -49,3 +80,6 @@ Add a custom nuget feed in VisualStudio:
   </runtime>
 
 ```
+Replace ****.* with the version of Sitefinity you are upgrading to.
+
+__NOTE__:  Avoid duplications of binding redirects.
