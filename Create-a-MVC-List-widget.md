@@ -210,7 +210,3 @@ Once you do that you are ready to specify the default view for the designer by a
 ~~~~~~
 <input type="hidden" id="defaultView" value=Settings: />
 ~~~~~~
-
-## Related resources
-https://github.com/Sitefinity/feather/wiki/How-to-create-%E2%80%9CHello-World%E2%80%9D-MVC-widget-in-separate-assembly 
-https://github.com/Sitefinity/feather/wiki/Getting-Started 
