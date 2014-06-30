@@ -5,18 +5,18 @@ Before you begin make sure you [have Feather installed](https://github.com/Sitef
 
 ### Installing the List widget
 1. Clone the [feather-samples](https://github.com/Sitefinity/feather-samples) repository.
-2. Build the ListWidget project. 
-3. Reference the ListWidget.dll from your Sitefinity’s web application.
+2. Build the **ListWidget** project. 
+3. Reference the **ListWidget.dll** from your Sitefinity’s web application.
 
 # Creating the List widget
 Project Feather makes it possible to have MVC widgets that are stored in separate assemblies so let’s create the MVC List in a separate assembly. In order to do that you need to perform the following actions:
-* Create a new class library named ListWidget.
-* Install the Telerik.Sitefinity.Frontend.Core NuGet package.
-* Modify the AssemblyInfo.cs of the ListWidget by adding the following snippet: 
+* Create a new class library named **ListWidget**.
+* Install the **Telerik.Sitefinity.Frontend.Core** NuGet package.
+* Modify the `AssemblyInfo.cs` of the **ListWidget** by adding the following snippet: 
 <pre lang="c#"><code>using Telerik.Sitefinity.Frontend.Mvc.Infrastructure.Controllers.Attributes;
 [assembly: ControllerContainer] </code></pre>
 * Create a **MVC** folder, **MVC/Views** folder, **MVC/Views/List** folder, **MVC/Controller** folder, **MVC/Controller/List** folder.
-* Create a new enumration named ListMode and add its implementation:
+* Create a new enumration named **ListMode** and add its implementation:
 
 <pre lang="c#"><code>
 public enum ListMode
