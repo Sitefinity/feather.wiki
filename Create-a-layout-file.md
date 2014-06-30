@@ -1,4 +1,4 @@
-Feather  provides the functionality to [use MVC layout files in Sitefinity page templates](https://github.com/Sitefinity/feather/wiki/How-to-start-using-layouts-by-just-adding-them-to-the-default-layouts-folder-or-to-the-layouts-folder-inside-a-package). To take advantage of this you have to create a file with specific structure in a specific folder. This article will help you get started with creating layout files that are usable by Feather.
+Feather  provides the functionality to [use MVC layout files in Sitefinity page templates](https://github.com/Sitefinity/feather/wiki/Page-templates-based-on-layout-files-with-Feather). To take advantage of this you have to create a file with specific structure in a specific folder. This article will help you get started with creating layout files that are usable by Feather.
 
 1. In Visual Studio, open your SitefinityWebApp project and click _MVC >> Views_.
 2. Create new folder and name it _Layouts_.
