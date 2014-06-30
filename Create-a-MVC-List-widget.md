@@ -4,9 +4,9 @@ This sample demonstrates how to create a simple MVC List widget based on the Fea
 Before you begin make sure you [have Feather installed](https://github.com/Sitefinity/feather/wiki/Getting-Started) in your project.
 
 ### Installing the List widget
-1. [Fork the List widget.](https://github.com/Sitefinity/feather-samples)  
-2. Build the widget. 
-3. Reference this widget from your Sitefinity’s web application.
+1. Clone the [feather-samples](https://github.com/Sitefinity/feather-samples) repository.
+2. Build the ListWidget project. 
+3. Reference the ListWidget.dll from your Sitefinity’s web application.
 
 # Creating the List widget
 Project Feather makes it possible to have MVC widgets that are stored in separate assemblies so let’s create the MVC List in a separate assembly. In order to do that you need to perform the following actions:
