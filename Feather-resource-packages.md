@@ -20,7 +20,7 @@ The WidgetContent helper will ensure that the second file will be retrieved and 
 
 Feather comes with an assortment of resource packages meant to easy your work by giving you the ability to base your project on the most popular front-end frameworks out of the box. By default once you install the Feather package, couple of resource packages are added to your project. For more information on installing Feather, see [Getting Started](https://github.com/Sitefinity/feather/wiki/Getting-Started).
 
-You can also use the packages by downloading them from the feather-packages repository. In this case you should copy the package folder and paste it in the SitefinityWebApp inside the ResourcePackages folder. Then restart the application and you are ready to use the selected package. 
+You can also use the packages by downloading them from the [feather-packages repository](https://github.com/Sitefinity/feather-packages). In this case you should copy the package folder and paste it in the _SitefinityWebApp_ inside the _ResourcePackages_ folder. Then restart the application and you are ready to use the selected package. 
 
 ## Bootstrap resource package
 
