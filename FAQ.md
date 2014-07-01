@@ -65,9 +65,8 @@ Unsurprisingly, about 90% of all customizations in Sitefinity are related to fro
 
 ### How to create custom widget with Feather?
 
-Apart from the built-in widgets Feather provides the capability to create your own custom widget. For more information, see [How to create Hello World MVC widget in separate assembly](https://github.com/Sitefinity/feather/wiki/How-to-create-%E2%80%9CHello-World%E2%80%9D-MVC-widget-in-separate-assembly).
+Apart from the built-in widgets Feather provides the capability to create your own custom widget. For more information, see [Create a “Hello World” MVC widget in a separate assembly](https://github.com/Sitefinity/feather/wiki/Create-a-%E2%80%9CHello-World%E2%80%9D-MVC-widget-in-a-separate-assembly).
 
 ### What are the Feather packages and how to use them?
 
 Feather provides the ability to base your design on one of the most popular Css/Front-end frameworks like Bootstrap, Foundation, SemanticUI, etc. This is achieved by the introduction of resource packages. For more information, see [Feather resource packages](https://github.com/Sitefinity/feather/wiki/Feather-resource-packages).
-
