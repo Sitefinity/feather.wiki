@@ -8,7 +8,9 @@ Feather  provides the functionality to [use MVC layout files in Sitefinity page 
 
    __NOTE__: The file extension of the layout file depends on the type of view engine you are using. For example, when using Razor view engine, you need to have a _.cshtml_ layout file extension. 
 
-   __NOTE__: Replace all special characters in the file name with an underscore “_”.Open the layout file you just created and paste the following markup:
+   __NOTE__: Replace all special characters in the file name with an underscore “_”.
+
+Open the layout file you just created and paste the following markup:
 
 ```HTML
 @using Telerik.Sitefinity.Frontend.Mvc.Helpers
