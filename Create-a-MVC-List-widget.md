@@ -69,7 +69,7 @@ Last but not least you should add `ControllerToolboxItem `attribute to the `List
 ## Creating Views
 At this phase you only need to create an Index view as this is the only view that is used by the `ListController`. In order to do that you should create a new Razor view named Index and to place it in the **MVC/Views/List** folder. Here is a possible implementation of the newly created Index view:
 <pre lang="c#"><code>
-<div class="sfContentBlock">
+&lt;div class="sfContentBlock"&gt;
     @{
         string openingTag;
         string closingTag;
@@ -77,37 +77,37 @@ At this phase you only need to create an Index view as this is the only view tha
         
         if (@ViewBag.ListType == ListWidget.ListMode.Bullets)
         {
-            openingTag = "<ul>";
-            closingTag = "</ul>";
+            openingTag = "&lt;ul&gt;";
+            closingTag = "&lt;/ul&gt;";
         }
         else
         {
-            openingTag = "<ol>";
-            closingTag = "</ol>";
+            openingTag = "&lt;ol&gt;";
+            closingTag = "&lt;/ol&gt;";
         }
         
-        <h2>
+        &lt;h2&gt;
             @ViewBag.ListTitle
-        </h2>
+        &lt;/h2&gt;
         
         @Html.Raw(openingTag)
 
         foreach (var listItem in ViewBag.ListItems)
         {
-            <li>@listItem</li>
+            &lt;li&gt;@listItem&lt;/li&gt;
         }
     
         @Html.Raw(closingTag)
     }
-</div> 
+&lt;/div&gt;
 </code></pre>
 ## Customizing the widget designer
-Feather provides new widget designer created using ASP.NET MVC, Angular and Bootstrap. Once a MVC widget is register in the toolbox and you press edit, Feather will automatically open for you the new MVC designer. This way you can edit the public properties of the widget though the designer without any additional configuration.
+Feather provides new widget designer created using ASP.NET MVC, Angular and Bootstrap. Once a MVC widget is registered in the toolbox and you press edit, Feather will automatically open for you the new MVC designer. This way you can edit the public properties of the widget though the designer without any additional configuration.
 Aside from the default property editor view you can add your custom views inside the widget designer in order to show different editing options or more complex UI.
 The current sample demonstrates how to modify the MVC designer by adding two additional views to it – the “Settings” view and the “Manage items” view. The “Settings” view provides options for customizing the visual appearance of the items on your page, while the “Manage items” view provides simple UI for adding and deleting items of the list.
 ### Adding a custom view
 Customizing the outlook of the MVC designer that is associated with your custom widget does not require any specific configuration, but instead should be done by following a convention. In order to add a custom view to the MVC designer you should follow the below listed rules:
-* The name of the custom view file should starts with “Designer.”, i.e. **Designer.[ViewName].cshtml**
+* The name of the custom view file should starts with “DesignerView.”, i.e. **DesignerView.[ViewName].cshtml**
 * The custom view file should be physically located in a Views directory that is related to your widget, i.e. in **Mvc/Views/[ControllerName]**
 * The custom view file should be marked as embedded resource
 This way Feather will automatically recognize the custom designer view and will generate a button for this view in the widget designer. 
