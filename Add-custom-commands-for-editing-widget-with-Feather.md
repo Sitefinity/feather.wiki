@@ -106,7 +106,7 @@ public ActionResult Index()
 ```
 
 5. Create the new view that is opened when you select a command. 
-   Navigate to _Mvc >> Views >> MessageWidget_ , add a new file named the file Custom.cshtml and in Properties, mark it as an Embedded resource.
+   Navigate to _Mvc >> Views >> MessageWidget_ , add a new file named the file _Custom.cshtml_ and in Properties, mark it as an Embedded resource.
 
 6. To open a [Kendo window](http://docs.telerik.com/kendo-ui/getting-started/web/window/overview) upon opening the new view, add the following code:
 
@@ -136,7 +136,7 @@ public ActionResult Index()
     </script>
 ```
 
-7. Open the MessageWidgetController and register the view:
+7. Open the _MessageWidgetController_ and register the view:
     
     ```CSharp
     public ActionResult Custom()
