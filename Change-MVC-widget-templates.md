@@ -7,7 +7,7 @@ Follow the steps below to modify the default template of the _ContentBlock_ widg
 
 1. In Visual Studio, open your _SitefinityWebApp_ project and click _Mvc >> Views_. Create a new folder and name it _ContentBlock_.
 
-  __NOTE__: The name of the folder must correspond to the name of the widget whose template you want to change. In case you need to change the template of the _Navigation_ widget, for example, you must name the folder  Navigation.
+  __NOTE__: The name of the folder must correspond to the name of the widget whose template you want to change. In case you need to change the template of the _Navigation_ widget, for example, you must name the folder _Navigation_.
 2. Open the context menu of the _ContentBlock_ folder and add new file with name _Default.cshtml_
    The name of the file must be _Default_ because the _ContentBlockController_ renders a view named _Default_. The extension _.cshtml_ is valid for Razor view engine. For any other widget the name of the newly created file should match the name of the template that you are trying to replace.
 3. Put a sample text inside, for example: _Testing new template_.
