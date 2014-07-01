@@ -4,7 +4,7 @@ A new folder structure is introduced in the web application to enable packaging 
 
 You can have several packages with different package names. A page template can use one package. For more information on Feather page templates, see [Page templates based on layout files with Feather](https://github.com/Sitefinity/feather/wiki/Page-templates-based-on-layout-files-with-Feather).
 
-When a page template uses a package all resource references that are referred with Url.WidgetContent helper will be overridden by the existing files in the package folder. For more information see [How to refer to resources inside MVC views.docx ]()
+When a page template uses a package all resource references that are referred with Url.WidgetContent helper will be overridden by the existing files in the package folder. For more information see [Refer to resources inside MVC views ](https://github.com/Sitefinity/feather/wiki/Refer-to-resources-inside-MVC-views)
 
 Example:
 You have a page template named `My Package.My Template`.
