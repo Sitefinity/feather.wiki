@@ -10,6 +10,8 @@ The extension of the template file depends on your view engine – for Razor the
 
 The following image illustrates the folder structure of a custom designer view for a _ContentBlock_ widget:
 
+![Designer folder structure](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/DesignerFolderStructure.jpg)
+
 ### Template file content
 
 The widget designer is an [AngularJs](https://angularjs.org/) module and each view has a controller. By default, all properties of the server controller are bound to _$scope.Properties_ on the AngularJs controller. For more information, see [What are Scopes?](https://docs.angularjs.org/guide/scope) 
@@ -26,4 +28,8 @@ Also you could extend the designer with additional client logic. For more inform
 
 When you open your project in a browser, you can drag and drop the _ContentBlock_ widget on any page. In the widget designer, you can see the button for _MyView_ custom view:
 
+![MyView button](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/MyViewButton.jpg)
+
 When you click on the _MyView_ button, you see your custom widget designer view:
+
+![Designer's new view](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/MyViewDesigner.jpg)
