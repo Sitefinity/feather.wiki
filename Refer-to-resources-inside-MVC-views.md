@@ -25,4 +25,4 @@ To take advantage of the _Url.WidgetContent_ method, do not put  "~/" or "/" in 
 ```
 
 This way, Feather will infer the location of the resource file dynamically based on the current context. It might be file inside a package, on the application root or embedded inside the assembly of the widget that is being rendered.
-For details read [“Feather resource packages”](https://github.com/Sitefinity/feather/wiki) and [“VirtualFile structure explained”](https://github.com/Sitefinity/feather/wiki/VirtualFile-structure-explained).
+For details read [“Feather resource packages”](https://github.com/Sitefinity/feather/wiki/Feather-resource-packages) and [“VirtualFile structure explained”](https://github.com/Sitefinity/feather/wiki/VirtualFile-structure-explained).
