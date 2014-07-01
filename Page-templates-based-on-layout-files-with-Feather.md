@@ -7,7 +7,7 @@ If you rename the layout file the relationship with the page template will be br
 
 Another way to create page templates is to use packages. Packages are suitable for cases when you want to base your templates on front-end frameworks like: [Bootstrap](http://getbootstrap.com/), [SemanticUI](http://semantic-ui.com/) etc. For more information on packages, see [How to use a resource from a package](https://github.com/Sitefinity/feather/wiki/How-to-use-a-resource-from-a-package) In order to use it you need to add the package to the _ResourcePackages_ folder of your project. The same will happen if you add the layout file inside the layouts folder included in some package - _~/ResourcePackages/YourPackageName/Mvc/Views/Layouts_. The template will follow the convention and will have a title which contains the package name followed by a dot and then the actual layout file name. For example Bootstrap package has the _default.cstml_ created by default which creates the Bootstrap.default page template in Sitefinity:
 
- 
+ ![Layout folder structure](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/LayoutFolderStructure.jpg)
 
 See the Bootstrap package from the [feather-packages repository](https://github.com/Sitefinity/feather-packages/tree/master/Bootstrap) for a sample.
 
