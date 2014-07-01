@@ -15,7 +15,7 @@ Project Feather makes it possible to have MVC widgets that are stored in separat
 * Modify the `AssemblyInfo.cs` of the **ListWidget** by adding the following snippet: 
 <pre lang="c#"><code>using Telerik.Sitefinity.Frontend.Mvc.Infrastructure.Controllers.Attributes;
 [assembly: ControllerContainer] </code></pre>
-* Create a **MVC** folder, **MVC/Views** folder, **MVC/Views/List** folder, **MVC/Controller** folder, **MVC/Controller/List** folder.
+* Create a **MVC** folder, **MVC/Views** folder, **MVC/Views/List** folder, **MVC/Controllers** folder, **MVC/Controllers/List** folder.
 * Create a new enumration named **ListMode** and add its implementation:
 
 <pre lang="c#"><code>
