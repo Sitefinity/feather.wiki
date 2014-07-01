@@ -15,4 +15,4 @@ Follow the steps below to modify the default template of the _ContentBlock_ widg
 5. Create a new page in Sitefinity.
 6. From the _MvcWidgets_ toolbox section, drag the _ContentBlock_ widget. 
 
-As a result, the _Testing new template text is displayed_.
+As a result, the _Testing new template_ text is displayed.
