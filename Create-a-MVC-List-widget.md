@@ -198,20 +198,19 @@ Let’s specify the “Settings” view as the view that should be displayed whe
 ~~~~~~
 @using Telerik.Sitefinity.Frontend.Mvc.Helpers
 
-@* Latest compiled and minified CSS `*@
-<link rel="stylesheet" href='@Url.WidgetContent("Mvc/Scripts/Bootstrap/css/bootstrap.min.cs`s")'>
-@*  Optional th_eme *@
-<link rel="stylesheet" href='@Url.WidgetContent("Mvc/Styles/sitefinity-theme.mi_n.css")'>
+@* Latest compiled and minified CSS *@
+<link rel="stylesheet" href='@Url.WidgetContent("Mvc/Scripts/Bootstrap/css/bootstrap.min.css")'>
+@*  Optional theme *@
+<link rel="stylesheet" href='@Url.WidgetContent("Mvc/Styles/sitefinity-theme.min.css")'>
 
 @Html.Script(Url.WidgetContent("Mvc/Scripts/Designer/modal-dialog.js"))
 @Html.Script(Url.WidgetContent("Mvc/Scripts/Designer/designer.js"))
 @Html.Script(Url.WidgetContent("Mvc/Scripts/Designer/property-grid.js"))
 @Html.Script(Url.WidgetContent("Mvc/Scripts/breadcrumb.js"))
-@Html.Script(Url.WidgetContent("Mvc/Scripts/manage-it</code></pre>ems-designer.js"))
 ~~~~~~
 
 Once you do that you are ready to specify the default view for the designer by adding the following line:
 
 ~~~~~~
-<input type="hidden" id="defaultView" value=Settings: />
+<input type="hidden" id="defaultView" value="ManageItems" />
 ~~~~~~
