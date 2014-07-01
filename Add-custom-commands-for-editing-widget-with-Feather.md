@@ -4,6 +4,7 @@ You can customize all aspects of adding custom command, for example what type of
 
 To provide a custom set of commands for a widget, the controller of the widget must implement the _IHasEditCommands_ interface. Thus, you can add to or replace the collection of commands with a custom set of commands depending on your requirements. By default, the command collection is empty. If the widget does not inherit the _IHasEditCommands_ interface, the default commands are displayed: _Delete_, _Duplicate_, and _Permissions_:
 
+![Default widget commands](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/MoreActionsDefault.jpg)
 
 ### Add default commands
 
@@ -149,5 +150,7 @@ public ActionResult Index()
 
 
 As a result, you can see the new command in the _Message_ widget’s _More_ menu:
+
+![Custom widget command](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/MoreActionsCustom.jpg)
 
 For a more comprehensive example, see the _ContentBlockController_ class in the [feather-widgets public repository](https://github.com/Sitefinity/feather-widgets).
