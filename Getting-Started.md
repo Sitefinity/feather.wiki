@@ -33,9 +33,10 @@ command to install Feather in your Sitefinity project:
 
 4. Expand the Properties node and open the AssemblyInfo.cs file.
 
-   Add the following line at the end of the file:
+   Modify by adding the following snippet:
 
-  `[assembly: Telerik.Sitefinity.Frontend.Mvc.Infrastructure.Controllers.Attributes.ControllerContainer]`
+<pre lang="c#"><code>using Telerik.Sitefinity.Frontend.Mvc.Infrastructure.Controllers.Attributes;
+[assembly: ControllerContainer] </code></pre>
 
 5. In the  _SystemConfig.config_ file, add the following markup before the closing tag of `<systemConfig>`:
 ```xml
