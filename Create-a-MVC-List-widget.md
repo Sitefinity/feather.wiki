@@ -11,7 +11,7 @@ Before you begin make sure you [have Feather installed](https://github.com/Sitef
 # Creating the List widget
 Project Feather makes it possible to have MVC widgets that are stored in separate assemblies so let’s create the MVC List in a separate assembly. In order to do that you need to perform the following actions:
 * Create a new class library named **ListWidget**.
-* Install the **Telerik.Sitefinity.Frontend.Core** NuGet package.
+* Install the **Telerik.Sitefinity.Feather.Core** NuGet package.
 * Modify the `AssemblyInfo.cs` of the **ListWidget** by adding the following snippet: 
 <pre lang="c#"><code>using Telerik.Sitefinity.Frontend.Mvc.Infrastructure.Controllers.Attributes;
 [assembly: ControllerContainer] </code></pre>
@@ -27,7 +27,7 @@ public enum ListMode
 </code></pre>
 
 ## Creating the Controller
-Create a new class named `ListController `that derives from the` System.Web.Mvc.Controller` class and place it in the **MVC/Controllers/List** folder. Add the following properties to the `ListController `class:
+Create a new class named `ListController` that derives from the` System.Web.Mvc.Controller` class and place it in the **MVC/Controllers/List** folder. Add the following properties to the `ListController `class:
 <pre lang="c#"><code>
 //gets or sets the title of list 
 public string ListTitle { get; set; }
@@ -61,7 +61,9 @@ private IList&lt;string&gt; DeserializeItems()
    return items;
 }</code></pre>
 
-Last but not least you should add `ControllerToolboxItem `attribute to the `ListController` class. This way Sitefinity will automatically add the List widget in the toolbox. Here is a sample usage of the `ControllerTolboxItem `attribute:
+Note: You need to add a reference to `System.Web.Extensions` to resolve `JavaScriptSerializer`.
+
+Last but not least you should add `ControllerToolboxItem `attribute to the `ListController` class. This way Sitefinity will automatically add the List widget in the toolbox. Here is a sample usage of the `ControllerToolboxItem `attribute:
 <pre lang="c#"><code>
 [ControllerToolboxItem(Name = "SampleList", SectionName = "Feather samples", Title = "Sample List")]
 </code></pre>
@@ -75,7 +77,7 @@ At this phase you only need to create an Index view as this is the only view tha
         string closingTag;
         
         
-        if (@ViewBag.ListType == ListWidget.ListMode.Bullets)
+        if (ViewBag.ListType == ListWidget.ListMode.Bullets)
         {
             openingTag = "&lt;ul&gt;";
             closingTag = "&lt;/ul&gt;";
@@ -101,6 +103,9 @@ At this phase you only need to create an Index view as this is the only view tha
     }
 &lt;/div&gt;
 </code></pre>
+
+Note: You can create a view in a class library project by first choosing **HTML Page** from the **Add New Item** dialog, and then renaming the file to an extension of `.cshtml`.
+
 ## Customizing the widget designer
 Feather provides new widget designer created using ASP.NET MVC, Angular and Bootstrap. Once a MVC widget is registered in the toolbox and you press edit, Feather will automatically open for you the new MVC designer. This way you can edit the public properties of the widget though the designer without any additional configuration.
 Aside from the default property editor view you can add your custom views inside the widget designer in order to show different editing options or more complex UI.
