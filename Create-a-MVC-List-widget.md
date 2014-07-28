@@ -106,6 +106,8 @@ At this phase you only need to create an Index view as this is the only view tha
 
 Note: You can create a view in a class library project by first choosing **HTML Page** from the **Add New Item** dialog, and then renaming the file to an extension of `.cshtml`.
 
+Be sure to mark the view as an Embedded Resource in the file properties.
+
 ## Customizing the widget designer
 Feather provides new widget designer created using ASP.NET MVC, Angular and Bootstrap. Once a MVC widget is registered in the toolbox and you press edit, Feather will automatically open for you the new MVC designer. This way you can edit the public properties of the widget though the designer without any additional configuration.
 Aside from the default property editor view you can add your custom views inside the widget designer in order to show different editing options or more complex UI.
