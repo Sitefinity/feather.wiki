@@ -22,7 +22,8 @@ Clear the NuGet cache files. To do this:
 
 To use Feather, you must install the respective Feather project package from the [Sitefinity NuGet Repository](http://nuget.sitefinity.com/nuget). Next, you manually register the Feather module in your project’s assembly.
 
-1. In Sitefinity Project Manager create a blank Sitefinity project.
+1. In Sitefinity Project Manager create a blank Sitefinity project. Then, open the Administration and follow the initialization steps to setup the database and create the administrator user account.
+
 2. Install the NuGet package of the Feather project. 
    To do so, in Visual Studio navigate to _View » Other Windows » Package Manager Console_. Use the following
 command to install Feather in your Sitefinity project:
@@ -34,9 +35,9 @@ command to install Feather in your Sitefinity project:
 
    Add the following line at the end of the file:
 
-  `[assembly: ControllerContainer]`
+  `[assembly: Telerik.Sitefinity.Frontend.Mvc.Infrastructure.Controllers.Attributes.ControllerContainer]`
 
-5. In the  _SystemConfig.config_ file, add the following markup before the closing tag of _<systemConfig>_:
+5. In the  _SystemConfig.config_ file, add the following markup before the closing tag of `<systemConfig>`:
 ```xml
 <systemServices>
     <add title="Telerik.Sitefinity.Frontend" 
