@@ -49,7 +49,7 @@ In this example, you add custom command to a _Message_ Feather widget. To do thi
 
         public class MessageWidgetController : Controller, IHasEditCommands
 
-2. Add the following property: 
+1. Add the following property: 
 
     ```CSharp
     public IList<WidgetMenuItem> Commands
@@ -58,14 +58,14 @@ In this example, you add custom command to a _Message_ Feather widget. To do thi
     }
     ```
 
-3. Put the following method that creates a new CustomComand for the MessageWidget:
+1. Put the following method that creates a new CustomComand for the MessageWidget:
 
      ```CSharp
         protected virtual IList<WidgetMenuItem> InitializeCommands()
         {
             var packageManager = new PackageManager();
             var customActionLink =
-                packageManager.EnhanceUrl(RouteHelper.ResolveUrl(string.Format(MessageWidgetController.ActionTemplate, "Default"), UrlResolveOptions.Rooted));
+                packageManager.EnhanceUrl(RouteHelper.ResolveUrl(string.Format(MessageWidgetController.DesignerTemplate, "Default"), UrlResolveOptions.Rooted));
             
             var commandsList = new List<WidgetMenuItem>();
             commandsList.Add(new WidgetMenuItem() { Text = Res.Get<Labels>().Delete, CommandName = "beforedelete", CssClass = "sfDeleteItm" });
@@ -81,7 +81,7 @@ In this example, you add custom command to a _Message_ Feather widget. To do thi
             return commandsList;
         }
 
-       internal const string ActionTemplate = "MyFirstMvcWidget/MessageWidget/{0}";
+       private const string DesignerTemplate = "Telerik.Sitefinity.Frontend/Designer/Master/MessageWidget?view={0}";
        ```
 
     The mentioned snippet also demonstrates how to add the default commands for _Delete_, _Duplicate_, and _Permissions_ with using the following code:
@@ -96,7 +96,7 @@ In this example, you add custom command to a _Message_ Feather widget. To do thi
    _Otherwise default commands will not be added and you will see only the custom one that you created._
 
 
-4. In the _Index_ action, call the method of the _MessageWidgetController_:
+1. In the _Index_ action, call the method of the _MessageWidgetController_:
 
     ```CSharp
 public ActionResult Index()
@@ -106,47 +106,20 @@ public ActionResult Index()
 }
 ```
 
-5. Create the new view that is opened when you select a command. 
-   Navigate to _Mvc >> Views >> MessageWidget_ , add a new file named the file _Custom.cshtml_ and in Properties, mark it as an Embedded resource.
+1. Create the new designer view that is opened when you select a command. 
+   Navigate to _Mvc >> Views >> MessageWidget_ , add a new file named the file _DesignerView.Custom.cshtml_ and in Properties, mark it as an Embedded resource.
 
-6. To open a [Kendo window](http://docs.telerik.com/kendo-ui/getting-started/web/window/overview) upon opening the new view, add the following code:
+1. Create a json file for the designer view to make sure it is not displayed as a tab in the normal widget designer.
+   Navigate to Mvc >> Views >> MessageWidget , add a new file named the file DesignerView.Custom.json and in Properties, mark it as an Embedded resource.
 
-    ```Html
-<div id="kendoWindow">
-        <h1>Hello!</h1>
-    </div>
+   Put this content inside the json:
+   ```
+   {
+     "hidden": true
+   }
+   ```
 
-    <script type="text/javascript">
-        jQuery(document).ready(function () {
-            var window = jQuery("#kendoWindow").kendoWindow({
-                width: "600px",
-                height: "200px",
-                title: "Kendo Window!",
-                actions: [
-                    "Close"
-                ],
-                close: function () {
-                    window.destroy();
-                    if ($telerik && $telerik.$) {
-                        $telerik.$(document).trigger("modalDialogClosed");
-                    }
-                }
-            }).data("kendoWindow");
-            window.center().open();
-        });
-    </script>
-```
-
-7. Open the _MessageWidgetController_ and register the view:
-    
-    ```CSharp
-    public ActionResult Custom()
-        {
-            return View("Custom");
-        }
-     ```
-
-8. Build the solution. 
+1. Build the solution. 
 
 
 As a result, you can see the new command in the _Message_ widget’s _More_ menu:
