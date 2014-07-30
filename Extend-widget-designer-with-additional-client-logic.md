@@ -1,66 +1,55 @@
-This topic will explain how to extend widget designers with additional client logic. Follow the steps below:
+This topic will explain how to extend widget designers with additional client logic.
 
+Each view of the designer can require a set of additional scripts to be rendered. This set is defined in a file which contains JSON. This file should have the same name as the file containing the view template but with `.json` extension.
 
-1. In Visual Studio, open you Sitefinity project.
-2. Navigate to _ResourcePackages>>Bootstrap>>MVC>>Views>>ContentBlock_ folder.
-3. Expand the _ContentBlock_ node and open the _Designer.ClientReferences.cshtml_ file.
+For example if you want to add additional script reference to the ContentBlock widget designer's simple view you should create a `DesignerView.Simple.json` with the following content:
 
-The following code is the default content of the file: 
+```
+{
+  "priority": 1,
+  "scripts": [
+    "Mvc/Scripts/ContentBlock/shared-content-services.js",
+    "Mvc/Scripts/MyAdditionalScript.js"
+  ]
+}
+```
 
-
-    @using Telerik.Sitefinity.Frontend.Mvc.Helpers
-    
-    <input type="hidden" id="defaultView" value='PropertyGrid' />
-    
-    @* Latest compiled and minified CSS *@
-    <link rel="stylesheet" href='@Url.WidgetContent("Mvc/Scripts/Bootstrap/css/bootstrap.min.css")'>
-    @* Optional theme *@
-    <link rel="stylesheet" href='@Url.WidgetContent("Mvc/Styles/sitefinity-theme.min.css")'>
-    
-    <script src='@Url.WidgetContent("Mvc/Scripts/Designer/modal-dialog.js")'></script>
-    <script src='@Url.WidgetContent("Mvc/Scripts/Designer/designer.js")'></script>
-    <script src='@Url.WidgetContent("Mvc/Scripts/Designer/property-grid.js")'></script>
-    <script src='@Url.WidgetContent("Mvc/Scripts/breadcrumb.js")'></script>
-
-You can change the value of the hidden input with ID _defaultView_ to be one of your custom views. For more information, see [Create a custom designer view](https://github.com/Sitefinity/feather/wiki/Create-a-custom-designer-view). 
-
-In case you want to extend the Simple view, enter Simple as a value in the input field:
-
-    <input type="hidden" id="additionalDependencies" value='["myCustomModule"]' />
-    
-You can also plug additional dependencies on the designer by adding the following input at the top of the file:
-
-    <input type="hidden" id="additionalDependencies" value='["myCustomModule"]' />
-
-Such additional dependencies may be [Kendo UI](http://blogs.telerik.com/kendoui/posts/13-06-24/announcing-angular-kendo-ui) dependencies. For example:
-
-    <input type="hidden" id="additionalDependencies" value='["kendo.directives", "sharedContentServices"]' />
-
-__NOTE__: Make sure that the elements in the array in the value are wrapped in double quotes so the value is a valid JSON.
+`shared-content-services.js` is used by the default Simple view of the ContentBlock designer so you should add it as you override the JSON. `priority` indicates that the respective view should be displayed by default rather than the views that has lower priority. If you create a new view and you want it to be the default one then just set a higher priority to it.
 
 ## Create your own AngularJs controller for the designer
 
-When you have created a new designer view Feather automatically creates for you AngularJs controller for this view. Still you can add your own AngularJs controller for it in case you need to perform more complicated logic and add its script at the bottom of the _Designer.ClientReferences_ template. Your controller is expected to be named as the corresponding view with a "Ctrl" suffix and that controller is expected to be a part of the designer module. This way Feather will automatically associate the new controller with the view that you have created. Here is a sample controller:
+When you have created a new designer view Feather automatically creates for you AngularJs controller for this view. Still you can add your own AngularJs controller for it in case you need to perform more complicated logic. 
 
-       designerModule.controller('DefaultCtrl', ['$scope', 'propertyService', 'dialogFeedbackService', function ($scope, propertyService, dialogFeedbackService) {
-        $scope.Feedback = dialogFeedbackService;
-        $scope.Feedback.ShowLoadingIndicator = true;
+The script for your view will be referenced by convention if it is in `Mvc\Scripts\[WidgetName]\designerview-[viewname].js`. That is either the Mvc folder in your Sitefinity web application or a folder inside the assembly where the widget controller is implemented. When the file is in an assembly you should make sure to add it inside the project files and set its build action to "Embedded resource".
 
-        propertyService.get()
-            .then(function (data) {
-                if (data) {
-                    $scope.Properties = propertyService.toAssociativeArray(data.Items);
-                }
-            }, 
-            function (data) {
-                $scope.Feedback.ShowError = true;
-                if (data)
-                    $scope.Feedback.ErrorMessage = data.Detail;
-            })
-            .finally(function () {
-                $scope.Feedback.ShowLoadingIndicator = false;
-            });
-    }]);
+Your controller is expected to be named as the corresponding view with a "Ctrl" suffix. You can either define it directly in the `designer` module (`angular.module('designer').controller(...);`) or define it in its own module and then add that module to the `designer` module's dependencies (`angular.module('designer').requires.push('myCustomModule');`). This way Feather will automatically associate the new controller with the view that you have created.
+
+This is a sample controller for a view named `Custom`:
+
+    var customModule= angular.module('customModule', ['pageEditorServices', 'breadcrumb']);
+    angular.module('designer').requires.push('customModule');
+
+    //basic controller for the advanced designer view
+    customModule.controller('CustomCtrl', ['$scope', 'propertyService',
+        function ($scope, propertyService) {
+            $scope.feedback.showLoadingIndicator = true;
+
+            propertyService.get()
+                .then(function (data) {
+                    if (data) {
+                        $scope.properties = propertyService.toAssociativeArray(data.Items);
+                    }
+                }, 
+                function (data) {
+                    $scope.feedback.showError = true;
+                    if (data)
+                        $scope.feedback.errorMessage = data.Detail;
+                })
+                .finally(function () {
+                    $scope.feedback.showLoadingIndicator = false;
+                });
+            }]);
 
 
- This controller shows how the widget properties could be populated by invoking the property service.
+This controller shows how the widget properties could be populated by invoking the property service.
+`feedback` comes from the `$rootScope` and enables controllers to manipulate some of the dialog's interface.
