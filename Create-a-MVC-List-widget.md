@@ -152,24 +152,24 @@ You also need to register the **ManageItemsCtrl** controller in the ‘designer�
 The first thing that you need to implement in the custom **ManageItemsCtrl** controller is to retrieve the values of the widget properties and to populate them into the scope. In fact Feather executes exactly the same logic for you behind the scenes for the default designer views. The following code demonstrates how this can be achieved:
 
 <pre lang="javascript"><code>  
-$scope.Feedback = dialogFeedbackService;
-$scope.Feedback.ShowLoadingIndicator = true;
+$scope.feedback = dialogFeedbackService;
+$scope.feedback.showLoadingIndicator = true;
 
 //Makes call to the controlPropertyService to get the properties for the widgets.
 propertyService.get()
             .then(function (data) {
                 if (data) {
-                    $scope.Properties = propertyService.toAssociativeArray(data.Items);
-                    $scope.ListItems = $.parseJSON($scope.Properties.ListItems.PropertyValue);
+                    $scope.properties = propertyService.toAssociativeArray(data.Items);
+                    $scope.listItems = $.parseJSON($scope.properties.ListItems.PropertyValue);
                 }
             },
             function (data) {
-                $scope.Feedback.ShowError = true;
+                $scope.feedback.showError = true;
                 if (data)
-                    $scope.Feedback.ErrorMessage = data.Detail;
+                    $scope.feedback.errorMessage = data.Detail;
             })
             .finally(function () {
-                $scope.Feedback.ShowLoadingIndicator = false;
+                $scope.feedback.showLoadingIndicator = false;
             });        
 </code></pre>
 
@@ -179,20 +179,20 @@ In the scope of the **ManageItemsCtrl** we added two methods for managing the it
 $scope.newListItem = "";
 
 //Adds item to list.
-$scope.AddListItem = function () {
-    $scope.ListItems.push($scope.newListItem);
-    $scope.Properties.ListItems.PropertyValue = JSON.stringify($scope.ListItems);
+$scope.addListItem = function () {
+    $scope.listItems.push($scope.newListItem);
+    $scope.properties.ListItems.PropertyValue = JSON.stringify($scope.listItems);
     $scope.newListItem = "";
 };
 
 //Deletes the selected item from the list.
-$scope.DeleteListItem = function (index) {
-    $scope.ListItems.splice(index, 1);
-    $scope.Properties.ListItems.PropertyValue = JSON.stringify($scope.ListItems);
+$scope.deleteListItem = function (index) {
+    $scope.listItems.splice(index, 1);
+    $scope.properties.ListItems.PropertyValue = JSON.stringify($scope.listItems);
 };
 </code></pre>
 
-Notice that in these functions we make sure to update the **$scope.properties.ListItems** depending of the action that the user takes. This way when the user clicks the “Save” button Feather will automatically save the updated values of the widget properties. In case user clicks the “Cancel” button Feather will discard the changes applied on **$scope.Properties**.
+Notice that in these functions we make sure to update the **$scope.properties.ListItems** depending of the action that the user takes. This way when the user clicks the “Save” button Feather will automatically save the updated values of the widget properties. In case user clicks the “Cancel” button Feather will discard the changes applied on **$scope.properties**.
 
 ### Change the default view of the designer
 By default when you open the designer of a widget Feather automatically displays a default designer view. You can modify this behavior through a json config file. In general the json config file provides a way for configuring the behavior of the MVC designer (by specifying the default view for a designer) and also serves as a container for registering the client-side dependencies of the designer such as the required javascript files. 
