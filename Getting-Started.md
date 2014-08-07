@@ -1,6 +1,6 @@
 Sitefinity Feather introduces a modern, convention-based, mobile-first UI framework for Telerik Sitefinity CMS. Feather provides easy, fast, and intuitive methods for developing UI components. 
 
-Please, note that the Feather project is still under development and is not intended for commercial use. The intention behind this version is to receive feedback and create the needed infrastructure changes to support external UI frameworks. Please, use it for review and testing purposes only. Also, please note that currently the latest version of Feather supports officially only Sitefinity 7.1.5200.0 (note that Sitefinity 7.0.5100 is supported by Feather version 0.3.1000.2). Instructions how to install the Feather project are below.
+Please, note that the Feather project is still under development and is not intended for commercial use. The intention behind this version is to receive feedback and create the needed infrastructure changes to support external UI frameworks. Please, use it for review and testing purposes only. Also, please note that currently the latest version of Feather supports officially only Sitefinity 7.1.5200.0 (note that Sitefinity 7.0.5100.0 is supported by Feather version 0.3.1000.2). Instructions how to install the Feather project are below.
 
 ## Requirements
 
