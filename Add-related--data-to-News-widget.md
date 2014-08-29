@@ -1,6 +1,6 @@
 You can show related data in the news widget following these steps:
 
-## Add related news data to the news items:
+## Add related data to the news items:
 
 1. Go to the backend of Sitefinity and navigate to the Content->News
 2. Add custom field named “_RelatedNews_” and set its type to “_Related data_” and its Data type to “_News_”
