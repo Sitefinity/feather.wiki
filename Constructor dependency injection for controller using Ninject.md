@@ -12,7 +12,7 @@ The advantages of using Dependency Injection pattern are the following:
 
 In the following article you will learn how to use the Dependency Injection pattern and inject a controller. We are going to create custom Feather wigdet for Dynamic type Author. For more information on creating custom widgets, see [this article](https://github.com/Sitefinity/feather/wiki/Create-a-%E2%80%9CHello-World%E2%80%9D-MVC-widget-in-a-separate-assembly). For more inforation on creating dynamic types in Sitefinity, see [this article](http://www.sitefinity.com/documentation/documentationarticles/dynamic-content-types).
 
-1. Implement the View Model
+**1. Implement the View Model**
 
 View Models hold the presentation layer. Those are just pure containers for properties and does not hold any business logic. In the sample below we are going to create View Model for author with the following properties: Name, JobTitle, Bio:
 
@@ -45,7 +45,7 @@ public class AuthorViewModel
 ```
 
 
-2.Implement service layers
+**2.Implement service layers**
 
 The service layer holds the domain model logic and works with the Sitefinity managers. The services might also have business logic as well – depending on level of the separation of concerns you want to achieve. 
 
@@ -109,7 +109,7 @@ public class AuthorsService : IAuthorsService
     
 ```
 
-3.Implement the Controller 
+**3.Implement the Controller** 
 
 Services need to be included in the controller to separate the logic from the data access. The services will create a new dependence in the controller constructor, which will be resolved using Dependency Injection with the help of Ninject.
 
@@ -136,7 +136,7 @@ Note that the AuthorsController receives an IAuthorService type parameter, which
 
 As a resolution you need to inject the controller by creating custom controller factory.
 
-4.Create custom controller factory 
+**4.Create custom controller factory **
 
 In ASP.NET MVC you will have to inherit the DefaultControllerFactory. However in Feather you need to inherit the FrontendControllerFactory and create new private field of type IKernel (part of the Ninject assembly). Please follow the sample below:
 
@@ -173,7 +173,7 @@ In ASP.NET MVC you will have to inherit the DefaultControllerFactory. However in
 
 Once you created the custom factory, you need to register it in Sitefinity so that it can be used by Feather. 
 
-5.Register custom controller factory in Sitefinity
+**5.Register custom controller factory in Sitefinity**
 
 You need to create new Global.asax global class in your SitefinityWebApp. Later you must subscribe to the SystemManager-s ApplicationStart event. Here's the code to register your custom controller factory:
 
