@@ -20,4 +20,4 @@ The MVC widgets in Feather provide full support for localization and allows you 
 
    ```
 
-When using the Resource Html helper inside widget views or designer, Feather will automatically resolve the resource with the provided name from the class registered in step 2.
+When using the _Resource_ Html helper inside widget views or designer, Feather will automatically resolve the resource with the provided name from the class registered in step 2.
