@@ -25,7 +25,7 @@ The control is ready to use.
 
 ** Please notice that the layout template path should be the same no matter of the concreate package that you use. Feather will automatically resolve the actual path of the grid template depending on the current package that you use. 
 
-### How to create custom grid widget.
+### How to create custom grid widget:
 
 You can create custom grid widgets by adding the .html file for it inside the following folder
 
