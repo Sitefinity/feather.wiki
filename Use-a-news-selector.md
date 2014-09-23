@@ -1,4 +1,4 @@
-This tutorial demonstrates how to add a news selector in a designer view.
+This tutorial demonstrates how to add a news selector in a designer's view.
 
 ###  Prerequisites
 Before you begin, please read about the basic principles of [using a content selector](https://github.com/Sitefinity/feather/wiki/Use-a-single-content-item-selector).
