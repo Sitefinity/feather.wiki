@@ -1,16 +1,12 @@
-[Getting Started](https://github.com/Sitefinity/feather/wiki/Getting-Started)
+### Introduction
 
-[FAQ](https://github.com/Sitefinity/feather/wiki/FAQ)
+   * [Getting Started](https://github.com/Sitefinity/feather/wiki/Getting-Started)
+
+   * [FAQ](https://github.com/Sitefinity/feather/wiki/FAQ)
 
 ### Tutorials
 
    * [Create a MVC List widget](https://github.com/Sitefinity/feather/wiki/Create-a-MVC-List-widget)
-
-### Feather infrastructure
-
-   * [Refer to resources inside MVC views](https://github.com/Sitefinity/feather/wiki/Refer-to-resources-inside-MVC-views)
-
-   * [VirtualFile structure explained](https://github.com/Sitefinity/feather/wiki/VirtualFile-structure-explained)
 
 ### Packages and layout files
 
@@ -65,3 +61,9 @@
    * [Use a news selector] (https://github.com/Sitefinity/feather/wiki/Use-a-news-selector)
 
    * [Use a taxon selector] (https://github.com/Sitefinity/feather/wiki/Use-a-taxon-selector)
+
+### Advanced
+
+   * [Refer to resources inside MVC views](https://github.com/Sitefinity/feather/wiki/Refer-to-resources-inside-MVC-views)
+
+   * [VirtualFile structure explained](https://github.com/Sitefinity/feather/wiki/VirtualFile-structure-explained)
