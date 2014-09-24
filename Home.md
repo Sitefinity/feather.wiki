@@ -62,6 +62,6 @@
 
    * [Use a single content item selector] (https://github.com/Sitefinity/feather/wiki/Use-a-single-content-item-selector)
 
-   * [How to use a news selector] (https://github.com/Sitefinity/feather/wiki/How-to-use-a-news-selector)
+   * [Use a news selector] (https://github.com/Sitefinity/feather/wiki/Use-a-news-selector)
 
-   * [How to use a taxon selector] (https://github.com/Sitefinity/feather/wiki/How-to-use-a-taxon-selector)
+   * [Use a taxon selector] (https://github.com/Sitefinity/feather/wiki/Use-a-taxon-selector)
