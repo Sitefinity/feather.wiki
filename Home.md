@@ -6,7 +6,7 @@
 
    * [Create a MVC List widget](https://github.com/Sitefinity/feather/wiki/Create-a-MVC-List-widget)
 
-### Feather structure
+### Feather infrastructure
 
    * [Refer to resources inside MVC views](https://github.com/Sitefinity/feather/wiki/Refer-to-resources-inside-MVC-views)
 
