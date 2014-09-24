@@ -58,29 +58,40 @@ __NOTE__: If you are using different versions of Sitefinity and the Feather proj
 In case Sitefinity version you are using is a newer than 7.0.5100 and it differs from the version of the Feather project assemblies, after running your website, you may get errors. To avoid this, you force your Sitefinity project to use the correct version of Sitefinity, that is, the newer version.
 To do this, open your web.config file and add the following binding redirects:
 
-```
- <runtime>
+```xml
+<runtime>
     <assemblyBinding xmlns="urn:schemas-microsoft-com:asm.v1">
       <dependentAssembly>
+        <assemblyIdentity name="Telerik.OpenAccess" publicKeyToken="7ce17eeaf1d59342" culture="neutral" />
+        <bindingRedirect oldVersion="2014.2.910.1" newVersion="****.*.***.*" />
+      </dependentAssembly>
+      <dependentAssembly>
+        <assemblyIdentity name="Telerik.OpenAccess.35.Extensions" publicKeyToken="7ce17eeaf1d59342" culture="neutral" />
+        <bindingRedirect oldVersion="2014.2.910.1" newVersion="****.*.***.*" />
+      </dependentAssembly>
+      <dependentAssembly>
         <assemblyIdentity name="Telerik.Sitefinity" publicKeyToken="b28c218413bdf563" culture="neutral" />
-        <bindingRedirect oldVersion="7.0.5100.0" newVersion="7.0.****.*" />
+        <bindingRedirect oldVersion="7.2.5300.0" newVersion="7.*.****.*" />
       </dependentAssembly>
       <dependentAssembly>
         <assemblyIdentity name="Telerik.Sitefinity.Model" publicKeyToken="b28c218413bdf563" culture="neutral" />
-        <bindingRedirect oldVersion="7.0.5100.0" newVersion="7.0.****.*" />
+        <bindingRedirect oldVersion="7.2.5300.0" newVersion="7.*.****.*" />
+      </dependentAssembly>
+      <dependentAssembly>
+        <assemblyIdentity name="Telerik.Sitefinity.ContentModules" publicKeyToken="b28c218413bdf563" culture="neutral" />
+        <bindingRedirect oldVersion="7.2.5300.0" newVersion="7.*.****.*" />
       </dependentAssembly>
       <dependentAssembly>
         <assemblyIdentity name="Telerik.Sitefinity.Utilities" publicKeyToken="b28c218413bdf563" culture="neutral" />
-        <bindingRedirect oldVersion="7.0.5100.0" newVersion="7.0.****.*" />
+        <bindingRedirect oldVersion="7.2.5300.0" newVersion="7.*.****.*" />
       </dependentAssembly>
       <dependentAssembly>
         <assemblyIdentity name="Telerik.Sitefinity.Services.Events" publicKeyToken="b28c218413bdf563" culture="neutral" />
-        <bindingRedirect oldVersion="7.0.5100.0" newVersion="7.0.****.*" />
+        <bindingRedirect oldVersion="7.2.5300.0" newVersion="7.*.****.*" />
       </dependentAssembly>
     </assemblyBinding>
   </runtime>
-
 ```
-Replace ****.* with the version of Sitefinity you are upgrading to.
+Fill the **newVersion** attributes with versions of the assemblies that are in the bin folder of your Sitefinity web application project.
 
 __NOTE__:  Avoid duplications of binding redirects.
