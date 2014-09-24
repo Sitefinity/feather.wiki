@@ -1,6 +1,4 @@
-Sitefinity Feather introduces a modern, convention-based, mobile-first UI framework for Telerik Sitefinity CMS. Feather provides easy, fast, and intuitive methods for developing UI components. 
-
-Please, note that the Feather project is still under development and is not intended for commercial use. The intention behind this version is to receive feedback and create the needed infrastructure changes to support external UI frameworks. Please, use it for review and testing purposes only. Also, please note that currently the latest version of Feather supports Sitefinity 7.1.5208.0 and above (note that Sitefinity 7.0.5100.0 is supported by Feather version 0.3.1000.2 and Sitefinity 7.0.5200.0 is supported by Feather version 0.4.1000.2). Instructions how to install the Feather project are below.
+Sitefinity Feather introduces a modern, convention-based, mobile-first UI framework for Telerik Sitefinity CMS. It allows developers to build mobile-ready sites using their favorite frameworks and includes MVC stock widgets, an AngularJS widget designer framework, Boostrap and Gumby support, and more. 
 
 ## Requirements
 
@@ -55,7 +53,7 @@ __NOTE__: If you are using different versions of Sitefinity and the Feather proj
 
 ### Errors when using different versions of Sitefinity and Feather project assemblies
 
-In case Sitefinity version you are using is a newer than 7.0.5100 and it differs from the version of the Feather project assemblies, after running your website, you may get errors. To avoid this, you force your Sitefinity project to use the correct version of Sitefinity, that is, the newer version.
+In case Sitefinity version you are using is newer than 7.2.5300.0 and it differs from the version of the Feather project assemblies, after running your website, you may get errors. To avoid this, you force your Sitefinity project to use the correct version of Sitefinity, that is, the newer version.
 To do this, open your web.config file and add the following binding redirects:
 
 ```xml
