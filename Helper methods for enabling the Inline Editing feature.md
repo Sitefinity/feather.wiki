@@ -3,7 +3,7 @@ MVC widgets in Feather support [Inline Editing feature] ( http://www.sitefinity.
 The widgets in Feather-widgets repository support the Inline Editing feature by default.
 This feature can be enabled for the custom widgets as well following [this documentation](http://www.sitefinity.com/documentation/documentationarticles/how-to-enable-inline-editing-for-your-custom-module ).
 
-In addition to the default functionality, Feather allows you to enable the Inline Editing using the InlineEditingRegion helper. This way Feather will generate automatically for you the required attributes so you can have cleaner markup. 
+In addition to the default functionality, Feather allows you to enable the Inline Editing using the InlineEditingRegion helper. This way Feather will generate automatically for you the required attributes so you can have a cleaner markup. 
 
 To enable Inline Editing in Feather views try the following steps:
 
