@@ -2,7 +2,7 @@ When Feather is installed Details and Index controller actions have a special me
 
 ## Master
 
-**Index** action with first parameter of type **int?** will be invoked when the current URL has one integer after the page URL. This is an exception to the default routing of the MVC widgets where you have to add a URL segment with the action name before its parameters. This route is inteded to be used for paging.
+**Index** action with first parameter of type **int?** will be invoked when the current URL has one integer after the page URL. This is an exception to the default routing of the MVC widgets where you have to add a URL segment with the action name before its parameters. This route is intended to be used for paging.
 
 ```csharp
     public ActionResult Index(int? page)
