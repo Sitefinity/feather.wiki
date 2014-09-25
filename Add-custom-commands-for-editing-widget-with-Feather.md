@@ -1,4 +1,4 @@
-Feather enables you to provide a custom set of commands that are displayed in the _More_ menu of a Feather widget while in edit mode. You can customize the commands in the More depending on the current widget and the widget’s current state. For example, a shared content block can render different commands than an unshared one.
+Feather enables you to provide a custom set of commands that are displayed in the _More_ menu of a Feather widget while in edit mode. You can customize the commands in this menu depending on the current widget and the its current state. For example, a shared content block can render different commands than an unshared one.
 
 You can customize all aspects of adding custom command, for example what type of window you open when you click an item, or a command, from the menu.
 
