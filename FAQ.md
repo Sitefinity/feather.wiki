@@ -4,12 +4,6 @@ Sitefinity Feather introduces a modern, convention-based, mobile-first UI framew
 
 For additional information on Feather you can find [here](http://projectfeather.sitefinity.com).
 
-### Is Feather stable?
-
-The current implementation of Feather is not final since it is still subject to modifications, as well as breaking API changes Therefore, Feather is not to be used in production yet. 
-
-We are planning very tide release schedule so stay updated. You can see information about our roadmap [here](http://projectfeather.sitefinity.com/).
-
 ### What are the Feather prerequisites?
 
 Feather is designed to work on top of Telerik Sitefinity CMS. Therefore, it has the same [prerequisites as Sitefinity CMS](http://www.sitefinity.com/documentation/documentationarticles/installation-and-administration-guide/install-sitefinity/system-requirements-).
