@@ -41,10 +41,6 @@ To benefit from the frontend packages, you need to base a page on a page templat
 
 No. Feather includes a Toolbox Manager module that enables you to choose the widgets you want to use and how you want to use them. Sitefinity maintains the feature parity between WebForm widgets and new MVC widgets going forward.
 
-### Is this an official Telerik Sitefinity project or a pet project?
-
-Project Feather is an official Telerik Sitefinity project featuring two working teams (10 people). However, to facilitate our work, until the RTM release in September 2014, Project Feather will not be supported through official Sitefinity channels or follow the Sitefinity release schedule. It will very much be a product on its own.
-
 ### Why open source?
 
 There are several reasons for this. As frontend work is related to heavy customizations, we aim at enabling you to fork Project Feather and use it the way you need to use it. We also want you to see how we approach front-end development and expose what we think are best practices. Finally, while we do not expect or rely on you to contribute, we will be more than happy to review and accept pull requests.
