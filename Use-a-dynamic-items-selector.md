@@ -42,3 +42,4 @@ By default every dynamic content type has a required short text field named **Ti
 ```html
 <list-selector dynamic-items-selector identifier-field="identifier" />
 ```
+The atribute should contain a name of a property in your scope where the name of the identifier field is stored.
