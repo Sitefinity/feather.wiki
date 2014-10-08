@@ -62,6 +62,10 @@
 
    * [Add customizable grid controls based on simple HTML] (https://github.com/Sitefinity/feather/wiki/Add-customizable-grid-controls-based-on-simple-HTML)
 
+### Putting it all together
+
+   * [DevMagazine site overview](https://github.com/Sitefinity/feather/wiki/DevMagazine-site-overview)
+   
 
 ### Advanced
 
