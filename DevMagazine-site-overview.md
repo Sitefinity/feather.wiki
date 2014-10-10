@@ -103,10 +103,11 @@ Clear the NuGet cache files. To do this:
 
 You need to attach the database files to your SQL Server. To do this:
 
-1. In SQL Management Studio, open the context menu of _Databases_ and click _Attach..._
-2. Click the _Add..._ button and navigate to _SitefinityWebApp_ -> *App_Data* folder.
-3. Select the **DevMagazine.mdf** file and click _OK_.
-4. Click _OK_.
+1. In SQL Management Studio, open the context menu of _Databases_ and click _Restore Database..._
+1. Select _Device_ and click the browse button marked with three dots: [...] .
+1. Click the _Add_ button and navigate to _SitefinityWebApp_ -> *App_Data* folder.
+1. Select the **DevMagazine.bak** file and click _OK_.
+1. Click _OK_.
 
 ### Installation instructions:
 
