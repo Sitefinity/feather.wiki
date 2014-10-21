@@ -1,7 +1,5 @@
 _Pre-release documentation_
 
-# sfDates
-
 *sfDates* provides AngularJS filters for date and time objects.
 
 **Module name**: sfDates
