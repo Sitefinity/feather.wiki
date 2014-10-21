@@ -1,4 +1,5 @@
 _Pre-release documentation_
+***
 
 *sfDates* provides AngularJS filters for date and time objects.
 
