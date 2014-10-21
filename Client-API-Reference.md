@@ -4,4 +4,4 @@
 
 ### Components
 
-* sfInfiniteScroll
+* [sfInfiniteScroll] (https://github.com/Sitefinity/feather/wiki/sfInfiniteScroll) - Provides infinite scrolling functionality, as an alternative to paging through items
