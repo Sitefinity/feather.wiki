@@ -1,4 +1,4 @@
-### Introduction### 
+### Introduction
 
    * [Getting Started](https://github.com/Sitefinity/feather/wiki/Getting-Started)
 
