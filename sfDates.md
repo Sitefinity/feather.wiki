@@ -10,9 +10,9 @@ _Pre-release documentation_
 
 **Members**:
 
-* [toWcfDate] (#to-wcf-date)
-* [fromWcfDate] (#from-wcf-date)
-* [smartDateString] (#smart-date-string)
+* [toWcfDate] (#towcfdate-)
+* [fromWcfDate] (#fromwcfdate-)
+* [smartDateString] (#smartdatestring-)
 
 ### toWcfDate <a id="to-wcf-date"></a>
 
