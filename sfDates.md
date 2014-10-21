@@ -10,13 +10,13 @@ _Pre-release documentation_
 
 **Members**:
 
-* [toWcfDate] (#to-Wcf-Date)
-* [fromWcfDate] (#from-Wcf-Date)
-* [smartDateString] (#smart-Date-String)
+* [toWcfDate] (#to-wcf-date)
+* [fromWcfDate] (#from-wcf-date)
+* [smartDateString] (#smart-date-string)
 
-### toWcfDate
+### toWcfDate <a id="to-wcf-date"></a>
 
-### fromWcfDate
+### fromWcfDate <a id="from-wcf-date"></a>
 
 Converts the WCF ([Windows Communication Foundation](http://msdn.microsoft.com/en-us/library/dd456779(v=vs.110).aspx)) date string to JavaScript date. The WCF will serialize dates similar to this format ```/Date(1372252162657+0200)/```. To convert such string to a JavaScript date, use this filter.
 
@@ -33,6 +33,6 @@ var wcfDateString = '/Date(1372252162657+0200)/';
 var jsDate = $filter('fromWcfDate')(wcfDateString);
 ```
 
-### smartDateString
+### smartDateString <a id="smartDateString"></a>
 
 
