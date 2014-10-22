@@ -17,4 +17,8 @@ Uploads a new image to Sitefinity Images module.
 
 **get**
 
-Retrieves a single or a collection of images.
+Retrieves a single image or album.
+
+** query ** 
+
+Retrieves a collection of images and albums.
