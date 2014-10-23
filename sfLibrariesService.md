@@ -30,3 +30,10 @@ _options_ object is passed to defined the query. It has following properties:
 * **filter** : The filter expression to apply when querying; default is null
 * **sort** : The sort expression to apply when querying; default is null
 * **parentLibrary** : The parent library within which to query; by default it is null, so it won't be taken into account
+
+The function is returning a promise. If successfully resolved, the success delegate will receive a following object:
+
+* **Context** : String dictionary with additional information about the collection.
+* **IsGeneric** : True if collection contains generic items (on the server side); otherwise false.
+* **Items** : An array of images and albums represented by Sitefinity Content object.
+* **TotalCount** : Total number of items matching the query (filter and parentLibrary settings), while ignoring the paging settings.
