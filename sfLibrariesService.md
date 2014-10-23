@@ -21,7 +21,7 @@ Retrieves a single image or album.
 
 ### query(options)
 
-Retrieves a collection of images and albums.
+Retrieves a collection of images and albums that have been published (the items that have _Visible_ property set to true and _Status_ property set to Live).
 
 _options_ object is passed to defined the query. It has following properties:
 
