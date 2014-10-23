@@ -27,7 +27,8 @@ _options_ object is passed to defined the query. It has following properties:
 
 * **skip** : The number of items to skip before taking them in resulting data set; default is 0
 * **take** : The maximum number of items to take in resulting data set; default is 20
-* **filter** : The filter expression to apply when querying; default is null
+* **filter** : The filter expression to apply when querying; default is null. It can be either a string or a named filter object. The supported named filters are:
+ * **recent** : Returns the last 50 published items
 * **sort** : The sort expression to apply when querying; default is null
 * **parentLibrary** : The parent library within which to query; by default it is null, so it won't be taken into account
 
@@ -37,3 +38,25 @@ The function is returning a promise. If successfully resolved, the success deleg
 * **IsGeneric** : True if collection contains generic items (on the server side); otherwise false.
 * **Items** : An array of images and albums represented by Sitefinity Content object.
 * **TotalCount** : Total number of items matching the query (filter and parentLibrary settings), while ignoring the paging settings.
+
+Example: 
+
+**Querying with string filter**
+
+```JavaScript
+// will return only items with Title 'Hello world'
+var promise = sfImageService.query({
+  filter: 'Title = "Hello world'
+});
+```
+
+**Querying with named filter**
+
+```JavaScript
+// will return the last 50 published items
+var promise = sfImageService.query({
+  filter: {
+    name: 'recent'
+  }
+});
+```
