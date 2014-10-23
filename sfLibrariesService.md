@@ -29,7 +29,7 @@ _options_ object is passed to defined the query. It has following properties:
 * **take** : The maximum number of items to take in resulting data set; default is 20
 * **filter** : The filter expression to apply when querying; default is null. It can be either a string or a named filter object. The supported named filters are:
  * **recent** : Returns the last 50 published items
- * **mine** : Returns only images that are owned by current user
+ * **mine** : Returns only items that are owned by current user
 * **sort** : The sort expression to apply when querying; default is null
 * **parentLibrary** : The parent library within which to query; by default it is null, so it won't be taken into account
 
@@ -61,7 +61,7 @@ var promiseRecent = sfImageService.query({
   }
 });
 
-// will return items that belong to current user
+// will return items that belong to the current user
 var promiseMine = sfImageService.query({
   filter: {
     name: 'mine'
