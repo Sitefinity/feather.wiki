@@ -39,7 +39,7 @@ The function is returning a promise. If successfully resolved, the success deleg
 * **Items** : An array of images and albums represented by Sitefinity Content object.
 * **TotalCount** : Total number of items matching the query (filter and parentLibrary settings), while ignoring the paging settings.
 
-Example: 
+Examples: 
 
 **Querying with string filter**
 
