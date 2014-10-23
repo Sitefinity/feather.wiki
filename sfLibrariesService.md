@@ -5,20 +5,28 @@ _Pre-release documentation_
 
 **JavaScript file**: /Services/sf-libraries-service.js
 
-### sfImageService
+## sfImageService
 
 The service provides [CRUD] (http://en.wikipedia.org/wiki/Create,_read,_update_and_delete) functionality for Sitefinity Image and Album entities.
 
 Members:
 
-**upload**
+### upload
 
 Uploads a new image to Sitefinity Images module.
 
-**get**
+### get
 
 Retrieves a single image or album.
 
-** query ** 
+### query(options)
 
 Retrieves a collection of images and albums.
+
+_options_ object is passed to defined the query. It has following properties:
+
+* **skip** : The number of items to skip before taking them in resulting data set; default is 0
+* **take** : The maximum number of items to take in resulting data set; default is 20
+* **filter** : The filter expression to apply when querying; default is null
+* **sort** : The sort expression to apply when querying; default is null
+* **parentLibrary** : The parent library within which to query; by default it is null, so it won't be taken into account
