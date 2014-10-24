@@ -28,6 +28,7 @@ _options_ object is passed to defined the query. It has following properties:
 * **skip** : The number of items to skip before taking them in resulting data set; default is 0
 * **take** : The maximum number of items to take in resulting data set; default is 20
 * **filter** : The filter expression to apply when querying; default is null. It can be either a string or a named filter object. The supported named filters are:
+ * **all** : Returns all publicly visible items with no other filter
  * **recent** : Returns the last 50 published items
  * **mine** : Returns only items that are owned by current user
 * **sort** : The sort expression to apply when querying; default is null. It can be either a string or a named sort object. The supported names sort expressions are:
