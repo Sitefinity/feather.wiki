@@ -30,7 +30,11 @@ _options_ object is passed to defined the query. It has following properties:
 * **filter** : The filter expression to apply when querying; default is null. It can be either a string or a named filter object. The supported named filters are:
  * **recent** : Returns the last 50 published items
  * **mine** : Returns only items that are owned by current user
-* **sort** : The sort expression to apply when querying; default is null
+* **sort** : The sort expression to apply when querying; default is null. It can be either a string or a named sort object. The supported names sort expressions are:
+ * **newUploadedFirst** : Orders items by DateCreated in descending order
+ * **newModifiedFirst** : Orders item by LastModified in descending order
+ * **titleAtoZ** : Orders items by Title in ascending order
+ * **titleZtoA** : Orders items by Title in descending order
 * **parentLibrary** : The parent library within which to query; by default it is null, so it won't be taken into account
 
 The function is returning a promise. If successfully resolved, the success delegate will receive a following object:
