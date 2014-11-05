@@ -7,7 +7,7 @@ Sitefinity Feather introduces a modern, convention-based, mobile-first UI framew
 ## Prerequisites
 
 Add a custom nuget feed in VisualStudio:
-* In VS open Tools -> Options -> Package Manager -> Package Sources
+* In VS open Tools -> Options -> NuGet Package Manager -> Package Sources
 * Add new package source: Name: FeatherPackages | Source: http://nuget.sitefinity.com/nuget
 
 Clear the NuGet cache files. To do this:
@@ -22,7 +22,7 @@ To use Feather, you must install the respective Feather project package from the
 1. In Sitefinity Project Manager create a blank Sitefinity project. Then, open the Administration and follow the initialization steps to setup the database and create the administrator user account.
 
 2. Install the NuGet package of the Feather project. 
-   To do so, in Visual Studio navigate to _View » Other Windows » Package Manager Console_. Use the following
+   To do so, in Visual Studio navigate to _View » Other Windows » Package Manager Console_. Select FeatherPackages as the Package source. Enter the following
 command to install Feather in your Sitefinity project:
 
   Install-Package Telerik.Sitefinity.Feather
