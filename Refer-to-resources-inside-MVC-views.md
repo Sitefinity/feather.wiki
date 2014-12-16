@@ -48,7 +48,7 @@ In order to register the foundation script in the view, you must use the followi
 @Html.Script(Url.WidgetContent("js/foundation.init.js"))
  ```
 
-Next, Feather will look for the script in the SitefinityWebApp and if it is not presented there finally we will search the embedded resources for it.
+In case you have based your page on teh Foundation package Feather will search the ~ResourcePackages/Foundation folder with biggest priority for this script. Next, Feather will look for the script in the SitefinityWebApp and if it is not presented there, finally it will search the embedded resources for it.
 
 Likewise you can use the following code to resolve script from the MVC folder:
 
