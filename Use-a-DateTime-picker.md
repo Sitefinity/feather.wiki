@@ -1,4 +1,4 @@
-By default DateTime picker is used by the timespan selector. For more information, see [Use a timespan selector](http://). However you could also use the DateTime picker in your own selector. The following tutorial explains the main properties of the DateTime picker and how to use it.
+By default DateTime picker is used by the timespan selector. For more information, see [Use a timespan selector](https://github.com/Sitefinity/feather/wiki/Use-a-TimeSpan--selector). However you could also use the DateTime picker in your own selector. The following tutorial explains the main properties of the DateTime picker and how to use it.
 
 ![DateTime picker](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/datetimePicker.JPG)
 
