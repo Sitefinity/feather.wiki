@@ -10,7 +10,7 @@ Then add the attribute **sf-multiselect="true"** as shown in the code below for 
 
  ```html
 <sf-list-selector sf-page-selector sf-multiselect="true" sf-sortable="true" sf-selected-ids="ids" sf-selected-items="slectedItems"></sf-list-selector>
-    ```
+ ```
     
 You have to use the **sf-selected-ids** and **sf-selected-items** attributes to access the arrays of pages and their ids. Again as in the single-selection mode you must have scope properties added in your widget's controller as shown below:
 
@@ -26,7 +26,7 @@ public string SelectedIds
     get;
     set;
 }
-</code></pre>
+ </code></pre>
 
 Then add the following code in the designer's controller:
 
