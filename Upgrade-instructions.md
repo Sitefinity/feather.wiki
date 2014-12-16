@@ -1,0 +1,102 @@
+In this article, you can get acquainted with all API breaking changes, related to the Feather module, introduced with Sitefinity 7.3. The API changes include  Feather services, selectors, and directives' names, so that name collision of the MVC widgets based on Feather framework is avoided. As a result, you now use a naming convention where services, selectors, and directives' names are now prefixed with **sf**.
+You need to update the following groups of files in accordance with the naming convention, as shown below.
+
+1. **Before Sitefinity upgrade**:
+ 1. Backup any filed that you have modified in the ~\ResourcePackages directory.
+ 1. Uninstall the Feather package.
+ 1. Upgrade Sitefinity.
+
+1. Restore your backup up files in the resource packages folder.
+
+1. **DesignerView.[Simple/Settings].json** files
+Update the paths to the Feather built-in services, selectors and directives, as shown in the table below:	
+
+*  new path for "Services/services.js" is "**client-components/selectors/common/sf-**services.js"
+* new path for  "Services/flat-taxon-service.js", is "**client-components/selectors/taxonomies/sf-**flat-taxon-service.js"
+*  new path for  "Services/taxonomy-service.js" is "**client-components/selectors/taxonomies/sf-**taxonomy-service.js"
+* new path for  "Selectors/selectors.js" is "**client-components/selectors/common/sf-**selectors.js"
+ * new path for "Selectors/list-selector.js" is "**client-components/selectors/common/sf-**list-selector.js"
+ * new path for "Selectors/taxon-selector.js" is "**client-components/selectors/taxonomies/sf-**taxon-selector.js"
+
+       For details, see [List of Selectors scripts](http://wiki.sitefinity.com/wiki/141/list-of-selectors-scripts)
+
+1. Replace **services** in the module names of Feather services with **sfServices**. 
+When declaring modules requiring **sfServices** service, use the following code:
+      ```js
+      angular.module('[module_name]').requires.push(‘sfServices’)
+      ```
+
+     instead of:
+
+     ```js
+     angular.module('[module_name]').requires.push(‘services’)
+     ``` 
+1. Replace **selectors** in the modules names of Feather selectors with **sfSelectors**. 
+When declaring modules requiring **sfSelectors** directive, use the following code:
+      ```js
+      angular.module('[module_name]').requires.push(‘sfSelectors’)
+      ```
+
+     instead of:
+
+     ```js
+     angular.module('[module_name]').requires.push(‘selectors’)
+     ``` 
+1. Changes in Feather directives name. In the views, use following code:
+
+	```html
+       <sf-list-selector></sf-list-selector>
+       ```
+
+       instead of
+
+       ```html
+       <list-selector></list-selector>
+       ```
+       
+      and 
+
+       ```html
+	<sf-taxon-selector></sf-taxon-selector>		
+         ```            
+       instead of
+ 
+    ```html
+	<taxon-selector></taxon-selector>		
+         ```
+1. Changes in the attributes names of the Feather directive :
+       
+ Change the sfListSelector attributes as shown in the table below:		             
+* selectedItemId changed to sfSelectedItemId		
+* selectedItem changed to sfSelectedItem		
+ * selectedItems changed to sfSelectedItems		
+ * selectedIds changed to sfSelectedIds		
+ * provider changed to new sfProvider		
+* identifierField changed to sfIdentifierField		
+* change changed to sfChange		
+ * sortable changed to sfSortable
+* itemType changed to sfItemType		
+
+   The list selector declaration in HTML must look as follows:
+
+   ```html
+<sf-list-selector sf-selecteditem-id="selectedItemId" 
+                             sf-selected-item="selectedItem" 
+                             sf-selected-items="selectedItems" 
+                             sf-selected-ids="selectedIds" 
+                             sf-provider="provider" 
+                             sf-identifier-field="identifierField" 
+                             sf-change="change" 
+                             sf-sortable="true" 
+                             sf-item-type="itemType"> 
+</sf-list-selector>
+```
+
+1. API changes in the “modal” directive.
+The change is related to the way the "modal" directive loads a dialog in a modal window. The old mechanism used **open-button** attribute for opening a modal window and is now deprecated. You now must use the new method **$openModalDialog** that you use to open the modal window.
+
+In the following example, you invoke the **$openModalDialog** method when you click the *Select* link button. As a result, the modal window that you declared in the **templateUrl** attribute of the template is opened. Following is a sample code illustrating how you open the modal window:
+```html
+       <a ng-click="$openModalDialog()">Select</a>
+       <div modal template-url="/MVC/Scripts/Directives/[Template].html" existing-scope="true">
+```
