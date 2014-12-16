@@ -40,6 +40,10 @@
 
    * [How to create custom designer view for Dynamic content MVC widgets] (https://github.com/Sitefinity/feather/wiki/How-to-customize-the-view-of-the-Dynamic-content-MVC-widget)
 
+   * [How to customize an existing field in Dynamic content MVC widget] (https://github.com/Sitefinity/feather/wiki/How-to-customize-an-existing-field-in-Dynamic-content-MVC-widget)
+
+   * [How to customize the view of the Dynamic content MVC widget] (https://github.com/Sitefinity/feather/wiki/How-to-customize-the-view-of-the-Dynamic-content-MVC-widget)
+
 ### Widget designers
 
    * [Create a custom designer view](https://github.com/Sitefinity/feather/wiki/Create-a-custom-designer-view)
