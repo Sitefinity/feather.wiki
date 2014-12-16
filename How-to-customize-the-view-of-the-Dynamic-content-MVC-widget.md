@@ -28,6 +28,6 @@ Depending on whether you want to customize the List or Detail views, you can use
 
 **NOTE**: The new template will be available only for new dynamic content types. If you want to apply it for current dynamic content types, you need to regenerate the widget templates. Go to Administration -> Module builder and click your dynamic content type. Click the Finish button and in the dialog check the option to *Update widget templates as well* to as shown in the picture below:
 
-![Image title](/FeatherImages/changeDynamicTemplate.JPG)
+![Image title](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/changeDynamicTemplate.JPG)
 
 From now on when you open the list view of the dynamic content type - you will see the modified template.
