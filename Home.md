@@ -24,6 +24,22 @@
 
    * [Helper methods for enabling the Inline Editing feature] (https://github.com/Sitefinity/feather/wiki/Helper-methods-for-enabling-the-Inline-Editing-feature)
 
+#### Dynamic widget
+
+   * [Filter dynamic content items by URL] (https://github.com/Sitefinity/feather/wiki/Filter-dynamic-content-items-by-URL)
+
+   * [Filter dynamic content items by Related data items via the URL] (https://github.com/Sitefinity/feather/wiki/Filter-dynamic-content-items-by-Related-data-items-via-the-URL)
+
+   * [Highlight filtered dynamic content items by URL] (https://github.com/Sitefinity/feather/wiki/Highlight-filtered-dynamic-content-items-by-URL)
+
+   * [How to access properties of the DynamicContentItem] (https://github.com/Sitefinity/feather/wiki/How-to-access-properties-of-the-DynamicContentItem)
+
+   * [How to change the view of a specific field in a single Dynamic content MVC widget] (https://github.com/Sitefinity/feather/wiki/How-to-change-the-view-of-a-specific-field-in-a-single-Dynamic-content-MVC-widget)
+
+   * [How to change the view of a specific field in all Dynamic content MVC widgets] (https://github.com/Sitefinity/feather/wiki/How-to-change-the-view-of-a-specific-field-in-all-Dynamic-content-MVC-widgets)
+
+   * [How to create custom designer view for Dynamic content MVC widgets] (https://github.com/Sitefinity/feather/wiki/How-to-customize-the-view-of-the-Dynamic-content-MVC-widget)
+
 ### Widget designers
 
    * [Create a custom designer view](https://github.com/Sitefinity/feather/wiki/Create-a-custom-designer-view)
@@ -68,6 +84,17 @@
 
    * [DevMagazine site overview](https://github.com/Sitefinity/feather/wiki/DevMagazine-site-overview)
    
+### User Guide
+
+   * [User Guide: Content Block MVC Widget](https://github.com/Sitefinity/feather/wiki/User-Guide:-Content-Block-MVC-Widget)
+
+   * [Use images from Sitefinity libraries in Feather Content block widget](https://github.com/Sitefinity/feather/wiki/Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget)
+
+   * [User Guide: Dynamic Content MVC Widget](https://github.com/Sitefinity/feather/wiki/User-Guide:-Dynamic-Content-MVC-Widget)
+
+   * [User Guide: Navigation MVC Widget](https://github.com/Sitefinity/feather/wiki/User-Guide:-Navigation--MVC-Widget)
+
+   * [User Guide: News MVC Widget](https://github.com/Sitefinity/feather/wiki/User-Guide:-News-MVC-Widget)
 
 ### Advanced
 
