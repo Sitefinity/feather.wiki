@@ -1,4 +1,4 @@
-In different scenarios you may want to change the way a particular field is displayed in all or a single Dynamic content MVC widgets. For a single Dynamic content MVC widget, see [How to change How to change the view of a specific field in a single Dynamic content MVC widget](http://).The following article gives you a step-by-step tutorial how to achieve change for all Dynamic content MVC widgets.
+In different scenarios you may want to change the way a particular field is displayed in all or a single Dynamic content MVC widgets. For a single Dynamic content MVC widget, see [How to change the view of a specific field in a single Dynamic content MVC widget](https://github.com/Sitefinity/feather/wiki/How-to-change-the-view-of-a-specific-field-in-a-single-Dynamic-content-MVC-widget). The following article gives you a step-by-step tutorial how to achieve change for all Dynamic content MVC widgets.
 
 **PREREQUISITES**: You have downloaded the Traveling Agency Feather Sandbox.
 
