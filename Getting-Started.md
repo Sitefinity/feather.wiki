@@ -93,5 +93,3 @@ To do this, open your web.config file and add the following binding redirects:
 Fill the **newVersion** attributes with versions of the assemblies that are in the bin folder of your Sitefinity web application project.
 
 __NOTE__:  Avoid duplications of binding redirects.
-
-[FAQ]
