@@ -32,7 +32,7 @@ angular.module('designer').requires.push('sfSelectors');
 <sf-list-selector sf-page-selector sf-selected-item="selectedItem" sf-selected-item-id="selectedId" />
     ```
 
-You can use the attributes **sf-selected-item** and **sf-selected-item-id** to access the selected value. If multiple selection of items is enabled, you must use  **sf-selected-items** and **sf-selected-ids**. For more information on multiple selection of items, see [Using a multiple items selector](http://).
+You can use the attributes **sf-selected-item** and **sf-selected-item-id** to access the selected value. If multiple selection of items is enabled, you must use  **sf-selected-items** and **sf-selected-ids**. For more information on multiple selection of items, see [Using a multiple items selector](https://github.com/Sitefinity/feather/wiki/Use-a-multiple-content-item-selector).
 
 The values of the attributes are scope properties that you must have added in your widgets controller:
 
