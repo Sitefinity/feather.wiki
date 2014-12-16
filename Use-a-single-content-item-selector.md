@@ -144,6 +144,6 @@ The template will be compiled with the scope of the **sf-list-selector** directi
 
 With that tutorial you are ready to build single-item selectors for your MVC widgets.
 
-To see how to create specific selectors tutorials, see [dynamic items selector] (https://github.com/Sitefinity/feather/wiki/Use-a-dynamic-items-selector), [news selector](https://github.com/Sitefinity/feather/wiki/How-to-use-a-news-selector), [taxon selector](https://github.com/Sitefinity/feather/wiki/How-to-use-a-taxon-selector), [hierarchical taxon selector](https://github.com/Sitefinity/feather/wiki/Use-a-hierarchical-taxon-selector), [page selector](http://) to your designer's view. 
+To see how to create specific selectors tutorials, see [dynamic items selector] (https://github.com/Sitefinity/feather/wiki/Use-a-dynamic-items-selector), [news selector](https://github.com/Sitefinity/feather/wiki/How-to-use-a-news-selector), [taxon selector](https://github.com/Sitefinity/feather/wiki/How-to-use-a-taxon-selector), [hierarchical taxon selector](https://github.com/Sitefinity/feather/wiki/Use-a-hierarchical-taxon-selector), [page selector](https://github.com/Sitefinity/feather/wiki/Use-a-page-selector) to your designer's view. 
 
 For more information on multiple selection of items, see [Using a multiple items selector](http://).
