@@ -2,9 +2,9 @@
 
    * [Getting Started](https://github.com/Sitefinity/feather/wiki/Getting-Started)
 
-   * [FAQ](https://github.com/Sitefinity/feather/wiki/FAQ)
-
    * [Upgrade instructions](https://github.com/Sitefinity/feather/wiki/Upgrade-instructions)
+
+   * [FAQ](https://github.com/Sitefinity/feather/wiki/FAQ)
 
 ### Widgets
 
