@@ -2,7 +2,7 @@ Similar to filtering the related data items for standart widgets, Dynamic MVC wi
 
 **Prerequisites:** Make sure that you have added Related data of type News to the Cities dynamic content type and name the field "CityGuide". See the image below:
 
-![Image title](/FeatherImages/CityGuideRelatedData.JPG)
+![Image title](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/CityGuideRelatedData.JPG)
 
 1.Create new page with name RelatedData that uses the Bootstrap.default template.
 
@@ -40,4 +40,4 @@ http://domain:xxxx/relateddata/bulgaria/plovdiv
 
 As a result you will be navigated to the detail view of the city and news items will be filtered so that only those which are related to the city are displayed. See image below for example:
 
-![Image title](/FeatherImages/relatedNews.JPG)
+![Image title](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/relatedNews.JPG)
