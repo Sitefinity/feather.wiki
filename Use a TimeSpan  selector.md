@@ -1,7 +1,7 @@
 In many cases you may need to filter content items by the date and time when they are Published. This tutorial demonstrates how to add a timespan selector in a MVC widget designer's view. For more detailed information on selectors in MVC Feather, see the basic principles of [using a content selector](https://github.com/Sitefinity/feather/wiki/Use-a-single-content-item-selector).
 
 The image below shows a timespan selector in the designer of the News widget:
-![Image title](/FeatherImages/dateTimeSelector.JPG)
+![DateTime selector](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/dateTimeSelector.JPG)
 
 ### Adding a Timespan selector
 
@@ -54,13 +54,13 @@ When chosen, returns all the content items that are public no matter when.
 
 Filters content items that are published till a time period.
 
-![Image title](/FeatherImages/TimeToNow.JPG)
+![Time period](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/TimeToNow.JPG)
 
 * Custom range:
 
 Filters content items that are published between a custom specified start and end dates.
 
-![Image title](/FeatherImages/customRange.JPG)
+![Custom range](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/customRange.JPG)
 
 The returned value is an object of type timeSpanItem() with the following properties: 
 
@@ -89,5 +89,5 @@ this.displayText = '';
 
 The image below shows displayText "Last 2 weeks":
 
-![Image title](/FeatherImages/dateTimeSelectorDisplayText.JPG)
+![Display selected text](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/dateTimeSelectorDisplayText.JPG)
 
