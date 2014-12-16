@@ -48,7 +48,7 @@ According to your preferences you could filter the items based on three differen
 
 When chosen, returns all the content items that are public no matter when.
 
-![Image title](/FeatherImages/dateTimeSelector.JPG)
+![Any time](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/dateTimeSelector.JPG)
 
 * Period to now:
 
