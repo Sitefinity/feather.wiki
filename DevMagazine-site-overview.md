@@ -10,7 +10,7 @@ The *DevMagazine* site is an online magazine where you can read technical articl
  To filter articles by topics, just select any of the menu items (topics) in the navigation bar. 
 
   * By issues to which the articles are associated. 
- To filter the articls by issue, from the navigation bar select *Issues* and select an issue. 
+ To filter the articles by issue, from the navigation bar select *Issues* and select an issue. 
 
   * By authors - you can find all articles written by a specific author. 
   For each article, you can see information about its author - short biography, job title, avatar, and so on. To search by author, on the home page scroll and find the *Authors* section. When you click on the author's image or name, you are redirected to the author's details, which includes all articles written by the author. 
@@ -36,7 +36,7 @@ Similar to any Sitefinity site, the *DevMagazine* demo site is organized by page
 
 #### Navigation
 
-The *DevMagazine* demo site has fixed navigation to make filtering of the articles by topics easier and the search capabilities faster. As this navigation is part of every page, you drag the Feather *Navigation* widget on the page template itself. Each topic represents a tag and each article is classified by a tag field. The filtering is achieved by the taxonomy selector provided by Sitefinity Feather. In the selector, you can filter by tags each particular Feather widget, for exmaple *News*. 
+The *DevMagazine* demo site has fixed navigation to make filtering of the articles by topics easier and the search capabilities faster. As this navigation is part of every page, you drag the Feather *Navigation* widget on the page template itself. Each topic represents a tag and each article is classified by a tag field. The filtering is achieved by the taxonomy selector provided by Sitefinity Feather. In the selector, you can filter by tags each particular Feather widget, for example *News*. 
 
 #### Articles
 
