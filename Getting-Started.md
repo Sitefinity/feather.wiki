@@ -94,4 +94,4 @@ Fill the **newVersion** attributes with versions of the assemblies that are in t
 
 __NOTE__:  Avoid duplications of binding redirects.
 
-[FAQ](https://github.com/Sitefinity/feather/wiki/FAQ)
+[FAQ](FAQ)
