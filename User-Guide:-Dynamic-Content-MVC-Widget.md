@@ -1,6 +1,6 @@
 If you have created and activated a dynamic module, the system automatically creates a widget and displays the widget in the content widget group. You use the widget to select which of your dynamic content to display on the website and to choose how to display the content.
 
-**PREREQUISITES**: You have created at least one dynamic content type. For more information, see [Dynamic modules](http://www.sitefinity.com/documentation/documentationarticles/using-your-custom-module).
+**PREREQUISITES**: You have created at least one dynamic content type. For more information, see [Dynamic modules](http://docs.sitefinity.com/overview-dynamic-modules-and-the-module-builder).
 
 After you have dragged the widget on your page you must configure it to display content types. The following tutorial assumes you have dynamic content type with name Countries.
 
