@@ -7,7 +7,6 @@
 * Ability to control the generated widget markup (scaffolding)
 * Advanced filtering by URL (related data, taxonomies, hierarchical types
 
-
 ### Content Selectors on AngularJS
 * Page selector
 * Dynamic content selector
