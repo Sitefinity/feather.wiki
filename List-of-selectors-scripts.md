@@ -1,5 +1,3 @@
-##List of selectors scripts##
-
 The following article lists all available scripts according to the selectors structure:
 
 * client-components/selectors
