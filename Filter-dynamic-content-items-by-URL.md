@@ -18,7 +18,7 @@ As a result the widget designer changes and notifies you that Cities will be dis
 
 ![Cities Designer](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/CitiesDesigner.JPG)
 
-You can also select the countries to filter by using the dynamic item selector from the *From selected countries only...* radio button. For more information, see [Use the dynamic item selector](http://).
+You can also select the countries to filter by using the dynamic item selector from the *From selected countries only...* radio button. For more information, see [Use the dynamic item selector](https://github.com/Sitefinity/feather/wiki/Use-a-dynamic-items-selector).
 
 4.Publish the page and view it on the frontend.
 
