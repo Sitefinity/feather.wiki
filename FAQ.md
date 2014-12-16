@@ -22,7 +22,7 @@ Feather officially supports Pure MVC mode. In this mode you can benefit from Fea
 
 ### I think I found a bug! What should I do?
 
-Feather is hosted on GitHub and we provide support for it through the “Issues” feature of GitHub. All issues and requests related to Feather are handled by the teams working on the project.
+Feather is hosted on GitHub and we provide support for it through the “Issues” feature of GitHub. As an alternative you can open a support ticket. All issues and requests related to Feather are handled by the teams working on the project.
 
 ### I am a Frontend developer – do I need deep knowledge on Sitefinity to work with Feather?
 
@@ -30,6 +30,9 @@ In Feather, you use a new convention-based approach for packaging your CSS, imag
 
 Thus, you, as a frontend developer, only need basic knowledge for creating and editing pages and page templates in Sitefinity to use Feather.
 
+### Which are the widgets that come out-of-the-box with Feather?
+
+Feather comes with several widgets out-of-the-box - News, Navigation and Content block. Also if you have created a dynamic content type, Dynamic content MVC widget will be automatically created. See the User Guide section for details on the widgets capabilities.
 
 ### I dragged and dropped the new widgets on a page but they are not styled. What should I do?
 
@@ -41,18 +44,6 @@ To benefit from the frontend packages, you need to base a page on a page templat
 
 No. Feather includes a Toolbox Manager module that enables you to choose the widgets you want to use and how you want to use them. Sitefinity maintains the feature parity between WebForm widgets and new MVC widgets going forward.
 
-### Why open source?
-
-There are several reasons for this. As frontend work is related to heavy customizations, we aim at enabling you to fork Project Feather and use it the way you need to use it. We also want you to see how we approach front-end development and expose what we think are best practices. Finally, while we do not expect or rely on you to contribute, we will be more than happy to review and accept pull requests.
-
-### How will you support Project Feather?
-
-Project Feather will be hosted on Github and we will be providing support through the “Issues” feature of Github. It will be supported by the teams working on the project.
-
-### Why is this a separate project and not just released as part of Sitefinity 7.2?
-
-Unsurprisingly, about 90% of all customizations in Sitefinity are related to frontend development. Knowing how heavily Sitefinity is customized in this area, we wanted to get the community involved. This is one of the big reasons we are making it open source. We want the project direction to be largely driven by the people using Sitefinity on daily basis. We want you to see what are we doing and to have a say in the direction we take.
-
 ### How to create custom widget with Feather?
 
 Apart from the built-in widgets Feather provides the capability to create your own custom widget. For more information, see [Create a “Hello World” MVC widget in a separate assembly](https://github.com/Sitefinity/feather/wiki/Create-a-%E2%80%9CHello-World%E2%80%9D-MVC-widget-in-a-separate-assembly).
@@ -60,3 +51,15 @@ Apart from the built-in widgets Feather provides the capability to create your o
 ### What are the Feather packages and how to use them?
 
 Feather provides the ability to base your design on one of the most popular Css/Front-end frameworks like Bootstrap, Foundation, SemanticUI, etc. This is achieved by the introduction of resource packages. For more information, see [Feather resource packages](https://github.com/Sitefinity/feather/wiki/Feather-resource-packages).
+
+### How to register scripts and styles in MVC views?
+
+You must use the @Html.Script method to register resources in MVC views. See [How to register scripts and styles in MVC view](http://) for more information.
+
+### Can I use a selector outside of an MVC widget?
+
+Yes, you can. Follow the steps in [Use content selectors outside of a widget designer's view](enter url or page name) to see how.
+
+### What are the different ways to filter dynamic content items?
+
+Feather provides a large number of filter options according to your requirements. You can [filter dynamic content items by URL](http://) or if your dynamic content item is using related data you can [filter it by related data items via the url](http://). In addition according to your needs you can [highlight filtered dynamic content items by URL](http://).
