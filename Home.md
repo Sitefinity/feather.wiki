@@ -62,17 +62,27 @@
 
 ### Content selectors
 
+   * [Use content selectors outside of a widget designer's view] (https://github.com/Sitefinity/feather/wiki/Use-content-selectors-outside-of-a-widget-designer's-view)
+
    * [Use a single content item selector] (https://github.com/Sitefinity/feather/wiki/Use-a-single-content-item-selector)
+
+   * [Use a multiple content item selector] (https://github.com/Sitefinity/feather/wiki/Use-a-multiple-content-item-selector)
 
    * [Use a news selector] (https://github.com/Sitefinity/feather/wiki/Use-a-news-selector)
 
-   * [Use a taxon selector] (https://github.com/Sitefinity/feather/wiki/Use-a-taxon-selector)
+   * [Use a page selector] (https://github.com/Sitefinity/feather/wiki/Use-a-page-selector)
+
+   * [Use a flat taxon selector] (https://github.com/Sitefinity/feather/wiki/Use-a-flat-taxon-selector)
+
+   * [Use a hierarchical taxon selector] (https://github.com/Sitefinity/feather/wiki/Use-a-hierarchical-taxon-selector)
 
    * [Use a dynamic items selector] (https://github.com/Sitefinity/feather/wiki/Use-a-dynamic-items-selector)
 
    * [Use a DateTime picker] (https://github.com/Sitefinity/feather/wiki/Use-a-DateTime-picker)
 
    * [Use a TimeSpan selector] (https://github.com/Sitefinity/feather/wiki/Use-a-TimeSpan--selector)
+
+   * [List of selectors scripts] (https://github.com/Sitefinity/feather/wiki/List-of-selectors-scripts)
 
 ### Packages and layout files
 
