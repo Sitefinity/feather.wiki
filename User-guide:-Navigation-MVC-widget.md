@@ -1,4 +1,4 @@
-Use this widget to display website navigation with MVC. The widget displays only visible pages.
+Use this widget to display website navigation with MVC. The widget displays only visible pages. 
 
 After you have dragged the Navigation widget on your page you must configure it to display navigation links. 
 
