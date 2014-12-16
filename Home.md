@@ -4,6 +4,8 @@
 
    * [FAQ](https://github.com/Sitefinity/feather/wiki/FAQ)
 
+   * [Upgrade instructions](https://github.com/Sitefinity/feather/wiki/Upgrade-instructions)
+
 ### Widgets
 
    * [Create a MVC List widget](https://github.com/Sitefinity/feather/wiki/Create-a-MVC-List-widget)
