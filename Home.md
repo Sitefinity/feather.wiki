@@ -24,7 +24,7 @@
 
    * [Helper methods for enabling the Inline Editing feature] (https://github.com/Sitefinity/feather/wiki/Helper-methods-for-enabling-the-Inline-Editing-feature)
 
-#### Dynamic widget
+##### Dynamic widget
 
    * [Filter dynamic content items by URL] (https://github.com/Sitefinity/feather/wiki/Filter-dynamic-content-items-by-URL)
 
@@ -70,6 +70,10 @@
 
    * [Use a dynamic items selector] (https://github.com/Sitefinity/feather/wiki/Use-a-dynamic-items-selector)
 
+   * [Use a DateTime picker] (https://github.com/Sitefinity/feather/wiki/Use-a-DateTime-picker)
+
+   * [Use a TimeSpan selector] (https://github.com/Sitefinity/feather/wiki/Use-a-TimeSpan--selector)
+
 ### Packages and layout files
 
    * [Feather resource packages](https://github.com/Sitefinity/feather/wiki/Feather-resource-packages)
@@ -99,5 +103,7 @@
 ### Advanced
 
    * [Refer to resources inside MVC views](https://github.com/Sitefinity/feather/wiki/Refer-to-resources-inside-MVC-views)
+
+   * [Priorities for resolving MVC widgets views](https://github.com/Sitefinity/feather/wiki/Priorities-for-resolving-MVC-widgets-views)
 
    * [VirtualFile structure explained](https://github.com/Sitefinity/feather/wiki/VirtualFile-structure-explained)
