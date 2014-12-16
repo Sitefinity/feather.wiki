@@ -30,7 +30,7 @@ The same way you can register any other JavaScript libraries (just pointing the 
 @Html.Script("http://netdna.bootstrapcdn.com/bootstrap/3.0.3/js/bootstrap.min.js")
  ```
 
-###Register embedded resources
+###Take advantage of the Feather routing when registering resources
 
 If you want to reference out-of-the-box MVC controls scripts that come with Feather, you can use the following snippet:
 
