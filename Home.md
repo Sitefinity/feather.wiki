@@ -4,8 +4,6 @@
 [**Upgrade Instructions**](upgrade-instructions)  
 [**FAQ**](FAQ)
 
-***
-
 **Use Stock Widgets**  
 >[Content Block](Content-Block-MVC-Widget)  
 [Navigation](Navigation--MVC-Widget)  
@@ -14,7 +12,7 @@
 [Images in Content Block](Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget)
 
 **Customize Stock Widgets**  
-[Change widget templates](Change-MVC-widget-templates)  
+>[Change widget templates](Change-MVC-widget-templates)  
 [Add related data to News widget](Add-related-data-to-News-widget)  
 [Add predefined styles to widget](Adding-predefined-styles-to-widget)  
 [Change the view of a specific field] (How-to-change-the-view-of-a-specific-field-in-a-single-Dynamic-content-MVC-widget)  
@@ -24,27 +22,25 @@
 [Modify field scaffolding] (How-to-change-the-view-of-a-specific-field-in-all-Dynamic-content-MVC-widgets)  
 
 **Utilize layouts and packages**  
-[Page templates based on layouts](Page-templates-based-on-layout-files-with-Feather)  
+>[Page templates based on layouts](Page-templates-based-on-layout-files-with-Feather)  
 [Resource packages](Feather-resource-packages)  
 [Create a layout file](Create-a-layout-file)  
 [Customize grid controls](Add-customizable-grid-controls-based-on-simple-HTML)  
 
 **Filter by URL**  
-[Filter dynamic content items](Filter-dynamic-content-items-by-URL)  
+>[Filter dynamic content items](Filter-dynamic-content-items-by-URL)  
 [Filter by related data](Filter-dynamic-content-items-by-Related-data-items-via-the-URL)  
 [Highlight filtered items](Highlight-filtered-dynamic-content-items-by-URL)  
 
 **Create Custom widgets**  
-[Create a widget in separate assembly](Create-a-%E2%80%9CHello-World%E2%80%9D-MVC-widget-in-a-separate-assembly)  
+>[Create a widget in separate assembly](Create-a-%E2%80%9CHello-World%E2%80%9D-MVC-widget-in-a-separate-assembly)  
 [Implement a Master Detail content controller] (How-to-implement-a-Master-Detail-content-controller)  
 [Filter by category or tag] (How-to-implement-action-that-filters-by-category-or-tag)  
 [Get localized data] (Helper-methods-for-getting-localized-data)  
 [Enable Inline Editing] (Helper-methods-for-enabling-the-Inline-Editing-feature)  
 
-
-
 **Modify Widget designers**  
-[Create a custom designer view](Create-a-custom-designer-view)  
+>[Create a custom designer view](Create-a-custom-designer-view)  
 [Override the default WD buttons] (Overriding-the-default-widget-designer-buttons)  
 [Extend widget designers](Extend-widget-designer-with-additional-client-logic)  
 [Pass server data](Pass-server-data-to-widget-designer-views)  
@@ -54,7 +50,7 @@
 [Customize the property editor ] (Customize-properties-displayed-inside-the-property-editor)
 
 **Use Content selectors**  
-[News selector](Use-a-news-selector)  
+>[News selector](Use-a-news-selector)  
 [Page selector](Use-a-page-selector)  
 [Flat taxon selector](Use-a-flat-taxon-selector)  
 [Hierarchical taxon selector](Use-a-hierarchical-taxon-selector)  
@@ -67,10 +63,10 @@
 [List of selectors scripts](List-of-selectors-scripts)  
 
 **Advanced**  
-[Refer to resources inside views](Refer-to-resources-inside-MVC-views)  
+>[Refer to resources inside views](Refer-to-resources-inside-MVC-views)  
 [Priorities for resolving views](Priorities-for-resolving-MVC-widgets-views)  
 [VirtualFile structure explained](VirtualFile-structure-explained)  
 
 **Samples**  
-[Create a MVC List widget](Create-a-MVC-List-widget)  
+>[Create a MVC List widget](Create-a-MVC-List-widget)  
 [Complete website](DevMagazine-site-overview)  
