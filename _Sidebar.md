@@ -45,15 +45,15 @@
 **Use Content selectors**  
 [News selector](Use-a-news-selector)  
 [Page selector](Use-a-page-selector)  
-[Flat taxon selector] (Use-a-flat-taxon-selector)  
-[Hierarchical taxon selector] (Use-a-hierarchical-taxon-selector)  
-[Dynamic items selector] (Use-a-dynamic-items-selector)  
-[DateTime picker] (Use-a-DateTime-picker)  
-[TimeSpan selector] (Use-a-TimeSpan--selector)  
-[Use a single content item selector] (Use-a-single-content-item-selector)  
-[Use a multiple content item selector] (Use-a-multiple-content-item-selector)  
+[Flat taxon selector](Use-a-flat-taxon-selector)  
+[Hierarchical taxon selector](Use-a-hierarchical-taxon-selector)  
+[Dynamic items selector](Use-a-dynamic-items-selector)  
+[DateTime picker](Use-a-DateTime-picker)  
+[TimeSpan selector](Use-a-TimeSpan--selector)  
+[Use a single content item selector](Use-a-single-content-item-selector)  
+[Use a multiple content item selector](Use-a-multiple-content-item-selector)  
 [Use content selectors in your frontend pages] (Use-content-selectors-outside-of-a-widget-designer's-view)  
-[List of selectors scripts] (List-of-selectors-scripts)  
+[List of selectors scripts](List-of-selectors-scripts)  
 
 **Advanced**  
 
