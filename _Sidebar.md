@@ -32,7 +32,7 @@
 [Add custom commands](Add-custom-commands-for-editing-widget-with-Feather)  
 [Use the old designer](Use-the-old-WebForms-widget-designer-with-Feather-widgets)  
 [Use a custom window](Use-a-custom-widget-designer-window)  
-[Customize properties displayed inside the property editor ] (Customize-properties-displayed-inside-the-property-editor)
+[Customize the property editor ] (Customize-properties-displayed-inside-the-property-editor)
 
 **Advanced**  
 [Customize the default Dynamic Content views] (How-to-customize-the-view-of-the-Dynamic-content-MVC-widget)
