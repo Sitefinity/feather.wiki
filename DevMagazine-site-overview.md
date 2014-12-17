@@ -80,7 +80,7 @@ As any website nowadays, the *DevMagazine* demo site provides a social share wid
 
 * Microsoft SQL Server Express and SQL Server 2008R2 or later versions
 
-**NOTE**: If you do not have an SQL Server Express installed on your computer, you can download it from the [Microsoft official site](www.microsoft.com/express/database/).
+**NOTE**: If you do not have an SQL Server Express installed on your computer, you can download it from the [Microsoft official site](http://www.microsoft.com/en-us/server-cloud/products/sql-server-editions/sql-server-express.aspx).
 
 ### Prerequisites
 
