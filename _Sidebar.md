@@ -29,6 +29,7 @@
 
 **Widget designers**  
 [Create a custom designer view](Create-a-custom-designer-view)
+[Overriding the default widget designer buttons] (Overriding-the-default-widget-designer-buttons)
 
    * [Extend widget designer with additional client logic](Extend-widget-designer-with-additional-client-logic)
 
