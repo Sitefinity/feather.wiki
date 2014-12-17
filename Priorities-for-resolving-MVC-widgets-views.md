@@ -4,12 +4,12 @@ The following list shows ways to resolve views for widgets with priority from hi
 
 1.ResourcePackages folder
 
-Feather provides the ability to base your design on one of the most popular Css/Front-end frameworks like [Bootstrap](http://getbootstrap.com/), [Foundation](http://foundation.zurb.com/), [SemanticUI](http://semantic-ui.com/), etc. This is achieved by the introduction of [resource packages](Feather-resource-packages). 
+Feather provides the ability to base your design on one of the most popular Css/Front-end frameworks like [Bootstrap](http://getbootstrap.com/), [Foundation](http://foundation.zurb.com/), [SemanticUI](http://semantic-ui.com/), etc. This is achieved by the introduction of [resource packages](https://github.com/Sitefinity/feather/wiki/Feather-resource-packages). 
 The following structure  is introduced in the web application to enable packaging of resources: 
 
 ~/ResourcePackages/[Package Name]/
 
-You can have several packages with different package names. A page template can use one package. For more information on Feather page templates, see [Page templates based on layout files with Feather](Page-templates-based-on-layout-files-with-Feather).
+You can have several packages with different package names. A page template can use one package. For more information on Feather page templates, see [Page templates based on layout files with Feather](https://github.com/Sitefinity/feather/wiki/Page-templates-based-on-layout-files-with-Feather).
 
 2.MVC folder
 

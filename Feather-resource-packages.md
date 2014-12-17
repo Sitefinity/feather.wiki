@@ -2,9 +2,9 @@ Feather provides the ability to base your design on one of the most popular Css/
 
 A new folder structure is introduced in the web application to enable packaging of resources: _~/ResourcePackages/[Package Name]/_
 
-You can have several packages with different package names. A page template can use one package. For more information on Feather page templates, see [Page templates based on layout files with Feather](Page-templates-based-on-layout-files-with-Feather).
+You can have several packages with different package names. A page template can use one package. For more information on Feather page templates, see [Page templates based on layout files with Feather](https://github.com/Sitefinity/feather/wiki/Page-templates-based-on-layout-files-with-Feather).
 
-When a page template uses a package all resource references that are referred with Url.WidgetContent helper will be overridden by the existing files in the package folder. For more information see [Refer to resources inside MVC views ](Refer-to-resources-inside-MVC-views)
+When a page template uses a package all resource references that are referred with Url.WidgetContent helper will be overridden by the existing files in the package folder. For more information see [Refer to resources inside MVC views ](https://github.com/Sitefinity/feather/wiki/Refer-to-resources-inside-MVC-views)
 
 Example:
 You have a page template named `My Package.My Template`.
@@ -18,13 +18,13 @@ The WidgetContent helper will ensure that the second file will be retrieved and 
 
 ## Build-in Feather packages
 
-Feather comes with an assortment of resource packages meant to easy your work by giving you the ability to base your project on the most popular front-end frameworks out of the box. By default once you install the Feather package, couple of resource packages are added to your project. For more information on installing Feather, see [Getting Started](Getting-Started).
+Feather comes with an assortment of resource packages meant to easy your work by giving you the ability to base your project on the most popular front-end frameworks out of the box. By default once you install the Feather package, couple of resource packages are added to your project. For more information on installing Feather, see [Getting Started](https://github.com/Sitefinity/feather/wiki/Getting-Started).
 
 You can also use the packages by downloading them from the [feather-packages repository](https://github.com/Sitefinity/feather-packages). In this case you should copy the package folder and paste it in the _SitefinityWebApp_ inside the _ResourcePackages_ folder. Then restart the application and you are ready to use the selected package. 
 
 ## Bootstrap resource package
 
-This package defines styles for all the widgets created with Feather. Also new page template in Sitefinity is created – _Bootstrap.default_. See [Feather page templates](Page-templates-based-on-layout-files-with-Feather) for more details.
+This package defines styles for all the widgets created with Feather. Also new page template in Sitefinity is created – _Bootstrap.default_. See [Feather page templates](https://github.com/Sitefinity/feather/wiki/Page-templates-based-on-layout-files-with-Feather) for more details.
 
 Bootstrap resource package introduces a new group of layout elements called Bootstrap widget elements. These widgets are similar to the Sitefinity layout widgets. The main difference is that the Bootstrap based widgets provide responsive design to your templates. Following the Bootstrap design new name convention for widgets is introduced. For example instead of the 100% layout widget in Sitefinity, Bootstrap grid widget have name 12.
 
@@ -35,7 +35,7 @@ Because Feather is wrapping the fluid grid system of the Bootstrap framework. Th
 ## SemanticUI package
 
 This package is similar to the Bootstrap one but it is based on the SemanticUI frontend framework. For more information, see [the official website of SemanticUI](http://semantic-ui.com/). 
-After the package is installed a new page template is created called Semantic.default. You can base all your pages on that template to use the Semantic UI framework. Also you can add custom page templates based on layout files as described in [Create a layout file](Create-a-layout-file). 
+After the package is installed a new page template is created called Semantic.default. You can base all your pages on that template to use the Semantic UI framework. Also you can add custom page templates based on layout files as described in [Create a layout file](https://github.com/Sitefinity/feather/wiki/Create-a-layout-file). 
 
 For more information on the Semantic UI package check the readme [here](https://github.com/Sitefinity/feather-packages/blob/master/SemanticUI/readme.md).
 

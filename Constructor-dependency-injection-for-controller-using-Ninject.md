@@ -10,7 +10,7 @@ The advantages of using the IoC design pattern are the following:
 
 * Improves application testing
 
-In the following article you will learn how to use the Dependency Injection over the constructor of the controller. You will create a custom Feather wigdet for the Author dynamic type. For more information about creating custom widgets, see [Create a Hello World MVC widget in a separate assembly](Create-a-%E2%80%9CHello-World%E2%80%9D-MVC-widget-in-a-separate-assembly). For more inforation about creating dynamic types in Sitefinity, see [Dynamic content types](http://www.sitefinity.com/documentation/documentationarticles/dynamic-content-types).
+In the following article you will learn how to use the Dependency Injection over the constructor of the controller. You will create a custom Feather wigdet for the Author dynamic type. For more information about creating custom widgets, see [Create a Hello World MVC widget in a separate assembly](https://github.com/Sitefinity/feather/wiki/Create-a-%E2%80%9CHello-World%E2%80%9D-MVC-widget-in-a-separate-assembly). For more inforation about creating dynamic types in Sitefinity, see [Dynamic content types](http://www.sitefinity.com/documentation/documentationarticles/dynamic-content-types).
 
 **1. Implement the View model**
 

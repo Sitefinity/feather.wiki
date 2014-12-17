@@ -3,7 +3,7 @@ You need to update the following groups of files in accordance with the naming c
 
 1. **Before Sitefinity upgrade**:
  1. Backup any filed that you have modified in the ~\ResourcePackages directory.
- 1. Uninstall the Feather package.
+ 1. Uninstall the Feather package. _Ensure widget DLLs are not in the web application's bin folder._
  1. Upgrade Sitefinity.
 
 1. Restore your backup up files in the resource packages folder.
@@ -18,7 +18,7 @@ Update the paths to the Feather built-in services, selectors and directives, as 
  * new path for "Selectors/list-selector.js" is "**client-components/selectors/common/sf-**list-selector.js"
  * new path for "Selectors/taxon-selector.js" is "**client-components/selectors/taxonomies/sf-**taxon-selector.js"
 
-       For details, see [List of Selectors scripts](List-of-selectors-scripts)
+       For details, see [List of Selectors scripts](https://github.com/Sitefinity/feather/wiki/List-of-selectors-scripts)
 
 1. Replace **services** in the module names of Feather services with **sfServices**. 
 When declaring modules requiring **sfServices** service, use the following code:
@@ -93,10 +93,11 @@ When declaring modules requiring **sfSelectors** directive, use the following co
 ```
 
 1. API changes in the “modal” directive.
-The change is related to the way the "modal" directive loads a dialog in a modal window. The old mechanism used **open-button** attribute for opening a modal window and is now deprecated. You now must use the new method **$openModalDialog** that you use to open the modal window.
+  The change is related to the way the "modal" directive loads a dialog in a modal window. The old mechanism used **open-button** attribute for opening a modal window and is now deprecated. You now must use the new method **$openModalDialog** that you use to open the modal window.
 
-In the following example, you invoke the **$openModalDialog** method when you click the *Select* link button. As a result, the modal window that you declared in the **templateUrl** attribute of the template is opened. Following is a sample code illustrating how you open the modal window:
-```html
+  In the following example, you invoke the **$openModalDialog** method when you click the *Select* link button. As a result, the modal window that you declared in the **templateUrl** attribute of the template is opened. Following is a sample code illustrating how you open the modal window:
+  ```html
        <a ng-click="$openModalDialog()">Select</a>
        <div modal template-url="/MVC/Scripts/Directives/[Template].html" existing-scope="true">
-```
+  ```
+1. [Activate Feather Module](https://github.com/Sitefinity/feather/wiki/Activate-Feather-Module) .

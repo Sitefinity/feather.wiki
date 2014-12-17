@@ -1,7 +1,7 @@
 The following sample demonstrates how to create a simple MVC List widget based on the Feather UI framework. The List widget displays a list of items on the front-end and provides functionality for configurations via a customized designer. The goal of the current tutorial is to provide an overview on how to create a MVC widget in a separate assembly that uses custom designer.
 
 ###  Prerequisites
-Before you begin make sure you [have Feather installed](Getting-Started) in your project.
+Before you begin make sure you [have Feather installed](https://github.com/Sitefinity/feather/wiki/Getting-Started) in your project.
 
 ### Installing the List widget
 1. Clone the [feather-samples](https://github.com/Sitefinity/feather-samples) repository.
@@ -15,7 +15,7 @@ Project Feather makes it possible to have MVC widgets that are stored in separat
 
 Install-Package Telerik.Sitefinity.Feather.Core
 
-*NOTE*: Make sure that you have set the Feather package source as explained in [Feather prerequisites](Getting-Started#prerequisites)
+*NOTE*: Make sure that you have set the Feather package source as explained in [Feather prerequisites](https://github.com/Sitefinity/feather/wiki/Getting-Started#prerequisites)
 
 * Modify the `AssemblyInfo.cs` of the **ListWidget** by adding the following snippet: 
 <pre lang="c#"><code>using Telerik.Sitefinity.Frontend.Mvc.Infrastructure.Controllers.Attributes;

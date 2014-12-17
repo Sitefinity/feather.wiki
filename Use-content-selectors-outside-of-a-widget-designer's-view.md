@@ -4,7 +4,7 @@ The following tutorial demonstrates steps to use a content selector outside of a
  The controller is registered with a route so it can be used in a Classic MVC mode. It also can be used as a MVC widget in Pure or Hybrid mode. See the [Three MVC modes](http://www.sitefinity.com/documentation/documentationarticles/developers-guide/sitefinity-essentials/how-does-sitefinity-use-asp.net-mvc/three-mvc-modes) article from the Sitefinity documentation for the differences between the Classic, Pure and Hybrid MVC modes.
 
 ###Prerequisites
-Before you begin, please read the documentation article about [Sitefinity's Classic MVC mode](http://www.sitefinity.com/documentation/documentationarticles/developers-guide/sitefinity-essentials/how-does-sitefinity-use-asp.net-mvc/three-mvc-modes/classic-mode). For an overview on how the content selectors are working, see [Use a single content item selector](Use-a-single-content-item-selector).
+Before you begin, please read the documentation article about [Sitefinity's Classic MVC mode](http://www.sitefinity.com/documentation/documentationarticles/developers-guide/sitefinity-essentials/how-does-sitefinity-use-asp.net-mvc/three-mvc-modes/classic-mode). For an overview on how the content selectors are working, see [Use a single content item selector](https://github.com/Sitefinity/feather/wiki/Use-a-single-content-item-selector).
 
 ##Create a MVC controller
 
@@ -95,7 +95,7 @@ In the markup you must declare that Angular should bootstrap a new app with the 
     </div>
     ```
     
-Also the dynamic item selector is added with item type dynamicType. See [Use a dynamic item selector](Use-a-dynamic-items-selector) for more information.
+Also the dynamic item selector is added with item type dynamicType. See [Use a dynamic item selector](https://github.com/Sitefinity/feather/wiki/Use-a-dynamic-items-selector) for more information.
 
 ##Create Angular application:
 
@@ -108,7 +108,7 @@ angular.module("app", ["sfSelectors", "modalDialog"])
     }]);
 ```
     
-In the sample above, **Telerik.Sitefinity.DynamicTypes.Model.SomeModule.SomeType** is the dynamic type. You can get your type name from the code reference provided on the module builder's administration page. See [Working with the module programmatically](http://www.sitefinity.com/documentation/documentationarticles/using-your-custom-module).
+In the sample above, **Telerik.Sitefinity.DynamicTypes.Model.SomeModule.SomeType** is the dynamic type. You can get your type name from the code reference provided on the module builder's administration page. See [Working with the module programmatically](http://docs.sitefinity.com/for-developers-dynamic-modules).
 
 ##Configure the Sitefinity context:
 

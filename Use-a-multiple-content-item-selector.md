@@ -70,4 +70,4 @@ When the multiple select option is enabled, you could also reorder the selected 
 
 This could be configured by the **sf-sortable** attribute. When set to "**true**" you can click on items and move them up or down to be able to reorder them. 
 
- For more information on single selection of items, see [Using a single items selector](Use-a-single-content-item-selector).
+ For more information on single selection of items, see [Using a single items selector](https://github.com/Sitefinity/feather/wiki/Use-a-single-content-item-selector).

@@ -1,7 +1,7 @@
 In many cases you want to implement selectors in your widget designers either choosing a single or multiple items. The following article explains the basic principles of using a single item selector in MVC for different items as dynamic items, news items or taxa from a flat taxonomy.These selectors use standart Sitefinity services to get the corresponding items (like NewsService to get all created News items) and set the selected items into the designer properties. For convenience  the news selector will be used in the following sample.
 
 ###  Prerequisites
-You must have MVC widget created with custom designer view and AngularJS controller for it. For more information, see [Create a MVC List widget](Create-a-MVC-List-widget).
+You must have MVC widget created with custom designer view and AngularJS controller for it. For more information, see [Create a MVC List widget](https://github.com/Sitefinity/feather/wiki/Create-a-MVC-List-widget).
 
 # Using the selectors
 The selectors are part of the **Telerik.Sitefinity.Frontend** assembly. They are implemented as AngularJS directives. In order to use them you need to follow the  following steps:
@@ -29,7 +29,7 @@ In your **DesignerView._YourView_.json** file you have to add a **scripts** arra
 ## Declaring _selectors_ module dependency
 The selector's directive is defined in an AngularJs module called **sf-selectors**. The Feather's **designer** module have to reference it.
 
-**NOTE**: For more information on the scripts that you must load, see [List of selectors scripts](List-of-selectors-scripts).
+**NOTE**: For more information on the scripts that you must load, see [List of selectors scripts](https://github.com/Sitefinity/feather/wiki/List-of-selectors-scripts).
 
 In your designerview-_yourview_.js place the following snippet right before the definition of your custom view controller:
 
@@ -144,6 +144,6 @@ The template will be compiled with the scope of the **sf-list-selector** directi
 
 With that tutorial you are ready to build single-item selectors for your MVC widgets.
 
-To see how to create specific selectors tutorials, see [dynamic items selector] (Use-a-dynamic-items-selector), [news selector](How-to-use-a-news-selector), [taxon selector](How-to-use-a-taxon-selector), [hierarchical taxon selector](Use-a-hierarchical-taxon-selector), [page selector](Use-a-page-selector) to your designer's view. 
+To see how to create specific selectors tutorials, see [dynamic items selector] (https://github.com/Sitefinity/feather/wiki/Use-a-dynamic-items-selector), [news selector](https://github.com/Sitefinity/feather/wiki/How-to-use-a-news-selector), [taxon selector](https://github.com/Sitefinity/feather/wiki/How-to-use-a-taxon-selector), [hierarchical taxon selector](https://github.com/Sitefinity/feather/wiki/Use-a-hierarchical-taxon-selector), [page selector](https://github.com/Sitefinity/feather/wiki/Use-a-page-selector) to your designer's view. 
 
-For more information on multiple selection of items, see [Using a multiple items selector](Use-a-multiple-content-item-selector).
+For more information on multiple selection of items, see [Using a multiple items selector](https://github.com/Sitefinity/feather/wiki/Use-a-multiple-content-item-selector).
