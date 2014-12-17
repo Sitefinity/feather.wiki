@@ -24,14 +24,14 @@
 [Create a layout file](Create-a-layout-file)  
 [Customize grid controls](Add-customizable-grid-controls-based-on-simple-HTML)  
 
-**Custom widgets**  
+**Create Custom widgets**  
 [Create a widget in separate assembly](Create-a-%E2%80%9CHello-World%E2%80%9D-MVC-widget-in-a-separate-assembly)  
 [Implement a Master Detail content controller] (How-to-implement-a-Master-Detail-content-controller)  
 [Filter by category or tag] (How-to-implement-action-that-filters-by-category-or-tag)  
 [Get localized data] (Helper-methods-for-getting-localized-data)  
 [Enable Inline Editing] (Helper-methods-for-enabling-the-Inline-Editing-feature)  
 
-**Widget designers**  
+**Modify Widget designers**  
 [Create a custom designer view](Create-a-custom-designer-view)  
 [Override the default WD buttons] (Overriding-the-default-widget-designer-buttons)  
 [Extend widget designers](Extend-widget-designer-with-additional-client-logic)  
@@ -41,7 +41,7 @@
 [Use a custom window](Use-a-custom-widget-designer-window)  
 [Customize the property editor ] (Customize-properties-displayed-inside-the-property-editor)
 
-**Content selectors**  
+**Use Content selectors**  
 [News selector](Use-a-news-selector)  
 [Page selector](Use-a-page-selector)  
 [Flat taxon selector] (Use-a-flat-taxon-selector)  
