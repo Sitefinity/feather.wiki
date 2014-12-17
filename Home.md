@@ -16,8 +16,8 @@
 **Customize Stock Widgets**  
 [Change widget templates](Change-MVC-widget-templates)  
 [Add related data to News widget](Add-related-data-to-News-widget)  
-[Add predefined styles to widget](Adding-predefined-styles-to-widget)
-[Change the view of a specific field] (How-to-change-the-view-of-a-specific-field-in-a-single-Dynamic-content-MVC-widget)
+[Add predefined styles to widget](Adding-predefined-styles-to-widget)  
+[Change the view of a specific field] (How-to-change-the-view-of-a-specific-field-in-a-single-Dynamic-content-MVC-widget)  
 [Customize an existing field] (How-to-customize-an-existing-field-in-Dynamic-content-MVC-widget)  
 [Access properties of content items] (How-to-access-properties-of-the-DynamicContentItem)  
 [Modify scaffolding templates](How-to-customize-the-view-of-the-Dynamic-content-MVC-widget)  
