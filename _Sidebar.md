@@ -14,9 +14,9 @@
 
 **Customize Stock Widgets**  
 [Change widget templates](Change-MVC-widget-templates)  
-[Add related data to News widget] (Add-related-data-to-News-widget)  
-[Add predefined styles to widget] (Adding-predefined-styles-to-widget)  
-[Customize Dynamic Content views] (How-to-customize-the-view-of-the-Dynamic-content-MVC-widget)  
+[Add related data to News widget](Add-related-data-to-News-widget)  
+[Add predefined styles to widget](Adding-predefined-styles-to-widget)  
+[Customize the default Dynamic Content views](How-to-customize-the-view-of-the-Dynamic-content-MVC-widget)  
 
 **Layouts and packages**  
 [Page templates](Page-templates-based-on-layout-files-with-Feather)  
@@ -35,4 +35,6 @@
 [Customize properties displayed inside the property editor ] (Customize-properties-displayed-inside-the-property-editor)
 
 **Advanced**  
+[Customize the default Dynamic Content views] (How-to-customize-the-view-of-the-Dynamic-content-MVC-widget)
+
 **Samples** 
