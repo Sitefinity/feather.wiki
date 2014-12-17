@@ -18,4 +18,4 @@ The extension of the template file depends on your view engine – for Razor the
 
 The following image illustrates the folder structure of a custom designer view for a Dynamic content type with name **Country**:
 
-![Image title](/FeatherImages/customDynamicDesignerView2.JPG)
+![Custom Designer View](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/customDynamicDesignerView2.JPG)
