@@ -25,7 +25,11 @@
 [Customize grid controls](Add-customizable-grid-controls-based-on-simple-HTML)  
 
 ** Custom widgets **
-[Create a custom widget](Create-a-MVC-List-widget)
+[Create a widget in separate assembly](Create-a-%E2%80%9CHello-World%E2%80%9D-MVC-widget-in-a-separate-assembly)
+[Implement a master detail controller] (How-to-implement-a-Master-Detail-content-controller)
+[Implement action that filters by category or tag] (How-to-implement-action-that-filters-by-category-or-tag)
+[Helper methods for getting localized data] (Helper-methods-for-getting-localized-data)
+[Helper methods for enabling the Inline Editing feature] (Helper-methods-for-enabling-the-Inline-Editing-feature)
 
 **Widget designers**  
 [Create a custom designer view](Create-a-custom-designer-view)  
@@ -53,3 +57,4 @@
 **Advanced**  
 
 **Samples** 
+[Create a MVC List widget](Create-a-MVC-List-widget)
