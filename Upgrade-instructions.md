@@ -64,7 +64,7 @@ When declaring modules requiring **sfSelectors** directive, use the following co
        ```html
 	<taxon-selector></taxon-selector>		
        ```
-1. Changes in the attributes names of the Feather directive :
+1. Changes in the attributes names of the Feather directive:
        
  Change the sfListSelector attributes as shown in the table below:		             
  * selectedItemId changed to sfSelectedItemId		
@@ -81,14 +81,14 @@ When declaring modules requiring **sfSelectors** directive, use the following co
 
    ```html
 <sf-list-selector sf-selecteditem-id="selectedItemId" 
-                             sf-selected-item="selectedItem" 
-                             sf-selected-items="selectedItems" 
-                             sf-selected-ids="selectedIds" 
-                             sf-provider="provider" 
-                             sf-identifier-field="identifierField" 
-                             sf-change="change" 
-                             sf-sortable="true" 
-                             sf-item-type="itemType"> 
+                  sf-selected-item="selectedItem" 
+                  sf-selected-items="selectedItems" 
+                  sf-selected-ids="selectedIds" 
+                  sf-provider="provider" 
+                  sf-identifier-field="identifierField" 
+                  sf-change="change" 
+                  sf-sortable="true" 
+                  sf-item-type="itemType"> 
 </sf-list-selector>
 ```
 
