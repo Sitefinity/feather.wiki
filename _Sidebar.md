@@ -16,7 +16,7 @@
 [Change widget templates](Change-MVC-widget-templates)  
 [Add related data to News widget](Add-related-data-to-News-widget)  
 [Add predefined styles to widget](Adding-predefined-styles-to-widget)  
-[Customize the default Dynamic Content widget views](How-to-customize-the-view-of-the-Dynamic-content-MVC-widget)  
+[Customize the default views for the Dynamic Content widget](How-to-customize-the-view-of-the-Dynamic-content-MVC-widget)  
 
 **Layouts and packages**  
 [Page templates](Page-templates-based-on-layout-files-with-Feather)  
