@@ -3,7 +3,7 @@ This tutorial demonstrates how to add a news selector in a designer's view. For 
 ![Image title](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/newsSelector.JPG)
 
 ###  Prerequisites
-You must have at least one News item created in order to use the selector. For more information, see [Creating and editing News](http://www.sitefinity.com/documentation/gettingstarted/content-writer-s-guide/create-content/creating-and-editing-news)
+You must have at least one News item created in order to use the selector. For more information, see [Creating and editing News](http://docs.sitefinity.com/news)
 
 ### Adding a news selector
 
