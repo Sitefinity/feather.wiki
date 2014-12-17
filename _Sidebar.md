@@ -5,11 +5,11 @@
 ***
 
 **Navigation**  
-* Using Stock Widgets  
- * [Content Block](User-Guide:-Content-Block-MVC-Widget)  
- * [Navigation](User-Guide:-Navigation--MVC-Widget)  
- * [News](User-Guide:-News-MVC-Widget)  
- * [Dynamic Content](User-Guide:-Dynamic-Content-MVC-Widget)  
+Using Stock Widgets  
+[Content Block](User-Guide:-Content-Block-MVC-Widget)  
+[Navigation](User-Guide:-Navigation--MVC-Widget)  
+[News](User-Guide:-News-MVC-Widget)  
+[Dynamic Content](User-Guide:-Dynamic-Content-MVC-Widget)  
 
 <!---
  * [Use images from Sitefinity libraries in Feather Content block widget](Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget)
