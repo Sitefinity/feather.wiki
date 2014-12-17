@@ -4,7 +4,7 @@
 
 ***
 
-**Using Stock Widgets**  
+**Use Stock Widgets**  
 [Content Block](User-Guide:-Content-Block-MVC-Widget)  
 [Navigation](User-Guide:-Navigation--MVC-Widget)  
 [News](User-Guide:-News-MVC-Widget)  
@@ -14,6 +14,9 @@
  * [Use images from Sitefinity libraries in Feather Content block widget](Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget)
 -->
 **Customize Stock Widgets**  
+[Change MVC widget templates](Change-MVC-widget-templates)  
+[Add related data to News widget] (Add-related-data-to-News-widget)  
+[Adding predefined styles to widget] (Adding-predefined-styles-to-widget)  
 **Layouts and packages**  
 **Widget designers**  
 **Advanced**  
