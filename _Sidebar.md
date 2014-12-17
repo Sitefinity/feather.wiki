@@ -28,5 +28,25 @@
 
 
 **Widget designers**  
+   * [Create a custom designer view](Create-a-custom-designer-view)
+
+   * [Extend widget designer with additional client logic](Extend-widget-designer-with-additional-client-logic)
+
+   * [Add custom commands for editing widget with Feather ](Add-custom-commands-for-editing-widget-with-Feather)
+
+   * [Use the old WebForms widget designer with Feather widgets](Use-the-old-WebForms-widget-designer-with-Feather-widgets)
+
+   * [Use a custom widget designer window](Use-a-custom-widget-designer-window)
+
+   * [Overriding the default widget designer buttons] (Overriding-the-default-widget-designer-buttons)
+
+   * [Pass server data to widget designer views ] (Pass-server-data-to-widget-designer-views)
+
+   * [Adding predefined styles to widget] (Adding-predefined-styles-to-widget)
+
+   * [Customize properties displayed inside the property editor ] (Customize-properties-displayed-inside-the-property-editor)
+
+* [How to create custom designer view for Dynamic content MVC widgets] (How-to-customize-the-view-of-the-Dynamic-content-MVC-widget)
+
 **Advanced**  
 **Samples** 
