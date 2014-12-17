@@ -1,6 +1,8 @@
+[**Home**](Home)  
 [**Getting Started**](getting-started)  
 [**What's new**](What's-new)  
 [**Upgrade Instructions**](upgrade-instructions)  
+[**FAQ**](FAQ)
 
 ***
 
@@ -9,23 +11,66 @@
 [Navigation](User-Guide:-Navigation--MVC-Widget)  
 [News](User-Guide:-News-MVC-Widget)  
 [Dynamic Content](User-Guide:-Dynamic-Content-MVC-Widget)  
+[Images in Content Block](Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget)
 
-<!---
- * [Use images from Sitefinity libraries in Feather Content block widget](Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget)
--->
 **Customize Stock Widgets**  
 [Change widget templates](Change-MVC-widget-templates)  
-[Add related data to News widget] (Add-related-data-to-News-widget)  
-[Add predefined styles to widget] (Adding-predefined-styles-to-widget)  
+[Add related data to News widget](Add-related-data-to-News-widget)  
+[Add predefined styles to widget](Adding-predefined-styles-to-widget)
+[Change the view of a specific field] (How-to-change-the-view-of-a-specific-field-in-a-single-Dynamic-content-MVC-widget)
+[Customize an existing field] (How-to-customize-an-existing-field-in-Dynamic-content-MVC-widget)  
+[Access properties of content items] (How-to-access-properties-of-the-DynamicContentItem)  
+[Modify scaffolding templates](How-to-customize-the-view-of-the-Dynamic-content-MVC-widget)  
+[Modify field scaffolding] (How-to-change-the-view-of-a-specific-field-in-all-Dynamic-content-MVC-widgets)  
 
-
-**Layouts and packages**  
-[Page templates](Page-templates-based-on-layout-files-with-Feather)  
+**Utilize layouts and packages**  
+[Page templates based on layouts](Page-templates-based-on-layout-files-with-Feather)  
 [Resource packages](Feather-resource-packages)  
 [Create a layout file](Create-a-layout-file)  
 [Customize grid controls](Add-customizable-grid-controls-based-on-simple-HTML)  
 
+**Filter by URL**  
+[Filter dynamic content items](Filter-dynamic-content-items-by-URL)  
+[Filter by related data](Filter-dynamic-content-items-by-Related-data-items-via-the-URL)  
+[Highlight filtered items](Highlight-filtered-dynamic-content-items-by-URL)  
 
-**Widget designers**  
+**Create Custom widgets**  
+[Create a widget in separate assembly](Create-a-%E2%80%9CHello-World%E2%80%9D-MVC-widget-in-a-separate-assembly)  
+[Implement a Master Detail content controller] (How-to-implement-a-Master-Detail-content-controller)  
+[Filter by category or tag] (How-to-implement-action-that-filters-by-category-or-tag)  
+[Get localized data] (Helper-methods-for-getting-localized-data)  
+[Enable Inline Editing] (Helper-methods-for-enabling-the-Inline-Editing-feature)  
+
+
+
+**Modify Widget designers**  
+[Create a custom designer view](Create-a-custom-designer-view)  
+[Override the default WD buttons] (Overriding-the-default-widget-designer-buttons)  
+[Extend widget designers](Extend-widget-designer-with-additional-client-logic)  
+[Pass server data](Pass-server-data-to-widget-designer-views)  
+[Add custom commands](Add-custom-commands-for-editing-widget-with-Feather)  
+[Use the old designer](Use-the-old-WebForms-widget-designer-with-Feather-widgets)  
+[Use a custom window](Use-a-custom-widget-designer-window)  
+[Customize the property editor ] (Customize-properties-displayed-inside-the-property-editor)
+
+**Use Content selectors**  
+[News selector](Use-a-news-selector)  
+[Page selector](Use-a-page-selector)  
+[Flat taxon selector](Use-a-flat-taxon-selector)  
+[Hierarchical taxon selector](Use-a-hierarchical-taxon-selector)  
+[Dynamic items selector](Use-a-dynamic-items-selector)  
+[DateTime picker](Use-a-DateTime-picker)  
+[TimeSpan selector](Use-a-TimeSpan--selector)  
+[Use a single content item selector](Use-a-single-content-item-selector)  
+[Use a multiple content item selector](Use-a-multiple-content-item-selector)  
+[Use content selectors in your frontend pages] (Use-content-selectors-outside-of-a-widget-designer's-view)  
+[List of selectors scripts](List-of-selectors-scripts)  
+
 **Advanced**  
-**Samples** 
+[Refer to resources inside views](Refer-to-resources-inside-MVC-views)  
+[Priorities for resolving views](Priorities-for-resolving-MVC-widgets-views)  
+[VirtualFile structure explained](VirtualFile-structure-explained)  
+
+**Samples**  
+[Create a MVC List widget](Create-a-MVC-List-widget)  
+[Complete website](DevMagazine-site-overview)  
