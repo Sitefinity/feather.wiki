@@ -44,7 +44,7 @@ Filtering of articles by topic is achieved by using a taxa selector in the desig
 
 #### Authors
 
-Authors are represented by the dynamic content type *Authors*. The author's details and information are populated in the corresponding field and the avatar of the author is created by using a related media field - an image. For more details, see [Content relations](http://www.sitefinity.com/documentation/documentationarticles/related-data-field). 
+Authors are represented by the dynamic content type *Authors*. The author's details and information are populated in the corresponding field and the avatar of the author is created by using a related media field - an image. For more details, see [Content relations](http://docs.sitefinity.com/content-relations-related-data). 
 To display a list of all the authors on the site, you use the Feather *Dynamic content* widget. Sitefinity automatically generates separate widgets for each dynamic content type so you only have to change their templates according to the appearance requirements.
 
 #### Issues
