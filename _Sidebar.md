@@ -33,7 +33,7 @@
 [Extend widget designers](Extend-widget-designer-with-additional-client-logic)  
 [Pass server data](Pass-server-data-to-widget-designer-views)  
 [Add custom commands](Add-custom-commands-for-editing-widget-with-Feather)  
-[Use the old WebForms widget designer](Use-the-old-WebForms-widget-designer-with-Feather-widgets)  
+[Use the old designer](Use-the-old-WebForms-widget-designer-with-Feather-widgets)  
 [Use a custom window](Use-a-custom-widget-designer-window)
 
    * [Customize properties displayed inside the property editor ] (Customize-properties-displayed-inside-the-property-editor)
