@@ -108,7 +108,7 @@ angular.module("app", ["sfSelectors", "modalDialog"])
     }]);
 ```
     
-In the sample above, **Telerik.Sitefinity.DynamicTypes.Model.SomeModule.SomeType** is the dynamic type. You can get your type name from the code reference provided on the module builder's administration page. See [Working with the module programmatically](http://www.sitefinity.com/documentation/documentationarticles/using-your-custom-module).
+In the sample above, **Telerik.Sitefinity.DynamicTypes.Model.SomeModule.SomeType** is the dynamic type. You can get your type name from the code reference provided on the module builder's administration page. See [Working with the module programmatically](http://docs.sitefinity.com/for-developers-dynamic-modules).
 
 ##Configure the Sitefinity context:
 
