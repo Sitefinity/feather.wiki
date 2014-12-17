@@ -34,7 +34,7 @@
 [Use a custom window](Use-a-custom-widget-designer-window)  
 [Customize the property editor ] (Customize-properties-displayed-inside-the-property-editor)
 
-**Content selectors**
+**Content selectors**  
 [News selector](Use-a-news-selector)  
 [Page selector](Use-a-page-selector)  
 [Flat taxon selector] (Use-a-flat-taxon-selector)  
@@ -46,6 +46,7 @@
 [Use a multiple content item selector] (Use-a-multiple-content-item-selector)  
 [List of selectors scripts] (List-of-selectors-scripts)  
 [Use content selectors in your frontend pages] (Use-content-selectors-outside-of-a-widget-designer's-view)  
+
 **Advanced**  
 
 **Samples** 
