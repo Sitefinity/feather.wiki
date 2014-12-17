@@ -24,7 +24,7 @@
 [Create a layout file](Create-a-layout-file)  
 [Customize grid controls](Add-customizable-grid-controls-based-on-simple-HTML)  
 
-** Custom widgets **  
+**Custom widgets**  
 [Create a widget in separate assembly](Create-a-%E2%80%9CHello-World%E2%80%9D-MVC-widget-in-a-separate-assembly)
 [Implement a master detail controller] (How-to-implement-a-Master-Detail-content-controller)
 [Implement action that filters by category or tag] (How-to-implement-action-that-filters-by-category-or-tag)
