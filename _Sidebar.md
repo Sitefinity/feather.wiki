@@ -14,7 +14,7 @@
 [Images in Content Block](Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget)
 
 **Customize Stock Widgets**  
-[Change widget templates](Change-MVC-widget-templates)
+[Change widget templates](Change-MVC-widget-templates)  
 [Add related data to News widget](Add-related-data-to-News-widget)  
 [Add predefined styles to widget](Adding-predefined-styles-to-widget)
 [Change the view of a specific field] (How-to-change-the-view-of-a-specific-field-in-a-single-Dynamic-content-MVC-widget)
