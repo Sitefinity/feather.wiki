@@ -19,7 +19,7 @@
 [Customize scaffolding templates](How-to-customize-the-view-of-the-Dynamic-content-MVC-widget)  
 
 **Utilize layouts and packages**  
-[Page templates](Page-templates-based-on-layout-files-with-Feather)  
+[Page templates based on layout files](Page-templates-based-on-layout-files-with-Feather)  
 [Resource packages](Feather-resource-packages)  
 [Create a layout file](Create-a-layout-file)  
 [Customize grid controls](Add-customizable-grid-controls-based-on-simple-HTML)  
