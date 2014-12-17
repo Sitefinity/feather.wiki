@@ -28,21 +28,13 @@
 
 
 **Widget designers**  
-[Create a custom designer view](Create-a-custom-designer-view)
-[Overriding the default widget designer buttons] (Overriding-the-default-widget-designer-buttons)
-[Extend widget designer with additional client logic](Extend-widget-designer-with-additional-client-logic)
-
-   * [Add custom commands for editing widget with Feather ](Add-custom-commands-for-editing-widget-with-Feather)
-
-   * [Use the old WebForms widget designer with Feather widgets](Use-the-old-WebForms-widget-designer-with-Feather-widgets)
-
-   * [Use a custom widget designer window](Use-a-custom-widget-designer-window)
-
-   * [Overriding the default widget designer buttons] (Overriding-the-default-widget-designer-buttons)
-
-   * [Pass server data to widget designer views ] (Pass-server-data-to-widget-designer-views)
-
-   * [Adding predefined styles to widget] (Adding-predefined-styles-to-widget)
+[Create a custom designer view](Create-a-custom-designer-view)  
+[Overriding the default widget designer buttons] (Overriding-the-default-widget-designer-buttons)  
+[Extend widget designer with additional client logic](Extend-widget-designer-with-additional-client-logic)  
+[Pass server data to widget designer views ](Pass-server-data-to-widget-designer-views)
+[Add custom commands for editing widget with Feather](Add-custom-commands-for-editing-widget-with-Feather)  
+[Use the old WebForms widget designer with Feather widgets](Use-the-old-WebForms-widget-designer-with-Feather-widgets)  
+[Use a custom widget designer window](Use-a-custom-widget-designer-window)
 
    * [Customize properties displayed inside the property editor ] (Customize-properties-displayed-inside-the-property-editor)
 
