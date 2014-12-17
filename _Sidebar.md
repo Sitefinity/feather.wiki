@@ -35,27 +35,17 @@
 [Customize the property editor ] (Customize-properties-displayed-inside-the-property-editor)
 
 **Content selectors**
-   * [Use a single content item selector] (Use-a-single-content-item-selector)
-
-   * [Use a multiple content item selector] (Use-a-multiple-content-item-selector)
-
-   * [Use a news selector] (Use-a-news-selector)
-
-   * [Use a page selector] (Use-a-page-selector)
-
-   * [Use a flat taxon selector] (Use-a-flat-taxon-selector)
-
-   * [Use a hierarchical taxon selector] (Use-a-hierarchical-taxon-selector)
-
-   * [Use a dynamic items selector] (Use-a-dynamic-items-selector)
-
-   * [Use a DateTime picker] (Use-a-DateTime-picker)
-
-   * [Use a TimeSpan selector] (Use-a-TimeSpan--selector)
-
-   * [List of selectors scripts] (List-of-selectors-scripts)
-
-   * [Use content selectors outside of a widget designer's view] (Use-content-selectors-outside-of-a-widget-designer's-view)
+[News selector](Use-a-news-selector)
+[Page selector](Use-a-page-selector)
+[Flat taxon selector] (Use-a-flat-taxon-selector)
+[Hierarchical taxon selector] (Use-a-hierarchical-taxon-selector)
+[Dynamic items selector] (Use-a-dynamic-items-selector)
+[DateTime picker] (Use-a-DateTime-picker)
+[TimeSpan selector] (Use-a-TimeSpan--selector)
+[Use a single content item selector] (Use-a-single-content-item-selector)
+[Use a multiple content item selector] (Use-a-multiple-content-item-selector)
+[List of selectors scripts] (List-of-selectors-scripts)
+[Use content selectors in your frontend pages] (Use-content-selectors-outside-of-a-widget-designer's-view)
 **Advanced**  
 
 **Samples** 
