@@ -93,12 +93,11 @@ When declaring modules requiring **sfSelectors** directive, use the following co
 ```
 
 1. API changes in the “modal” directive.
-The change is related to the way the "modal" directive loads a dialog in a modal window. The old mechanism used **open-button** attribute for opening a modal window and is now deprecated. You now must use the new method **$openModalDialog** that you use to open the modal window.
+  The change is related to the way the "modal" directive loads a dialog in a modal window. The old mechanism used **open-button** attribute for opening a modal window and is now deprecated. You now must use the new method **$openModalDialog** that you use to open the modal window.
 
-In the following example, you invoke the **$openModalDialog** method when you click the *Select* link button. As a result, the modal window that you declared in the **templateUrl** attribute of the template is opened. Following is a sample code illustrating how you open the modal window:
-```html
+  In the following example, you invoke the **$openModalDialog** method when you click the *Select* link button. As a result, the modal window that you declared in the **templateUrl** attribute of the template is opened. Following is a sample code illustrating how you open the modal window:
+  ```html
        <a ng-click="$openModalDialog()">Select</a>
        <div modal template-url="/MVC/Scripts/Directives/[Template].html" existing-scope="true">
-```
-
+  ```
 1. [Activate Feather Module](https://github.com/Sitefinity/feather/wiki/Activate-Feather-Module) .
