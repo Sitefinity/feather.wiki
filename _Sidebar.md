@@ -67,10 +67,10 @@
 [List of selectors scripts](List-of-selectors-scripts)  
 
 **Advanced**  
-[Refer to resources inside MVC views](Refer-to-resources-inside-MVC-views)
-[Priorities for resolving MVC widgets views](Priorities-for-resolving-MVC-widgets-views)
-[VirtualFile structure explained](VirtualFile-structure-explained)
+[Refer to resources inside MVC views](Refer-to-resources-inside-MVC-views)  
+[Priorities for resolving MVC widgets views](Priorities-for-resolving-MVC-widgets-views)  
+[VirtualFile structure explained](VirtualFile-structure-explained)  
 
 **Samples**  
-[Create a MVC List widget](Create-a-MVC-List-widget)
-[Complete website](DevMagazine-site-overview)
+[Create a MVC List widget](Create-a-MVC-List-widget)  
+[Complete website](DevMagazine-site-overview)  
