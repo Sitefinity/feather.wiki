@@ -24,6 +24,9 @@
 [Create a layout file](Create-a-layout-file)  
 [Customize grid controls](Add-customizable-grid-controls-based-on-simple-HTML)  
 
+** Custom widgets **
+[Create a custom widget](Create-a-MVC-List-widget)
+
 **Widget designers**  
 [Create a custom designer view](Create-a-custom-designer-view)  
 [Override the default WD buttons] (Overriding-the-default-widget-designer-buttons)  
