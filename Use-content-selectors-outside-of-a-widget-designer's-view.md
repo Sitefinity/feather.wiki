@@ -67,11 +67,11 @@ In the view you must reference all needed scripts and will bootstrap your Angula
     <script src="/Frontend-Assembly/Telerik.Sitefinity.Frontend/Mvc/Scripts/Angular/angular-route.min.js"></script>
     <script src="/Frontend-Assembly/Telerik.Sitefinity.Frontend/Mvc/Scripts/Bootstrap/js/ui-bootstrap-tpls-0.11.0.min.js"></script>
     <script src="/Frontend-Assembly/Telerik.Sitefinity.Frontend/Mvc/Scripts/Designer/modal-dialog.js"></script>
-    <script src="/Frontend-Assembly/Telerik.Sitefinity.Frontend/Services/sf-services.js"></script>
-    <script src="/Frontend-Assembly/Telerik.Sitefinity.Frontend/Services/sf-data-service.js"></script>
-    <script src="/Frontend-Assembly/Telerik.Sitefinity.Frontend/Selectors/sf-selectors.js"></script>
-    <script src="/Frontend-Assembly/Telerik.Sitefinity.Frontend/Selectors/sf-list-selector.js"></script>
-    <script src="/Frontend-Assembly/Telerik.Sitefinity.Frontend/Selectors/sf-dynamic-items-selector.js"></script>
+    <script src="/Frontend-Assembly/Telerik.Sitefinity.Frontend/client-components/selectors/common/sf-services.js"></script>
+    <script src="/Frontend-Assembly/Telerik.Sitefinity.Frontend/client-components/selectors/dynamic-modules/sf-data-service.js"></script>
+    <script src="/Frontend-Assembly/Telerik.Sitefinity.Frontend/client-components/selectors/common/sf-selectors.js"></script>
+    <script src="/Frontend-Assembly/Telerik.Sitefinity.Frontend/client-components/selectors/common/sf-list-selector.js"></script>
+    <script src="/Frontend-Assembly/Telerik.Sitefinity.Frontend/client-components/selectors/dynamic-modules/sf-dynamic-items-selector.js"></script>
     ```
     
 2. Register the JavaScript file containing the Angular controller of the application. 
