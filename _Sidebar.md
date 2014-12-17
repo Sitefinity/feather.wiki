@@ -18,7 +18,7 @@
 [Add predefined styles to widget](Adding-predefined-styles-to-widget)  
 [Customize scaffolding templates](How-to-customize-the-view-of-the-Dynamic-content-MVC-widget)  
 
-**Layouts and packages**  
+**Utilize layouts and packages**  
 [Page templates](Page-templates-based-on-layout-files-with-Feather)  
 [Resource packages](Feather-resource-packages)  
 [Create a layout file](Create-a-layout-file)  
