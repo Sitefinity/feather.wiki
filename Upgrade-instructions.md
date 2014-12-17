@@ -3,7 +3,7 @@ You need to update the following groups of files in accordance with the naming c
 
 1. **Before Sitefinity upgrade**:
  1. Backup any filed that you have modified in the ~\ResourcePackages directory.
- 1. Uninstall the Feather package.
+ 1. Uninstall the Feather package. _Ensure widget DLLs are not in the web application's bin folder._
  1. Upgrade Sitefinity.
 
 1. Restore your backup up files in the resource packages folder.
@@ -100,3 +100,5 @@ In the following example, you invoke the **$openModalDialog** method when you cl
        <a ng-click="$openModalDialog()">Select</a>
        <div modal template-url="/MVC/Scripts/Directives/[Template].html" existing-scope="true">
 ```
+
+1. [Activate Feather Module](https://github.com/Sitefinity/feather/wiki/Activate-Feather-Module) .
