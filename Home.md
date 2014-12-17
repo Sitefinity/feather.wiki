@@ -102,15 +102,15 @@
    
 ### User Guide
 
-   * [User Guide: Content Block MVC Widget](https://github.com/Sitefinity/feather/wiki/User-Guide:-Content-Block-MVC-Widget)
+   * [User Guide: Content Block MVC Widget](Content-Block-MVC-Widget)
 
    * [Use images from Sitefinity libraries in Feather Content block widget](https://github.com/Sitefinity/feather/wiki/Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget)
 
-   * [User Guide: Dynamic Content MVC Widget](https://github.com/Sitefinity/feather/wiki/User-Guide:-Dynamic-Content-MVC-Widget)
+   * [User Guide: Dynamic Content MVC Widget](Dynamic-Content-MVC-Widget)
 
-   * [User Guide: Navigation MVC Widget](https://github.com/Sitefinity/feather/wiki/User-Guide:-Navigation--MVC-Widget)
+   * [User Guide: Navigation MVC Widget](Navigation--MVC-Widget)
 
-   * [User Guide: News MVC Widget](https://github.com/Sitefinity/feather/wiki/User-Guide:-News-MVC-Widget)
+   * [User Guide: News MVC Widget](News-MVC-Widget)
 
 ### Advanced
 
