@@ -17,7 +17,12 @@
 [Change MVC widget templates](Change-MVC-widget-templates)  
 [Add related data to News widget] (Add-related-data-to-News-widget)  
 [Adding predefined styles to widget] (Adding-predefined-styles-to-widget)  
-**Layouts and packages**  
+
+
+**Layouts and packages** 
+
+
+
 **Widget designers**  
 **Advanced**  
 **Samples** 
