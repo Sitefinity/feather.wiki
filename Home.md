@@ -7,7 +7,7 @@
 ***
 
 **Use Stock Widgets**  
-[Content Block](Content-Block-MVC-Widget)  
+>[Content Block](Content-Block-MVC-Widget)  
 [Navigation](Navigation--MVC-Widget)  
 [News](News-MVC-Widget)  
 [Dynamic Content](Dynamic-Content-MVC-Widget)  
