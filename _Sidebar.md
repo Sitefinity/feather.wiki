@@ -7,10 +7,10 @@
 ***
 
 **Use Stock Widgets**  
-[Content Block](User-Guide:-Content-Block-MVC-Widget)  
-[Navigation](User-Guide:-Navigation--MVC-Widget)  
-[News](User-Guide:-News-MVC-Widget)  
-[Dynamic Content](User-Guide:-Dynamic-Content-MVC-Widget)  
+[Content Block](Content-Block-MVC-Widget)  
+[Navigation](Navigation--MVC-Widget)  
+[News](News-MVC-Widget)  
+[Dynamic Content](Dynamic-Content-MVC-Widget)  
 [Images in Content Block](Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget)
 
 **Customize Stock Widgets**  
