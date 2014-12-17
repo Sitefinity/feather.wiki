@@ -25,7 +25,7 @@
 [Create a layout file](Create-a-layout-file)  
 [Customize grid controls](Add-customizable-grid-controls-based-on-simple-HTML)  
 
-**Filter by URL**
+**Filter by URL**  
 [Filter dynamic content items](Filter-dynamic-content-items-by-URL)  
 [Filter by related data](Filter-dynamic-content-items-by-Related-data-items-via-the-URL)  
 [Highlight filtered items](Highlight-filtered-dynamic-content-items-by-URL)  
