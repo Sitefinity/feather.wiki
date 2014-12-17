@@ -44,8 +44,8 @@
 [TimeSpan selector] (Use-a-TimeSpan--selector)  
 [Use a single content item selector] (Use-a-single-content-item-selector)  
 [Use a multiple content item selector] (Use-a-multiple-content-item-selector)  
-[List of selectors scripts] (List-of-selectors-scripts)  
 [Use content selectors in your frontend pages] (Use-content-selectors-outside-of-a-widget-designer's-view)  
+[List of selectors scripts] (List-of-selectors-scripts)  
 
 **Advanced**  
 
