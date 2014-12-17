@@ -18,7 +18,7 @@ Update the paths to the Feather built-in services, selectors and directives, as 
  * new path for "Selectors/list-selector.js" is "**client-components/selectors/common/sf-**list-selector.js"
  * new path for "Selectors/taxon-selector.js" is "**client-components/selectors/taxonomies/sf-**taxon-selector.js"
 
-       For details, see [List of Selectors scripts](https://github.com/Sitefinity/feather/wiki/List-of-selectors-scripts)
+       For details, see [List of Selectors scripts](List-of-selectors-scripts)
 
 1. Replace **services** in the module names of Feather services with **sfServices**. 
 When declaring modules requiring **sfServices** service, use the following code:

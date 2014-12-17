@@ -1,4 +1,4 @@
-This tutorial demonstrates how to add a hierarchical taxon selector in a MVC widget designer's view. You can select taxa from a hierarchical taxonomy like  Categories or a custom classification of your choice. For more information on Categories, see [Hierarchical taxonomies](http://www.sitefinity.com/documentation/documentationarticles/developers-guide/sitefinity-essentials/taxonomies/hierarchical-taxonomies). For more information on custom classifications in Sitefinity, see [Creating custom classifications](http://www.sitefinity.com/documentation/documentationarticles/user-guide/website-content/classifying-your-content/creating-custom-classifications). For more detailed information on selectors in MVC Feather,  see the basic principles of [using a content selector](https://github.com/Sitefinity/feather/wiki/Use-a-single-content-item-selector).
+This tutorial demonstrates how to add a hierarchical taxon selector in a MVC widget designer's view. You can select taxa from a hierarchical taxonomy like  Categories or a custom classification of your choice. For more information on Categories, see [Hierarchical taxonomies](http://www.sitefinity.com/documentation/documentationarticles/developers-guide/sitefinity-essentials/taxonomies/hierarchical-taxonomies). For more information on custom classifications in Sitefinity, see [Creating custom classifications](http://www.sitefinity.com/documentation/documentationarticles/user-guide/website-content/classifying-your-content/creating-custom-classifications). For more detailed information on selectors in MVC Feather,  see the basic principles of [using a content selector](Use-a-single-content-item-selector).
 
 The image below shows a hierarchical selector for the News widget:
 
@@ -19,7 +19,7 @@ The image below shows a hierarchical selector for the News widget:
 }
     ```
 
-**NOTE:** For more information on the scripts that you must load, see [List of selectors scripts](https://github.com/Sitefinity/feather/wiki/List-of-selectors-scripts).
+**NOTE:** For more information on the scripts that you must load, see [List of selectors scripts](List-of-selectors-scripts).
 
 2.	In your designerview-yourview.js place the following snippet right before the definition of your custom view controller:
 

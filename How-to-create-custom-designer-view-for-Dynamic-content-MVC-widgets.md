@@ -1,4 +1,4 @@
-All Sitefinity widgets have designers where you configure widget properties. Feather widgets have designers as well. In this tutorial you will learn how to create custom designer views for Dynamic content MVC widgets. For more information on creating custom designer view for content controls, see [Create a custom designer view](https://github.com/Sitefinity/feather/wiki/Create-a-custom-designer-view). 
+All Sitefinity widgets have designers where you configure widget properties. Feather widgets have designers as well. In this tutorial you will learn how to create custom designer views for Dynamic content MVC widgets. For more information on creating custom designer view for content controls, see [Create a custom designer view](Create-a-custom-designer-view). 
 
 ###Create the template file
 

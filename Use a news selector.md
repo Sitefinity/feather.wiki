@@ -1,4 +1,4 @@
-This tutorial demonstrates how to add a news selector in a designer's view. For more information on News items in Sitefinity, see [News](http://www.sitefinity.com/documentation/documentationarticles/developers-guide/sitefinity-essentials/modules/news). For more information on selectors in MVC, see principles of [using a content selector](https://github.com/Sitefinity/feather/wiki/Use-a-single-content-item-selector).
+This tutorial demonstrates how to add a news selector in a designer's view. For more information on News items in Sitefinity, see [News](http://www.sitefinity.com/documentation/documentationarticles/developers-guide/sitefinity-essentials/modules/news). For more information on selectors in MVC, see principles of [using a content selector](Use-a-single-content-item-selector).
 
 ![Image title](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/newsSelector.JPG)
 
@@ -23,7 +23,7 @@ You must have at least one News item created in order to use the selector. For m
 }
     ```
 
-**NOTE**: For more information on the scripts that you must load, see [List of selectors scripts](https://github.com/Sitefinity/feather/wiki/List-of-selectors-scripts).
+**NOTE**: For more information on the scripts that you must load, see [List of selectors scripts](List-of-selectors-scripts).
 
 2. In your designerview-_yourview_.js place the following snippet right before the definition of your custom view controller:
 
@@ -53,6 +53,6 @@ public string SelectedId
         }
 </code></pre>
 
-If multiple selection of items is enabled, you must use  **sf-selected-items** and **sf-selected-ids**. For more information on multiple selection of items, see [Using a multiple items selector](https://github.com/Sitefinity/feather/wiki/Use-a-multiple-content-item-selector).
+If multiple selection of items is enabled, you must use  **sf-selected-items** and **sf-selected-ids**. For more information on multiple selection of items, see [Using a multiple items selector](Use-a-multiple-content-item-selector).
 
 Use the **sf-provider** attribute to select with which provider you want to work. The attribute value must be a property in your scope that contains the name of the provider.

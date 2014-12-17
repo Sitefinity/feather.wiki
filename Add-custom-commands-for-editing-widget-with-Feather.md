@@ -39,7 +39,7 @@ this.Commands.Add(new WidgetMenuItem() {
 ### Add custom commands
 
 PREREQUISITES: You have completed the following procedures:
-* Create a new Feather custom widget. For a reference you can check [Create Hello World MVC widget in a separate assembly](https://github.com/Sitefinity/feather/wiki/Create-a-%E2%80%9CHello-World%E2%80%9D-MVC-widget-in-a-separate-assembly)
+* Create a new Feather custom widget. For a reference you can check [Create Hello World MVC widget in a separate assembly](Create-a-%E2%80%9CHello-World%E2%80%9D-MVC-widget-in-a-separate-assembly)
 
 
 

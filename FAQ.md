@@ -10,7 +10,7 @@ Feather is designed to work on top of Telerik Sitefinity CMS. Therefore, it has 
 
 ### How do I get started?
 
-Once you have Telerik Sitefinity CMS on your machine, you can follow the instructions for [installing Feather](https://github.com/Sitefinity/feather/wiki/Getting-Started).
+Once you have Telerik Sitefinity CMS on your machine, you can follow the instructions for [installing Feather](Getting-Started).
 
 ### Which external UI frameworks can I use with Feather?
 
@@ -46,11 +46,11 @@ No. Feather includes a Toolbox Manager module that enables you to choose the wid
 
 ### How to create custom widget with Feather?
 
-Apart from the built-in widgets Feather provides the capability to create your own custom widget. For more information, see [Create a “Hello World” MVC widget in a separate assembly](https://github.com/Sitefinity/feather/wiki/Create-a-%E2%80%9CHello-World%E2%80%9D-MVC-widget-in-a-separate-assembly).
+Apart from the built-in widgets Feather provides the capability to create your own custom widget. For more information, see [Create a “Hello World” MVC widget in a separate assembly](Create-a-%E2%80%9CHello-World%E2%80%9D-MVC-widget-in-a-separate-assembly).
 
 ### What are the Feather packages and how to use them?
 
-Feather provides the ability to base your design on one of the most popular Css/Front-end frameworks like Bootstrap, Foundation, SemanticUI, etc. This is achieved by the introduction of resource packages. For more information, see [Feather resource packages](https://github.com/Sitefinity/feather/wiki/Feather-resource-packages).
+Feather provides the ability to base your design on one of the most popular Css/Front-end frameworks like Bootstrap, Foundation, SemanticUI, etc. This is achieved by the introduction of resource packages. For more information, see [Feather resource packages](Feather-resource-packages).
 
 ### How to register scripts and styles in MVC views?
 

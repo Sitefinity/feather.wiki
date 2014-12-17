@@ -22,7 +22,7 @@ The following code line demonstrates how you can accomplish a binding to a prope
 
     <input ng-model="properties.Content.PropertyValue" type="text" />
 
-Also you could extend the designer with additional client logic. For more information, see [this article](https://github.com/Sitefinity/feather/wiki/Extend-widget-designer-with-additional-client-logic).
+Also you could extend the designer with additional client logic. For more information, see [this article](Extend-widget-designer-with-additional-client-logic).
 
 ### Result:
 

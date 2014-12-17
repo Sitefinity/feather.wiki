@@ -16,7 +16,7 @@ The *DevMagazine* site is an online magazine where you can read technical articl
 
 ### Technical overview
 
-The *DevMagazine* demo site is based on the popular frontend framework [Bootstrap](http://getbootstrap.com/). By using the *Bootstrap* framework, you can build a responsive, mobile-first design and project by taking advantage of [Feather's resource packages](https://github.com/Sitefinity/feather/wiki/Feather-resource-packages). Feather uses the *Bootstrap* framework because of its popularity, but you can built packages with any other frontend framework, for example, *SemanticUI* or *Foundation*. 
+The *DevMagazine* demo site is based on the popular frontend framework [Bootstrap](http://getbootstrap.com/). By using the *Bootstrap* framework, you can build a responsive, mobile-first design and project by taking advantage of [Feather's resource packages](Feather-resource-packages). Feather uses the *Bootstrap* framework because of its popularity, but you can built packages with any other frontend framework, for example, *SemanticUI* or *Foundation*. 
 
 #### Structure
 
@@ -30,7 +30,7 @@ The *DevMagazine* project consists of three parts - the *SitefinityWebApp* and t
 
 #### Pages and templates
 
-Similar to any Sitefinity site, the *DevMagazine* demo site is organized by pages and a page template. The page template is based on the *Bootstrap* framework, backed by Feather's resource packages. For details, see [Page templates based on layout files with Feather](https://github.com/Sitefinity/feather/wiki/Page-templates-based-on-layout-files-with-Feather). Several Sitefinity pages are created just to serve or preview specific content - *Issues*, *Authors*, *Topics*, and so on.
+Similar to any Sitefinity site, the *DevMagazine* demo site is organized by pages and a page template. The page template is based on the *Bootstrap* framework, backed by Feather's resource packages. For details, see [Page templates based on layout files with Feather](Page-templates-based-on-layout-files-with-Feather). Several Sitefinity pages are created just to serve or preview specific content - *Issues*, *Authors*, *Topics*, and so on.
 
 #### Navigation
 
@@ -38,9 +38,9 @@ The *DevMagazine* demo site has fixed navigation to make filtering of the articl
 
 #### Articles
 
-Articles represent *News* items in Sitefinity with a related author and image. Feather provides several ready-to-use content widgets: *News*, *Content Blocks*, and *Navigation*. As articles are representing Sitefinity *News* items, they are displayed on the site by the Feather *News* widget. Since there are specific appearance requirements, you replace the template of the widget with a custom one. For details how to do this, see [Change MVC widget templates](https://github.com/Sitefinity/feather/wiki/Change-MVC-widget-templates). 
-Similar to any other Sitefinity widget, the *News* widget in Feather is built to support the **Master/Detail** functionality. Therefore, two views are used - *Index* and *Details*. For more details, see [How to implement a Master Detail content controller](https://github.com/Sitefinity/feather/wiki/How-to-implement-a-Master-Detail-content-controller).  
-Filtering of articles by topic is achieved by using a taxa selector in the designer of the *News* widget. For details how to do this, see [Use a taxon selector](https://github.com/Sitefinity/feather/wiki/Use-a-taxon-selector). 
+Articles represent *News* items in Sitefinity with a related author and image. Feather provides several ready-to-use content widgets: *News*, *Content Blocks*, and *Navigation*. As articles are representing Sitefinity *News* items, they are displayed on the site by the Feather *News* widget. Since there are specific appearance requirements, you replace the template of the widget with a custom one. For details how to do this, see [Change MVC widget templates](Change-MVC-widget-templates). 
+Similar to any other Sitefinity widget, the *News* widget in Feather is built to support the **Master/Detail** functionality. Therefore, two views are used - *Index* and *Details*. For more details, see [How to implement a Master Detail content controller](How-to-implement-a-Master-Detail-content-controller).  
+Filtering of articles by topic is achieved by using a taxa selector in the designer of the *News* widget. For details how to do this, see [Use a taxon selector](Use-a-taxon-selector). 
 
 #### Authors
 

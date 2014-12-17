@@ -1,4 +1,4 @@
-In many cases you may need to filter content items by the date and time when they are Published. This tutorial demonstrates how to add a timespan selector in a MVC widget designer's view. For more detailed information on selectors in MVC Feather, see the basic principles of [using a content selector](https://github.com/Sitefinity/feather/wiki/Use-a-single-content-item-selector).
+In many cases you may need to filter content items by the date and time when they are Published. This tutorial demonstrates how to add a timespan selector in a MVC widget designer's view. For more detailed information on selectors in MVC Feather, see the basic principles of [using a content selector](Use-a-single-content-item-selector).
 
 The image below shows a timespan selector in the designer of the News widget:
 ![DateTime selector](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/dateTimeSelector.JPG)

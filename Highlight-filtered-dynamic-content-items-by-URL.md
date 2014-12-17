@@ -1,4 +1,4 @@
-By default when you filter the dynamic content items by URL, the list is showing only items that satisfy the filter condition. For more information, see[ Filter dynamic content items by URL](https://github.com/Sitefinity/feather/wiki/Filter-dynamic-content-items-by-URL). However in some cases you may want to show the whole list of items, but highlight the ones that satisfy the filter conditions. The following tutorial will show you the steps to achieve the scenario.
+By default when you filter the dynamic content items by URL, the list is showing only items that satisfy the filter condition. For more information, see[ Filter dynamic content items by URL](Filter-dynamic-content-items-by-URL). However in some cases you may want to show the whole list of items, but highlight the ones that satisfy the filter conditions. The following tutorial will show you the steps to achieve the scenario.
 
 1.Open to the Countries MVC widget designer and make sure the **ListMode** property in the Advanced/Model is set to "True".
 

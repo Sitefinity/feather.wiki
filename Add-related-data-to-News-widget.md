@@ -9,7 +9,7 @@ You can show related data in the news widget following these steps:
 ## Display the related news:
 
 1. Create new template for the Detail view - Create file _Detail.DetailPageRelatedData.cshtml_ inside _SitefinityWebApp/Mvc/Views/News_ and copy into it the content of _Detail.DetailPage.cshtml_ . 
-For more details about creating new MVC widget template check [this article](https://github.com/Sitefinity/feather/wiki/Change-MVC-widget-templates)
+For more details about creating new MVC widget template check [this article](Change-MVC-widget-templates)
 2. Add the following code at the bottom of the _Detail.DetailPageRelatedData.cshtml_
 
 ```HTML
