@@ -25,12 +25,19 @@
 [Create a layout file](Create-a-layout-file)  
 [Customize grid controls](Add-customizable-grid-controls-based-on-simple-HTML)  
 
+**Filter by URL**
+[Filter dynamic content items](Filter-dynamic-content-items-by-URL)
+[Filter by related data](Filter-dynamic-content-items-by-Related-data-items-via-the-URL)
+[Highlight filtered items](Highlight-filtered-dynamic-content-items-by-URL)
+
 **Create Custom widgets**  
 [Create a widget in separate assembly](Create-a-%E2%80%9CHello-World%E2%80%9D-MVC-widget-in-a-separate-assembly)  
 [Implement a Master Detail content controller] (How-to-implement-a-Master-Detail-content-controller)  
 [Filter by category or tag] (How-to-implement-action-that-filters-by-category-or-tag)  
 [Get localized data] (Helper-methods-for-getting-localized-data)  
 [Enable Inline Editing] (Helper-methods-for-enabling-the-Inline-Editing-feature)  
+
+
 
 **Modify Widget designers**  
 [Create a custom designer view](Create-a-custom-designer-view)  
