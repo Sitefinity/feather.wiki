@@ -57,5 +57,5 @@
 
 **Advanced**  
 
-**Samples** 
+**Samples**  
 [Create a MVC List widget](Create-a-MVC-List-widget)
