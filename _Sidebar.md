@@ -20,10 +20,10 @@
 
 
 **Layouts and packages** 
-[Page templates based on layout files with Feather](Page-templates-based-on-layout-files-with-Feather)
-[Feather resource packages](Feather-resource-packages)
-[Create a layout file](Create-a-layout-file)
-[Add customizable grid controls based on simple HTML] (Add-customizable-grid-controls-based-on-simple-HTML)
+[Page templates based on layout files with Feather](Page-templates-based-on-layout-files-with-Feather)  
+[Feather resource packages](Feather-resource-packages)  
+[Create a layout file](Create-a-layout-file)  
+[Add customizable grid controls based on simple HTML] (Add-customizable-grid-controls-based-on-simple-HTML)  
 
 
 **Widget designers**  
