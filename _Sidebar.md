@@ -19,11 +19,11 @@
 [Add predefined styles to widget] (Adding-predefined-styles-to-widget)  
 
 
-**Layouts and packages** 
+**Layouts and packages**  
 [Page templates](Page-templates-based-on-layout-files-with-Feather)  
 [Resource packages](Feather-resource-packages)  
 [Create a layout file](Create-a-layout-file)  
-[Customize grid controls] (Add-customizable-grid-controls-based-on-simple-HTML)  
+[Customize grid controls](Add-customizable-grid-controls-based-on-simple-HTML)  
 
 
 **Widget designers**  
