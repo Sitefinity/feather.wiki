@@ -31,8 +31,8 @@
 [Create a custom designer view](Create-a-custom-designer-view)  
 [Override the default WD buttons] (Overriding-the-default-widget-designer-buttons)  
 [Extend widget designers](Extend-widget-designer-with-additional-client-logic)  
-[Pass server data to widget designers](Pass-server-data-to-widget-designer-views)  
-[Add custom commands for editing widget with Feather](Add-custom-commands-for-editing-widget-with-Feather)  
+[Pass server data](Pass-server-data-to-widget-designer-views)  
+[Add custom commands](Add-custom-commands-for-editing-widget-with-Feather)  
 [Use the old WebForms widget designer with Feather widgets](Use-the-old-WebForms-widget-designer-with-Feather-widgets)  
 [Use a custom widget designer window](Use-a-custom-widget-designer-window)
 
