@@ -35,6 +35,5 @@
 [Customize the property editor ] (Customize-properties-displayed-inside-the-property-editor)
 
 **Advanced**  
-[Customize the default Dynamic Content views] (How-to-customize-the-view-of-the-Dynamic-content-MVC-widget)
 
 **Samples** 
