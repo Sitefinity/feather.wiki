@@ -14,16 +14,16 @@
  * [Use images from Sitefinity libraries in Feather Content block widget](Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget)
 -->
 **Customize Stock Widgets**  
-[Change MVC widget templates](Change-MVC-widget-templates)  
+[Change widget templates](Change-MVC-widget-templates)  
 [Add related data to News widget] (Add-related-data-to-News-widget)  
-[Adding predefined styles to widget] (Adding-predefined-styles-to-widget)  
+[Add predefined styles to widget] (Adding-predefined-styles-to-widget)  
 
 
 **Layouts and packages** 
-[Page templates based on layout files with Feather](Page-templates-based-on-layout-files-with-Feather)  
-[Feather resource packages](Feather-resource-packages)  
+[Page templates](Page-templates-based-on-layout-files-with-Feather)  
+[Resource packages](Feather-resource-packages)  
 [Create a layout file](Create-a-layout-file)  
-[Add customizable grid controls based on simple HTML] (Add-customizable-grid-controls-based-on-simple-HTML)  
+[Customize grid controls] (Add-customizable-grid-controls-based-on-simple-HTML)  
 
 
 **Widget designers**  
