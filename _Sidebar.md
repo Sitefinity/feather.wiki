@@ -4,6 +4,8 @@
 [**Upgrade Instructions**](upgrade-instructions)  
 [**FAQ**](FAQ)
 
+***
+
 **Use Stock Widgets**  
 [Content Block](User-Guide:-Content-Block-MVC-Widget)  
 [Navigation](User-Guide:-Navigation--MVC-Widget)  
