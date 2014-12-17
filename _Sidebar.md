@@ -16,6 +16,7 @@
 [Change widget templates](Change-MVC-widget-templates)  
 [Add related data to News widget] (Add-related-data-to-News-widget)  
 [Add predefined styles to widget] (Adding-predefined-styles-to-widget)  
+[Customize Dynamic Content views] (How-to-customize-the-view-of-the-Dynamic-content-MVC-widget)  
 
 **Layouts and packages**  
 [Page templates](Page-templates-based-on-layout-files-with-Feather)  
@@ -31,7 +32,6 @@
 [Add custom commands](Add-custom-commands-for-editing-widget-with-Feather)  
 [Use the old designer](Use-the-old-WebForms-widget-designer-with-Feather-widgets)  
 [Use a custom window](Use-a-custom-widget-designer-window)  
-[Customize Dynamic Content ] (How-to-customize-the-view-of-the-Dynamic-content-MVC-widget)  
 [Customize properties displayed inside the property editor ] (Customize-properties-displayed-inside-the-property-editor)
 
 **Advanced**  
