@@ -38,7 +38,7 @@ The image below shows a hierarchical selector for the News widget:
    </sf-list-selector>
  ```
 
-You use the attributes **sf-selected-item** and **sf-selected-item-id**  to access the selected value. If multiple selection of items is enabled, you must use  **sf-selected-items** and **sf-selected-ids**. For more information on multiple selection of items, see [Using a multiple items selector](http://).
+You use the attributes **sf-selected-item** and **sf-selected-item-id**  to access the selected value. If multiple selection of items is enabled, you must use  **sf-selected-items** and **sf-selected-ids**. For more information on multiple selection of items, see [Using a multiple items selector](https://github.com/Sitefinity/feather/wiki/Use-a-multiple-content-item-selector).
 
 By default the selector will show only categories, but you can modify it to work with a hierarchical taxonomy of your choice. This is done by specifying a **sf-taxonomy-id** attribute which is accepting a scope property holding the GUID of the taxonomy. You can specify the dialog header using **sf-dialog-header** attribute. By default the dialog header will be *Select* but if you set **sf-dialog-header="Department"** the header will be *Select Department*.
 
