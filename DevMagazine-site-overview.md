@@ -40,7 +40,7 @@ The *DevMagazine* demo site has fixed navigation to make filtering of the articl
 
 Articles represent *News* items in Sitefinity with a related author and image. Feather provides several ready-to-use content widgets: *News*, *Content Blocks*, and *Navigation*. As articles are representing Sitefinity *News* items, they are displayed on the site by the Feather *News* widget. Since there are specific appearance requirements, you replace the template of the widget with a custom one. For details how to do this, see [Change MVC widget templates](https://github.com/Sitefinity/feather/wiki/Change-MVC-widget-templates). 
 Similar to any other Sitefinity widget, the *News* widget in Feather is built to support the **Master/Detail** functionality. Therefore, two views are used - *Index* and *Details*. For more details, see [How to implement a Master Detail content controller](https://github.com/Sitefinity/feather/wiki/How-to-implement-a-Master-Detail-content-controller).  
-Filtering of articles by topic is achieved by using a taxa selector in the designer of the *News* widget. For details how to do this, see [Use a taxon selector](https://github.com/Sitefinity/feather/wiki/Use-a-taxon-selector). 
+Filtering of articles by topic is achieved by using a taxa selector in the designer of the *News* widget. For details how to do this, see [Use a flat taxon selector](https://github.com/Sitefinity/feather/wiki/Use-a-flat-taxon-selector). 
 
 #### Authors
 
