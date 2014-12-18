@@ -43,7 +43,7 @@
 
 **Modify Widget Designers**  
 [Create a custom designer view](Create-a-custom-designer-view)  
-[Override the default WD buttons] (Overriding-the-default-widget-designer-buttons)  
+[Override the default designer buttons] (Overriding-the-default-widget-designer-buttons)  
 [Extend widget designers](Extend-widget-designer-with-additional-client-logic)  
 [Pass server data](Pass-server-data-to-widget-designer-views)  
 [Add custom commands](Add-custom-commands-for-editing-widget-with-Feather)  
