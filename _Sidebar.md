@@ -7,7 +7,7 @@
 ***
 
 **Use Stock MVC Widgets**  
-[Content Block](Content-Block-MVC-Widget)  
+[Content Block](Content-Block-Widget)  
 [Navigation](Navigation--MVC-Widget)  
 [News](News-MVC-Widget)  
 [Dynamic Content](Dynamic-Content-MVC-Widget)  
