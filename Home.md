@@ -35,7 +35,7 @@
 <a href="How-to-change-the-view-of-a-specific-field-in-all-Dynamic-content-MVC-widgets">Modify field scaffolding</a>  </p>
 </blockquote>
 
-<p><strong>Utilize frontend packages</strong>  </p>
+<p><strong>Utilize Frontend Packages</strong>  </p>
 
 <blockquote>
 <p><a href="Page-templates-based-on-layout-files-with-Feather">Page templates based on layouts</a><br>
@@ -44,7 +44,7 @@
 <a href="Add-customizable-grid-controls-based-on-simple-HTML">Customize grid controls</a>  </p>
 </blockquote>
 
-<p><strong>Create Custom widgets</strong>  </p>
+<p><strong>Create Custom Widgets</strong>  </p>
 
 <blockquote>
 <p><a href="Create-a-%E2%80%9CHello-World%E2%80%9D-MVC-widget-in-a-separate-assembly">Create a widget in separate assembly</a><br>
@@ -56,7 +56,7 @@
 
 </td>
 <td valign="top">
-<p><strong>Modify Widget designers</strong>  </p>
+<p><strong>Modify Widget Designers</strong>  </p>
 <blockquote>
 <p><a href="Create-a-custom-designer-view">Create a custom designer view</a><br>
 <a href="Overriding-the-default-widget-designer-buttons">Override the default WD buttons</a><br>
@@ -68,7 +68,7 @@
 <a href="Customize-properties-displayed-inside-the-property-editor">Customize the property editor </a></p>
 </blockquote>
 
-<p><strong>Use Content selectors</strong>  </p>
+<p><strong>Use Content Selectors</strong>  </p>
 
 <blockquote>
 <p><a href="Use-a-news-selector">News selector</a><br>
