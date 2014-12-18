@@ -1,121 +1,103 @@
-### Introduction
+<table>
+<tbody>
+<tr>
+<td valign="top">
 
-   * [Getting Started](https://github.com/Sitefinity/feather/wiki/Getting-Started)
+<!--- first column -->
+<p><strong>Use Stock Widgets</strong>  </p>
 
-   * [Upgrade instructions](https://github.com/Sitefinity/feather/wiki/Upgrade-instructions)
+<blockquote>
+<p><a href="Content-Block-MVC-Widget">Content Block</a><br>
+<a href="Navigation--MVC-Widget">Navigation</a><br>
+<a href="News-MVC-Widget">News</a><br>
+<a href="Dynamic-Content-MVC-Widget">Dynamic Content</a><br>
+<a href="Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget">Images in Content Block</a></p>
+</blockquote>
 
-   * [FAQ](https://github.com/Sitefinity/feather/wiki/FAQ)
+<p><strong>Filter by URL</strong>  </p>
 
-### Widgets
+<blockquote>
+<p><a href="Filter-dynamic-content-items-by-URL">Filter dynamic content items</a><br>
+<a href="Filter-dynamic-content-items-by-Related-data-items-via-the-URL">Filter by related data</a><br>
+<a href="Highlight-filtered-dynamic-content-items-by-URL">Highlight filtered items</a>  </p>
+</blockquote>
 
-   * [Create a MVC List widget](https://github.com/Sitefinity/feather/wiki/Create-a-MVC-List-widget)
-  
-   * [Create a “Hello World” MVC widget in a separate assembly](https://github.com/Sitefinity/feather/wiki/Create-a-%E2%80%9CHello-World%E2%80%9D-MVC-widget-in-a-separate-assembly)
+<p><strong>Customize Stock Widgets</strong>  </p>
 
-   * [Change MVC widget templates](https://github.com/Sitefinity/feather/wiki/Change-MVC-widget-templates)
+<blockquote>
+<p><a href="Change-MVC-widget-templates">Change widget templates</a><br>
+<a href="Add-related-data-to-News-widget">Add related data to News widget</a><br>
+<a href="Adding-predefined-styles-to-widget">Add predefined styles to widget</a><br>
+<a href="How-to-change-the-view-of-a-specific-field-in-a-single-Dynamic-content-MVC-widget">Change the view of a specific field</a><br>
+<a href="How-to-customize-an-existing-field-in-Dynamic-content-MVC-widget">Customize an existing field</a><br>
+<a href="How-to-access-properties-of-the-DynamicContentItem">Access properties of content items</a><br>
+<a href="How-to-customize-the-view-of-the-Dynamic-content-MVC-widget">Modify scaffolding templates</a><br>
+<a href="How-to-change-the-view-of-a-specific-field-in-all-Dynamic-content-MVC-widgets">Modify field scaffolding</a>  </p>
+</blockquote>
 
-   * [Add related data to News widget] (https://github.com/Sitefinity/feather/wiki/Add-related-data-to-News-widget)
+<p><strong>Utilize Frontend Packages</strong>  </p>
 
-   * [How to implement a Master Detail content controller] (https://github.com/Sitefinity/feather/wiki/How-to-implement-a-Master-Detail-content-controller)
+<blockquote>
+<p><a href="Page-templates-based-on-layout-files-with-Feather">Page templates based on layouts</a><br>
+<a href="Feather-resource-packages">Resource packages</a><br>
+<a href="Create-a-layout-file">Create a layout file</a><br>
+<a href="Add-customizable-grid-controls-based-on-simple-HTML">Customize grid controls</a>  </p>
+</blockquote>
 
-   * [How to implement action that filters by category or tag] (https://github.com/Sitefinity/feather/wiki/How-to-implement-action-that-filters-by-category-or-tag)
+<p><strong>Create Custom Widgets</strong>  </p>
 
-   * [Helper methods for getting localized data] (https://github.com/Sitefinity/feather/wiki/Helper-methods-for-getting-localized-data)
+<blockquote>
+<p><a href="Create-a-%E2%80%9CHello-World%E2%80%9D-MVC-widget-in-a-separate-assembly">Create a widget in separate assembly</a><br>
+<a href="How-to-implement-a-Master-Detail-content-controller">Implement a Master Detail content controller</a><br>
+<a href="How-to-implement-action-that-filters-by-category-or-tag">Filter by category or tag</a><br>
+<a href="Helper-methods-for-getting-localized-data">Get localized data</a><br>
+<a href="Helper-methods-for-enabling-the-Inline-Editing-feature">Enable Inline Editing</a>  </p>
+</blockquote>
 
-   * [Helper methods for enabling the Inline Editing feature] (https://github.com/Sitefinity/feather/wiki/Helper-methods-for-enabling-the-Inline-Editing-feature)
+</td>
+<td valign="top">
+<p><strong>Modify Widget Designers</strong>  </p>
+<blockquote>
+<p><a href="Create-a-custom-designer-view">Create a custom designer view</a><br>
+<a href="Overriding-the-default-widget-designer-buttons">Override the default WD buttons</a><br>
+<a href="Extend-widget-designer-with-additional-client-logic">Extend widget designers</a><br>
+<a href="Pass-server-data-to-widget-designer-views">Pass server data</a><br>
+<a href="Add-custom-commands-for-editing-widget-with-Feather">Add custom commands</a><br>
+<a href="Use-the-old-WebForms-widget-designer-with-Feather-widgets">Use the old designer</a><br>
+<a href="Use-a-custom-widget-designer-window">Use a custom window</a><br>
+<a href="Customize-properties-displayed-inside-the-property-editor">Customize the property editor </a></p>
+</blockquote>
 
-##### Dynamic widget
+<p><strong>Use Content Selectors</strong>  </p>
 
-   * [Filter dynamic content items by URL] (https://github.com/Sitefinity/feather/wiki/Filter-dynamic-content-items-by-URL)
+<blockquote>
+<p><a href="Use-a-news-selector">News selector</a><br>
+<a href="Use-a-page-selector">Page selector</a><br>
+<a href="Use-a-flat-taxon-selector">Flat taxon selector</a><br>
+<a href="Use-a-hierarchical-taxon-selector">Hierarchical taxon selector</a><br>
+<a href="Use-a-dynamic-items-selector">Dynamic items selector</a><br>
+<a href="Use-a-DateTime-picker">DateTime picker</a><br>
+<a href="Use-a-TimeSpan--selector">TimeSpan selector</a><br>
+<a href="Use-a-single-content-item-selector">Use a single content item selector</a><br>
+<a href="Use-a-multiple-content-item-selector">Use a multiple content item selector</a><br>
+<a href="Use-content-selectors-outside-of-a-widget-designer's-view">Use content selectors in your frontend pages</a><br>
+<a href="List-of-selectors-scripts">List of selectors scripts</a>  </p>
+</blockquote>
 
-   * [Filter dynamic content items by Related data items via the URL] (https://github.com/Sitefinity/feather/wiki/Filter-dynamic-content-items-by-Related-data-items-via-the-URL)
+<p><strong>Advanced</strong>  </p>
 
-   * [Highlight filtered dynamic content items by URL] (https://github.com/Sitefinity/feather/wiki/Highlight-filtered-dynamic-content-items-by-URL)
+<blockquote>
+<p><a href="Refer-to-resources-inside-MVC-views">Refer to resources inside views</a><br>
+<a href="Priorities-for-resolving-MVC-widgets-views">Priorities for resolving views</a><br>
+<a href="VirtualFile-structure-explained">VirtualFile structure explained</a>  </p>
+</blockquote>
 
-   * [How to access properties of the DynamicContentItem] (https://github.com/Sitefinity/feather/wiki/How-to-access-properties-of-the-DynamicContentItem)
+<p><strong>Samples</strong>  </p>
 
-   * [How to change the view of a specific field in a single Dynamic content MVC widget] (https://github.com/Sitefinity/feather/wiki/How-to-change-the-view-of-a-specific-field-in-a-single-Dynamic-content-MVC-widget)
-
-   * [How to change the view of a specific field in all Dynamic content MVC widgets] (https://github.com/Sitefinity/feather/wiki/How-to-change-the-view-of-a-specific-field-in-all-Dynamic-content-MVC-widgets)
-
-   * [How to create custom designer view for Dynamic content MVC widgets] (https://github.com/Sitefinity/feather/wiki/How-to-create-custom-designer-view-for-Dynamic-content-MVC-widgets)
-
-   * [How to customize the view of the Dynamic content MVC widget] (https://github.com/Sitefinity/feather/wiki/How-to-customize-the-view-of-the-Dynamic-content-MVC-widget)
-
-### Widget designers
-
-   * [Create a custom designer view](https://github.com/Sitefinity/feather/wiki/Create-a-custom-designer-view)
-
-   * [Extend widget designer with additional client logic](https://github.com/Sitefinity/feather/wiki/Extend-widget-designer-with-additional-client-logic)
-
-   * [Add custom commands for editing widget with Feather ](https://github.com/Sitefinity/feather/wiki/Add-custom-commands-for-editing-widget-with-Feather)
-
-   * [Use the old WebForms widget designer with Feather widgets](https://github.com/Sitefinity/feather/wiki/Use-the-old-WebForms-widget-designer-with-Feather-widgets)
-
-   * [Use a custom widget designer window](https://github.com/Sitefinity/feather/wiki/Use-a-custom-widget-designer-window)
-
-   * [Overriding the default widget designer buttons] (https://github.com/Sitefinity/feather/wiki/Overriding-the-default-widget-designer-buttons)
-
-   * [Pass server data to widget designer views ] (https://github.com/Sitefinity/feather/wiki/Pass-server-data-to-widget-designer-views)
-
-   * [Adding predefined styles to widget] (https://github.com/Sitefinity/feather/wiki/Adding-predefined-styles-to-widget)
-
-   * [Customize properties displayed inside the property editor ] (https://github.com/Sitefinity/feather/wiki/Customize-properties-displayed-inside-the-property-editor)
-
-### Content selectors
-
-   * [Use content selectors outside of a widget designer's view] (https://github.com/Sitefinity/feather/wiki/Use-content-selectors-outside-of-a-widget-designer's-view)
-
-   * [Use a single content item selector] (https://github.com/Sitefinity/feather/wiki/Use-a-single-content-item-selector)
-
-   * [Use a multiple content item selector] (https://github.com/Sitefinity/feather/wiki/Use-a-multiple-content-item-selector)
-
-   * [Use a news selector] (https://github.com/Sitefinity/feather/wiki/Use-a-news-selector)
-
-   * [Use a page selector] (https://github.com/Sitefinity/feather/wiki/Use-a-page-selector)
-
-   * [Use a flat taxon selector] (https://github.com/Sitefinity/feather/wiki/Use-a-flat-taxon-selector)
-
-   * [Use a hierarchical taxon selector] (https://github.com/Sitefinity/feather/wiki/Use-a-hierarchical-taxon-selector)
-
-   * [Use a dynamic items selector] (https://github.com/Sitefinity/feather/wiki/Use-a-dynamic-items-selector)
-
-   * [Use a DateTime picker] (https://github.com/Sitefinity/feather/wiki/Use-a-DateTime-picker)
-
-   * [Use a TimeSpan selector] (https://github.com/Sitefinity/feather/wiki/Use-a-TimeSpan--selector)
-
-   * [List of selectors scripts] (https://github.com/Sitefinity/feather/wiki/List-of-selectors-scripts)
-
-### Packages and layout files
-
-   * [Feather resource packages](https://github.com/Sitefinity/feather/wiki/Feather-resource-packages)
-
-   * [Create a layout file](https://github.com/Sitefinity/feather/wiki/Create-a-layout-file)
-
-   * [Page templates based on layout files with Feather](https://github.com/Sitefinity/feather/wiki/Page-templates-based-on-layout-files-with-Feather)
-
-   * [Add customizable grid controls based on simple HTML] (https://github.com/Sitefinity/feather/wiki/Add-customizable-grid-controls-based-on-simple-HTML)
-
-### Putting it all together
-
-   * [DevMagazine site overview](https://github.com/Sitefinity/feather/wiki/DevMagazine-site-overview)
-   
-### User Guide
-
-   * [User Guide: Content Block MVC Widget](Content-Block-MVC-Widget)
-
-   * [Use images from Sitefinity libraries in Feather Content block widget](https://github.com/Sitefinity/feather/wiki/Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget)
-
-   * [User Guide: Dynamic Content MVC Widget](Dynamic-Content-MVC-Widget)
-
-   * [User Guide: Navigation MVC Widget](Navigation--MVC-Widget)
-
-   * [User Guide: News MVC Widget](News-MVC-Widget)
-
-### Advanced
-
-   * [Refer to resources inside MVC views](https://github.com/Sitefinity/feather/wiki/Refer-to-resources-inside-MVC-views)
-
-   * [Priorities for resolving MVC widgets views](https://github.com/Sitefinity/feather/wiki/Priorities-for-resolving-MVC-widgets-views)
-
-   * [VirtualFile structure explained](https://github.com/Sitefinity/feather/wiki/VirtualFile-structure-explained)
+<blockquote>
+<p><a href="Create-a-MVC-List-widget">Create a MVC List widget</a><br>
+<a href="DevMagazine-site-overview">Complete website</a>  </p>
+</blockquote>
+</td>
+</tr>
+</tbody></table>

@@ -25,7 +25,7 @@ If you have more than one providers added, you can specify the name of the non-d
 
 4.SharedContentID
 
-If you are using a shared content block, the Id of the shared content item will be displayed. The default value is empty Guid - "00000000-0000-0000-0000-000000000000". For more information on how to use shared content blocks, see [Use images from Sitefinity libraries in Feather Content block widget](https://github.com/Sitefinity/feather/wiki/Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget).
+If you are using a shared content block, the Id of the shared content item will be displayed. The default value is empty Guid - "00000000-0000-0000-0000-000000000000". For more information on how to use shared content blocks, see [Use images from Sitefinity libraries in Feather Content block widget](Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget).
 
 ###More Actions
 
