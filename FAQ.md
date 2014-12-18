@@ -58,8 +58,8 @@ You must use the @Html.Script method to register resources in MVC views. See [Ho
 
 ### Can I use a selector outside of an MVC widget?
 
-Yes, you can. Follow the steps in [Use content selectors outside of a widget designer's view](enter url or page name) to see how.
+Yes, you can. Follow the steps in [Use content selectors outside of a widget designer's view](https://github.com/Sitefinity/feather/wiki/Use-content-selectors-outside-of-a-widget-designer's-view) to see how.
 
 ### What are the different ways to filter dynamic content items?
 
-Feather provides a large number of filter options according to your requirements. You can [filter dynamic content items by URL](http://) or if your dynamic content item is using related data you can [filter it by related data items via the url](http://). In addition according to your needs you can [highlight filtered dynamic content items by URL](http://).
+Feather provides a large number of filter options according to your requirements. You can [filter dynamic content items by URL](https://github.com/Sitefinity/feather/wiki/Filter-dynamic-content-items-by-URL) or if your dynamic content item is using related data you can [filter it by related data items via the url](https://github.com/Sitefinity/feather/wiki/Filter-dynamic-content-items-by-Related-data-items-via-the-URL). In addition according to your needs you can [highlight filtered dynamic content items by URL](https://github.com/Sitefinity/feather/wiki/Highlight-filtered-dynamic-content-items-by-URL).
