@@ -1,7 +1,7 @@
 <table>
 <tbody>
 <tr>
-<td valign="top">
+<td valign="top" width=50%>
 
 <!--- first column -->
 <p><strong>Use Stock Widgets</strong><br>
