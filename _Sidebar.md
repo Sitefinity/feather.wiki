@@ -6,7 +6,7 @@
 
 ***
 
-**Use Stock Widgets**  
+**Use Stock MVC Widgets**  
 [Content Block](Content-Block-MVC-Widget)  
 [Navigation](Navigation--MVC-Widget)  
 [News](News-MVC-Widget)  
