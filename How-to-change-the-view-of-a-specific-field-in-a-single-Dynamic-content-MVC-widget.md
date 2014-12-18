@@ -1,8 +1,5 @@
-<<<<<<< HEAD
-MVC Dynamic content widgets are displayed through templates for List and Detail views. Each of the templates is built using different types of fields. The following article demonstrates how to change the view of a particular field for a single dynamic content MVC widget. You can also change the view of a field for all dynamic content MVC widgets. For more information, see [How to change the view of a specific field for all Dynamic content MVC widgets](https://github.com/Sitefinity/feather/wiki/How-to-change-the-view-of-a-specific-field-in-all-Dynamic-content-MVC-widgets).
-=======
+
 MVC Dynamic content widgets are displayed through templates for List and Detail views. Each of the templates is built using different types of fields. The following article demonstrates how to change the view of a particular field for a single dynamic content MVC widget. You can also change the view of a field for all dynamic content MVC widgets. For more information, see [How to change the view of a specific field for all Dynamic content MVC widgets](How-to-change-the-view-of-a-specific-field-in-all-Dynamic-content-MVC-widgets).
->>>>>>> 0cb90749055fcccef21bc7a0e5f9dbfd2b00c072
 
 **PREREQUISITES**: You have downloaded the Traveling Agency Feather Sandbox.
 
