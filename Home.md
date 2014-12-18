@@ -4,11 +4,6 @@
 <td valign="top">
 
 <!--- first column -->
-<p><a href="getting-started"><strong>Getting Started</strong></a><br>
-<a href="upgrade-instructions"><strong>Upgrade Instructions</strong></a><br>
-<a href="What's-new"><strong>What's new</strong></a><br>
-<a href="FAQ"><strong>FAQ</strong></a></p>
-
 <p><strong>Use Stock Widgets</strong>  </p>
 
 <blockquote>
