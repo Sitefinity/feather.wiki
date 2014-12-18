@@ -54,7 +54,7 @@ Feather provides the ability to base your design on one of the most popular Css/
 
 ### How to register scripts and styles in MVC views?
 
-You must use the @Html.Script method to register resources in MVC views. See [How to register scripts and styles in MVC view](http://) for more information.
+You must use the @Html.Script method to register resources in MVC views. See [How to register scripts and styles in MVC view](https://github.com/Sitefinity/feather/wiki/Refer-to-resources-inside-MVC-views) for more information.
 
 ### Can I use a selector outside of an MVC widget?
 
