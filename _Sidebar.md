@@ -13,11 +13,6 @@
 [Dynamic Content](Dynamic-Content-MVC-Widget)  
 [Images in Content Block](Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget)
 
-**Filter by URL**  
-[Filter dynamic content items](Filter-dynamic-content-items-by-URL)  
-[Filter by related data](Filter-dynamic-content-items-by-Related-data-items-via-the-URL)  
-[Highlight filtered items](Highlight-filtered-dynamic-content-items-by-URL)  
-
 **Customize Stock Widgets**  
 [Change widget templates](Change-MVC-widget-templates)  
 [Add related data to News widget](Add-related-data-to-News-widget)  
@@ -29,6 +24,9 @@
 [Access properties of content items] (How-to-access-properties-of-the-DynamicContentItem)  
 [Modify scaffolding templates](How-to-customize-the-view-of-the-Dynamic-content-MVC-widget)  
 [Modify field scaffolding] (How-to-change-the-view-of-a-specific-field-in-all-Dynamic-content-MVC-widgets)  
+[Filter dynamic content items](Filter-dynamic-content-items-by-URL)  
+[Filter by related data](Filter-dynamic-content-items-by-Related-data-items-via-the-URL)  
+[Highlight filtered items](Highlight-filtered-dynamic-content-items-by-URL)  
 
 **Utilize Frontend Packages**  
 [Page templates based on layouts](Page-templates-based-on-layout-files-with-Feather)  
