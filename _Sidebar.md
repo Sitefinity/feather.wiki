@@ -28,7 +28,7 @@
 [Modify scaffolding templates](How-to-customize-the-view-of-the-Dynamic-content-MVC-widget)  
 [Modify field scaffolding] (How-to-change-the-view-of-a-specific-field-in-all-Dynamic-content-MVC-widgets)  
 
-**Utilize frontend packages**  
+**Utilize Frontend Packages**  
 [Page templates based on layouts](Page-templates-based-on-layout-files-with-Feather)  
 [Resource packages](Feather-resource-packages)  
 [Create a layout file](Create-a-layout-file)  
@@ -41,7 +41,7 @@
 [Get localized data] (Helper-methods-for-getting-localized-data)  
 [Enable Inline Editing] (Helper-methods-for-enabling-the-Inline-Editing-feature)  
 
-**Modify Widget designers**  
+**Modify Widget Designers**  
 [Create a custom designer view](Create-a-custom-designer-view)  
 [Create a custom designer view for Dynamic Content widgets](How-to-create-custom-designer-view-for-Dynamic-content-MVC-widgets)
 [Override the default WD buttons] (Overriding-the-default-widget-designer-buttons)  
@@ -52,7 +52,7 @@
 [Use a custom window](Use-a-custom-widget-designer-window)  
 [Customize the property editor ] (Customize-properties-displayed-inside-the-property-editor)
 
-**Use Content selectors**  
+**Use Content Selectors**  
 [News selector](Use-a-news-selector)  
 [Page selector](Use-a-page-selector)  
 [Flat taxon selector](Use-a-flat-taxon-selector)  
