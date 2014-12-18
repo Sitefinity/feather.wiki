@@ -7,11 +7,11 @@
 
 <p><strong>Use Stock Widgets</strong><br>
 <blockquote>
-<a href="Content-Block-MVC-Widget">Content Block</a><br>
-<a href="Navigation--MVC-Widget">Navigation</a><br>
-<a href="News-MVC-Widget">News</a><br>
-<a href="Dynamic-Content-MVC-Widget">Dynamic Content</a><br>
-<a href="Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget">Images in Content Block</a></p>
+<a href="wiki/Content-Block-Widget">Content Block</a><br>
+<a href="wiki/Navigation-Widget">Navigation</a><br>
+<a href="wiki/News-Widget">News</a><br>
+<a href="wiki/Dynamic-Content-Widget">Dynamic Content</a><br>
+<a href="wiki/Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget">Use Images in Content Block</a></p>
 </blockquote>
 
 <p><strong>Customize Stock Widgets</strong><br>
