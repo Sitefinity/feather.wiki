@@ -13,6 +13,11 @@
 [Dynamic Content](Dynamic-Content-MVC-Widget)  
 [Images in Content Block](Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget)
 
+**Filter by URL**  
+[Filter dynamic content items](Filter-dynamic-content-items-by-URL)  
+[Filter by related data](Filter-dynamic-content-items-by-Related-data-items-via-the-URL)  
+[Highlight filtered items](Highlight-filtered-dynamic-content-items-by-URL)  
+
 **Customize Stock Widgets**  
 [Change widget templates](Change-MVC-widget-templates)  
 [Add related data to News widget](Add-related-data-to-News-widget)  
@@ -23,16 +28,11 @@
 [Modify scaffolding templates](How-to-customize-the-view-of-the-Dynamic-content-MVC-widget)  
 [Modify field scaffolding] (How-to-change-the-view-of-a-specific-field-in-all-Dynamic-content-MVC-widgets)  
 
-**Utilize layouts and packages**  
+**Utilize frontend packages**  
 [Page templates based on layouts](Page-templates-based-on-layout-files-with-Feather)  
 [Resource packages](Feather-resource-packages)  
 [Create a layout file](Create-a-layout-file)  
 [Customize grid controls](Add-customizable-grid-controls-based-on-simple-HTML)  
-
-**Filter by URL**  
-[Filter dynamic content items](Filter-dynamic-content-items-by-URL)  
-[Filter by related data](Filter-dynamic-content-items-by-Related-data-items-via-the-URL)  
-[Highlight filtered items](Highlight-filtered-dynamic-content-items-by-URL)  
 
 **Create Custom widgets**  
 [Create a widget in separate assembly](Create-a-%E2%80%9CHello-World%E2%80%9D-MVC-widget-in-a-separate-assembly)  
@@ -41,10 +41,9 @@
 [Get localized data] (Helper-methods-for-getting-localized-data)  
 [Enable Inline Editing] (Helper-methods-for-enabling-the-Inline-Editing-feature)  
 
-
-
 **Modify Widget designers**  
 [Create a custom designer view](Create-a-custom-designer-view)  
+[Create a custom designer view for Dynamic Content widgets](How-to-create-custom-designer-view-for-Dynamic-content-MVC-widgets)
 [Override the default WD buttons] (Overriding-the-default-widget-designer-buttons)  
 [Extend widget designers](Extend-widget-designer-with-additional-client-logic)  
 [Pass server data](Pass-server-data-to-widget-designer-views)  

@@ -14,6 +14,14 @@
 <a href="Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget">Images in Content Block</a></p>
 </blockquote>
 
+<p><strong>Filter by URL</strong>  </p>
+
+<blockquote>
+<p><a href="Filter-dynamic-content-items-by-URL">Filter dynamic content items</a><br>
+<a href="Filter-dynamic-content-items-by-Related-data-items-via-the-URL">Filter by related data</a><br>
+<a href="Highlight-filtered-dynamic-content-items-by-URL">Highlight filtered items</a>  </p>
+</blockquote>
+
 <p><strong>Customize Stock Widgets</strong>  </p>
 
 <blockquote>
@@ -27,21 +35,13 @@
 <a href="How-to-change-the-view-of-a-specific-field-in-all-Dynamic-content-MVC-widgets">Modify field scaffolding</a>  </p>
 </blockquote>
 
-<p><strong>Utilize layouts and packages</strong>  </p>
+<p><strong>Utilize frontend packages</strong>  </p>
 
 <blockquote>
 <p><a href="Page-templates-based-on-layout-files-with-Feather">Page templates based on layouts</a><br>
 <a href="Feather-resource-packages">Resource packages</a><br>
 <a href="Create-a-layout-file">Create a layout file</a><br>
 <a href="Add-customizable-grid-controls-based-on-simple-HTML">Customize grid controls</a>  </p>
-</blockquote>
-
-<p><strong>Filter by URL</strong>  </p>
-
-<blockquote>
-<p><a href="Filter-dynamic-content-items-by-URL">Filter dynamic content items</a><br>
-<a href="Filter-dynamic-content-items-by-Related-data-items-via-the-URL">Filter by related data</a><br>
-<a href="Highlight-filtered-dynamic-content-items-by-URL">Highlight filtered items</a>  </p>
 </blockquote>
 
 <p><strong>Create Custom widgets</strong>  </p>
