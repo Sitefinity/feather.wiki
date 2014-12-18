@@ -14,13 +14,6 @@
 <a href="Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget">Images in Content Block</a></p>
 </blockquote>
 
-<p><strong>Filter by URL</strong><br>
-<blockquote>
-<a href="Filter-dynamic-content-items-by-URL">Filter dynamic content items</a><br>
-<a href="Filter-dynamic-content-items-by-Related-data-items-via-the-URL">Filter by related data</a><br>
-<a href="Highlight-filtered-dynamic-content-items-by-URL">Highlight filtered items</a>  </p>
-</blockquote>
-
 <p><strong>Customize Stock Widgets</strong><br>
 <blockquote>
 <a href="Change-MVC-widget-templates">Change widget templates</a><br>
@@ -35,6 +28,9 @@
 <a href="How-to-access-properties-of-the-DynamicContentItem">Access properties of content items</a><br>
 <a href="How-to-customize-the-view-of-the-Dynamic-content-MVC-widget">Modify scaffolding templates</a><br>
 <a href="How-to-change-the-view-of-a-specific-field-in-all-Dynamic-content-MVC-widgets">Modify field scaffolding</a>  </p>
+<a href="Filter-dynamic-content-items-by-URL">Filter dynamic content items</a><br>
+<a href="Filter-dynamic-content-items-by-Related-data-items-via-the-URL">Filter by related data</a><br>
+<a href="Highlight-filtered-dynamic-content-items-by-URL">Highlight filtered items</a>  </p>
 </blockquote>
 
 <p><strong>Utilize Frontend Packages</strong><br>
