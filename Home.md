@@ -28,12 +28,14 @@
 <p><a href="Change-MVC-widget-templates">Change widget templates</a><br>
 <a href="Add-related-data-to-News-widget">Add related data to News widget</a><br>
 <a href="Adding-predefined-styles-to-widget">Add predefined styles to widget</a><br>
-<a href="How-to-change-the-view-of-a-specific-field-in-a-single-Dynamic-content-MVC-widget">Change the view of a specific field</a><br>
-<a href="How-to-customize-an-existing-field-in-Dynamic-content-MVC-widget">Customize an existing field</a><br>
-<a href="How-to-access-properties-of-the-DynamicContentItem">Access properties of content items</a><br>
-<a href="How-to-customize-the-view-of-the-Dynamic-content-MVC-widget">Modify scaffolding templates</a><br>
-<a href="How-to-change-the-view-of-a-specific-field-in-all-Dynamic-content-MVC-widgets">Modify field scaffolding</a>  </p>
 </blockquote>
+
+<p><strong>Dynamic Widget</strong>
+<a href="wiki/How-to-change-the-view-of-a-specific-field-in-a-single-Dynamic-content-MVC-widget">Change the view of a specific field</a><br>
+<a href="wiki/How-to-customize-an-existing-field-in-Dynamic-content-MVC-widget">Customize an existing field</a><br>
+<a href="wiki/How-to-access-properties-of-the-DynamicContentItem">Access properties of content items</a><br>
+<a href="wiki/How-to-customize-the-view-of-the-Dynamic-content-MVC-widget">Modify scaffolding templates</a><br>
+<a href="wiki/How-to-change-the-view-of-a-specific-field-in-all-Dynamic-content-MVC-widgets">Modify field scaffolding</a>  </p>
 
 <p><strong>Utilize Frontend Packages</strong>  </p>
 
