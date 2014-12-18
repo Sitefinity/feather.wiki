@@ -29,7 +29,6 @@
 [Access properties of content items] (How-to-access-properties-of-the-DynamicContentItem)  
 [Modify scaffolding templates](How-to-customize-the-view-of-the-Dynamic-content-MVC-widget)  
 [Modify field scaffolding] (How-to-change-the-view-of-a-specific-field-in-all-Dynamic-content-MVC-widgets)  
-[Create a custom designer view for Dynamic Content widgets](How-to-create-custom-designer-view-for-Dynamic-content-MVC-widgets)
 
 **Utilize Frontend Packages**  
 [Page templates based on layouts](Page-templates-based-on-layout-files-with-Feather)  
@@ -53,6 +52,7 @@
 [Use the old designer](Use-the-old-WebForms-widget-designer-with-Feather-widgets)  
 [Use a custom window](Use-a-custom-widget-designer-window)  
 [Customize the property editor ] (Customize-properties-displayed-inside-the-property-editor)
+[Create a custom designer view for Dynamic Content widgets](How-to-create-custom-designer-view-for-Dynamic-content-MVC-widgets)
 
 **Use Content Selectors**  
 [News selector](Use-a-news-selector)  
