@@ -1,50 +1,64 @@
 <table>
 <tbody>
 <tr>
-<td valign="top">
+<td valign="top" width=50%>
 
 <!--- first column -->
+
 <p><strong>Use Stock Widgets</strong><br>
+<blockquote>
 <a href="Content-Block-MVC-Widget">Content Block</a><br>
 <a href="Navigation--MVC-Widget">Navigation</a><br>
 <a href="News-MVC-Widget">News</a><br>
 <a href="Dynamic-Content-MVC-Widget">Dynamic Content</a><br>
 <a href="Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget">Images in Content Block</a></p>
+</blockquote>
 
 <p><strong>Filter by URL</strong><br>
+<blockquote>
 <a href="Filter-dynamic-content-items-by-URL">Filter dynamic content items</a><br>
 <a href="Filter-dynamic-content-items-by-Related-data-items-via-the-URL">Filter by related data</a><br>
 <a href="Highlight-filtered-dynamic-content-items-by-URL">Highlight filtered items</a>  </p>
+</blockquote>
 
 <p><strong>Customize Stock Widgets</strong><br>
+<blockquote>
 <a href="Change-MVC-widget-templates">Change widget templates</a><br>
 <a href="Add-related-data-to-News-widget">Add related data to News widget</a><br>
 <a href="Adding-predefined-styles-to-widget">Add predefined styles to widget</a>  </p>
+</blockquote>
 
 <p><strong>Dynamic Widget</strong><br>
+<blockquote>
 <a href="How-to-change-the-view-of-a-specific-field-in-a-single-Dynamic-content-MVC-widget">Change the view of a specific field</a><br>
 <a href="How-to-customize-an-existing-field-in-Dynamic-content-MVC-widget">Customize an existing field</a><br>
 <a href="How-to-access-properties-of-the-DynamicContentItem">Access properties of content items</a><br>
 <a href="How-to-customize-the-view-of-the-Dynamic-content-MVC-widget">Modify scaffolding templates</a><br>
 <a href="How-to-change-the-view-of-a-specific-field-in-all-Dynamic-content-MVC-widgets">Modify field scaffolding</a>  </p>
+</blockquote>
 
 <p><strong>Utilize Frontend Packages</strong><br>
+<blockquote>
 <a href="Page-templates-based-on-layout-files-with-Feather">Page templates based on layouts</a><br>
 <a href="Feather-resource-packages">Resource packages</a><br>
 <a href="Create-a-layout-file">Create a layout file</a><br>
 <a href="Add-customizable-grid-controls-based-on-simple-HTML">Customize grid controls</a>  </p>
+</blockquote>
 
 <p><strong>Create Custom widgets</strong><br>
+<blockquote>
 <a href="Create-a-%E2%80%9CHello-World%E2%80%9D-MVC-widget-in-a-separate-assembly">Create a widget in separate assembly</a><br>
 <a href="How-to-implement-a-Master-Detail-content-controller">Implement a Master Detail content controller</a><br>
 <a href="How-to-implement-action-that-filters-by-category-or-tag">Filter by category or tag</a><br>
 <a href="Helper-methods-for-getting-localized-data">Get localized data</a><br>
 <a href="Helper-methods-for-enabling-the-Inline-Editing-feature">Enable Inline Editing</a>  </p>
+</blockquote>
 
 </td>
 <td valign="top">
 
 <p><strong>Modify Widget Designers</strong><br>
+<blockquote>
 <a href="Create-a-custom-designer-view">Create a custom designer view</a><br>
 <a href="Overriding-the-default-widget-designer-buttons">Override the default WD buttons</a><br>
 <a href="Extend-widget-designer-with-additional-client-logic">Extend widget designers</a><br>
@@ -54,8 +68,10 @@
 <a href="Use-a-custom-widget-designer-window">Use a custom window</a><br>
 <a href="Customize-properties-displayed-inside-the-property-editor">Customize the property editor </a>
 <a href="How-to-create-custom-designer-view-for-Dynamic-content-MVC-widgets">Create a custom designer view for Dynamic Content widgets</a></p>
+</blockquote>
 
 <p><strong>Use Content Selectors</strong><br>
+<blockquote>
 <a href="Use-a-news-selector">News selector</a><br>
 <a href="Use-a-page-selector">Page selector</a><br>
 <a href="Use-a-flat-taxon-selector">Flat taxon selector</a><br>
@@ -67,15 +83,20 @@
 <a href="Use-a-multiple-content-item-selector">Use a multiple content item selector</a><br>
 <a href="Use-content-selectors-outside-of-a-widget-designer's-view">Use content selectors in your frontend pages</a><br>
 <a href="List-of-selectors-scripts">List of selectors scripts</a>  </p>
+</blockquote>
 
 <p><strong>Advanced</strong><br>
+<blockquote>
 <a href="Refer-to-resources-inside-MVC-views">Refer to resources inside views</a><br>
 <a href="Priorities-for-resolving-MVC-widgets-views">Priorities for resolving views</a><br>
 <a href="VirtualFile-structure-explained">VirtualFile structure explained</a>  </p>
+</blockquote>
 
 <p><strong>Samples</strong><br>
+<blockquote>
 <a href="Create-a-MVC-List-widget">Create a MVC List widget</a><br>
 <a href="DevMagazine-site-overview">Complete website</a>  </p>
+</blockquote>
 
 </td>
 </tr>
