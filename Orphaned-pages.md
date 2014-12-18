@@ -2,4 +2,4 @@ _This page is for internal use, it collects link to pages not linked from anywhe
 
 [[Client-API-Reference]]  
 [[Constructor-dependency-injection-for-controller-using-Ninject]]  
-[[How-to-use-resource-from-a-package]]
+[[How-to-use-resource-from-a-package]] - Needs revirion
