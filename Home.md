@@ -30,7 +30,9 @@
 <a href="How-to-change-the-view-of-a-specific-field-in-all-Dynamic-content-MVC-widgets">Modify field scaffolding</a>  </p>
 <a href="Filter-dynamic-content-items-by-URL">Filter dynamic content items</a><br>
 <a href="Filter-dynamic-content-items-by-Related-data-items-via-the-URL">Filter by related data</a><br>
-<a href="Highlight-filtered-dynamic-content-items-by-URL">Highlight filtered items</a>  </p>
+<a href="Highlight-filtered-dynamic-content-items-by-URL">Highlight filtered items</a><br>
+<a href="wiki/Generate-MVC-widgets-for-existing-Dynamic-Content-Types">Generate MVC widgets for existing Dynamic Content types</a>
+</p>
 </blockquote>
 
 <p><strong>Utilize Frontend Packages</strong><br>
