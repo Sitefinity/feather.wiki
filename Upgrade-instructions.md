@@ -1,4 +1,8 @@
-In this article, you can get acquainted with all API breaking changes, related to the Feather module, introduced with Sitefinity 7.3. The API changes include  Feather services, selectors, and directives' names, so that name collision of the MVC widgets based on Feather framework is avoided. As a result, you now use a naming convention where services, selectors, and directives names are now prefixed with **sf**.
+## From Feather 1.1.20 to Feather 1.1.30
+No breaking changes. Just install the latest Feather from Sitefinity Nuget repository.
+
+## From Feather 1.1.10 (Sitefinity 7.2) to Feather 1.1.20 (Sitefinity 7.3)
+In this section, you can get acquainted with all API breaking changes, related to the Feather module, introduced with Sitefinity 7.3. The API changes include  Feather services, selectors, and directives' names, so that name collision of the MVC widgets based on Feather framework is avoided. As a result, you now use a naming convention where services, selectors, and directives names are now prefixed with **sf**.
 You need to update the following groups of files in accordance with the naming convention, as shown below.
 
 1. **Before Sitefinity upgrade**:
