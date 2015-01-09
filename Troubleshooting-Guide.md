@@ -1,6 +1,6 @@
 ##*Could not load assembly* error
 
-The current version of Feather is built against Sitefinity 7.3.5600. If you are running a newer version of Sitefinity, you may get a *Could not load file or assembly* error. To avoid this, you need to configure binding redirects
+The current version of Feather is built against Sitefinity 7.3.5610. If you are running a newer version of Sitefinity, you may get a *Could not load file or assembly* error. To avoid this, you need to configure binding redirects
 
 1. Go to the bin directory of your project and check the file version of Telerik.Sitefinity.dll. It should be something like 7.3.56xx
 2. Open web.config
