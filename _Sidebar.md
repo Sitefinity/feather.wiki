@@ -11,6 +11,7 @@
 [Navigation](Navigation-Widget)  
 [News](News-Widget)  
 [Dynamic Content](Dynamic-Content-Widget)  
+[Social Share](Social-Share-Widget)  
 [Use Images in Content Block](Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget)
 
 **Customize Stock Widgets**  
