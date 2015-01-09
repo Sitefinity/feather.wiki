@@ -15,12 +15,14 @@ The Social Share window closes and the widget is configured to display the shari
 
 ## Change basic settings
 To change default basic setting for the Social Share widget go to  
-Administration -> Settings -> Global Settings -> Social sharing.  
+_Administration -> Settings -> Global Settings -> Social sharing._  
 This setting is valid for all MVC widgets (Content Block, News, etc.), that have the option **EnableSocialSharing** in the Advanced mode widget settings, set to **True**.
 
 ## Create new widget template
 ### From the backend
 To create new widget template for the Social Share widget go to  
-Design -> Widget Templates -> Create a template and choose Social Share (MVC) from the dropdown. It should appear in the templates dropdown of the designer, when opening Social Share widget for Edit.
+_Design -> Widget Templates -> Create a template_  
+and choose Social Share (MVC) from the dropdown. It should appear in the templates dropdown of the designer, when opening Social Share widget for Edit.
 ### In the file system
-Another way to create new widget template is to add it directly in the file system. Go to the project folder and navigate to ~\ResourcePackages\Bootstrap\MVC\Views\SocialShare. Add the new view for the SocialShare as a .cshtml file. This will create a new SocialShare widget template for pages, based on Bootstrap page templates. It should appear in the templates dropdown of the designer, when opening Social Share widget for Edit.
+Another way to create new widget template is to add it directly in the file system. Go to the project folder and navigate to _~\ResourcePackages\Bootstrap\MVC\Views\SocialShare_. Add the new view for the SocialShare as a .cshtml file. This will create a new SocialShare widget template for pages, based on Bootstrap page templates. It should appear in the templates dropdown of the designer, when opening Social Share widget for Edit.  
+If you are using a different frontend package, place the new view in the corresponding package folder or in _~\MVC\Views\SocialShare_ to make it available for all packages.
