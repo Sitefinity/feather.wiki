@@ -142,6 +142,16 @@ The **sf-template-url** specifies the path to the template.
 
 The template will be compiled with the scope of the **sf-list-selector** directive.
 
+#### Changing the buttons' text
+
+You can change the text for the select and change buttons in the selector. See the following example:
+
+```html
+<sf-list-selector sf-news-selector sf-select-button-text="Select news..." sf-change-button-text="Change news..."></sf-list-selector>
+```
+
+The **sf-select-button-text** specifies the text for the button that appears when no items are selected. The default value for this button is *Select*. The **sf-change-button-text** specifies the text for the button that appears when there are selected items. If not specified the default value for it is *Change*.
+
 With that tutorial you are ready to build single-item selectors for your MVC widgets.
 
 To see how to create specific selectors tutorials, see [dynamic items selector] (https://github.com/Sitefinity/feather/wiki/Use-a-dynamic-items-selector), [news selector](https://github.com/Sitefinity/feather/wiki/Use-a-news-selector), [taxon selector](https://github.com/Sitefinity/feather/wiki/Use-a-flat-taxon-selector), [hierarchical taxon selector](https://github.com/Sitefinity/feather/wiki/Use-a-hierarchical-taxon-selector), [page selector](https://github.com/Sitefinity/feather/wiki/Use-a-page-selector) to your designer's view. 
