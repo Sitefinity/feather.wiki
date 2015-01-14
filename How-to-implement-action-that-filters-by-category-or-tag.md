@@ -13,19 +13,18 @@ Feather will try to match a category first and then fallbacks to tags. When an i
 Here is a sample implementation where NewsItems will be filtered:
 
 ```csharp
-    public ActionResult ListByTaxon(ITaxon taxonFilter)
+    public ActionResult ListByTaxon(ITaxon taxonFilter, int? page)
     {
         var manager = NewsManager.GetManager();
-        
+
         string fieldName;
-        if (taxon.Taxonomy.Name == "Categories")
-            fieldName = taxon.Taxonomy.TaxonName;
+        if (taxonFilter.Taxonomy.Name == "Categories")
+            fieldName = taxonFilter.Taxonomy.TaxonName;
         else
-            fieldName = taxon.Taxonomy.Name;
-            
-        var items = manager.GetNewsItems()
-            .Where(n => n.GetValue<IList<Guid>>(fieldName).Contains(taxon.Id));;
-        
-        return View(items);
+            fieldName = taxonFilter.Taxonomy.Name;
+
+        var items = manager.GetNewsItems().Where(n => n.GetValue<IList<Guid>>(fieldName).Contains(taxonFilter.Id) && n.Status == Telerik.Sitefinity.GenericContent.Model.ContentLifecycleStatus.Live).ToList();
+
+         return View("Index", items);
     }
 ```
