@@ -3,7 +3,7 @@
 ### From Feather 1.1.20 to Feather 1.1.30
 No breaking changes. To upgrade to the latest feather, you need to 
 
-1. Backup the content of ResourcePackages to another location (e.g. ResourcePackagesBackup)
+1. Backup the content of ResourcePackages to another location
 2. [[Install Feather as a Nuget Package]]
 3. Restore your modified files from the backup to ResourcePackages folder
 
