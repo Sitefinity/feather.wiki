@@ -1,7 +1,7 @@
 [**Home**](Home)  
 [**Getting Started**](getting-started)  
 [**Upgrade Instructions**](upgrade-instructions)  
-[**What's new**](What's-new)  
+[**What's new**](https://github.com/Sitefinity/feather/releases/latest)  
 [**FAQ**](FAQ)
 
 ***
