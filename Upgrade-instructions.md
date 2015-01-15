@@ -1,5 +1,11 @@
+### Upgrade to Feather 1.1.40
+
 ### From Feather 1.1.20 to Feather 1.1.30
-No breaking changes. To upgrade to the latest feather, you need to [[Install Feather as a Nuget Package]]. 
+No breaking changes. To upgrade to the latest feather, you need to 
+
+1. Backup the content of ResourcePackages to another location (e.g. ResourcePackagesBackup)
+2. [[Install Feather as a Nuget Package]]
+3. Restore your modified files from the backup to ResourcePackages folder
 
 Please note that if you are using Sitefinity version, higher than 7.3.5600, you may need to configure binding redirects, as explained in the [[Troubleshooting Guide|Troubleshooting-Guide#Could not load assembly error]].
 
