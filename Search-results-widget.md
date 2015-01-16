@@ -1,6 +1,6 @@
 Use the _Search results_ widget to configure where and how to display the results of a search that a user performed on your website.
 
-PREREQUISITES: You have created at least one search index and have added the _Search box_ widget somewhere on your website.
+PREREQUISITES: You have created at least one search index and have added the [Search box](https://github.com/Sitefinity/feather/wiki/Search-Box-Widget) widget somewhere on your website.
 
 To configure the _Search results_ widget, perform the following:
 
@@ -28,4 +28,5 @@ Expand _More options_ and set _Style_ and _CSS classes_. CSS classes are applied
 In case you have created predefined styles, _Style_ dropdown is enabled and lists all your predefined styles.
 For more information about predefined styles, see [Adding predefined styles to widget](https://github.com/Sitefinity/feather/wiki/Adding-predefined-styles-to-widget)  
 7. When you are finished, click Save.  
+
 The _Search results_ window closes and the _Search results_ widget is configured to display the search results.  
