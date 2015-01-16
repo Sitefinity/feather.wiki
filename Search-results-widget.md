@@ -13,9 +13,9 @@ This option divides the list on pages up to 20 items per page. You can change nu
 This option shows only limited number of items. Default number of items is 20 items in total and you can change it. 
   * _No limit and paging_  
 This option shows all published items at once.
-3. Select sort option from _Sort results_ dropdown  
+3. Select sort option from _Sort results_ dropdown.  
 Default value of Sort results is _Most relevant results on top_. You can change sorting option to _Newest first_ or _Oldest first_.  
-4.Check _Allow users to sort results_ if you wish user to be able to change sort results option on frontend.  
+4. Check _Allow users to sort results_ if you wish user to be able to change sort results option on frontend.  
 This option enables dropdown with sorting option on a frontend page with _Search results_ widget.   
 5. Under _Template_ select the template which is used to display the search results on the page.  
 _Templates_ dropdown lists all _Search results_ widget templates created from Sitefinity backend and all Search results views created under MVC\View folder of your Sitefinity project.  
