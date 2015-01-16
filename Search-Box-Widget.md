@@ -28,3 +28,11 @@ You can specify additional properties to the control by clicking the Advanced bu
     If you enter true, Sitefinity disables listed suggestions while typing in the search box.
 * *SuggestionFields*  
     Lists the fields to be used in the search suggestions. You must also include these fields in the search index.
+
+## Create new widget template
+### From the backend
+To create new widget template for the Search Box widget go to  
+_Design -> Widget Templates -> Create a template_  
+and choose Search Box (MVC) from the dropdown. The name of your template have to start with *SearchBox*. It should appear in the templates dropdown of the designer, when opening Search Box widget for Edit.
+### In the file system
+Another way to create new widget template is to add it directly in the file system. Go to the project folder and navigate to ~\MVC\Views. Create SearchBox folder and add new view (as a .cshtml file) with "SearchBox" in its name. It should appear in the templates dropdown of the designer, when opening Social Share widget for Edit.
