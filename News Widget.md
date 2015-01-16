@@ -70,11 +70,11 @@ In *Sort news* dropdown box select a sorting criterion for the news.There are se
 
 The first four options sorts the items respectively by *PublicationDate*, *LastModified* and *Title*.
 
-#### As set manually
+###### As set manually
 
 This option can be used only when *Selected news…*  option is selected from the designer’s *Content tab*. By selecting *As set manually* the selected items will be displayed as they are reordered in the *Content* tab. In case other option in the *Content* tab is selected but the selected sorting option is *As set manually*, the items are sorted by the default option: *Last published*.
 
-#### As set in Advanced mode
+###### As set in Advanced mode
 
 If you wish to sort the items by property that is not displayed in the sort dropdown you have to add a new sorting expression in the designer’s *Advanced* mode. For example, if you want to sort news by news’ *Content* property, go to *Advanced -> Model* and add *Content ASC* for *SortExpression*. Then *As set in Advanced mode* option will be selected by default in the sort dropdown.
 
