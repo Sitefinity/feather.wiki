@@ -12,6 +12,8 @@
 [News](News-Widget)  
 [Dynamic Content](Dynamic-Content-Widget)  
 [Social Share](Social-Share-Widget)  
+[Search Box](wiki/Search-Box-Widget)
+[Search Results](wiki/Search-Results-Widget)
 [Use Images in Content Block](Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget)
 
 **Customize Stock Widgets**  
@@ -29,6 +31,7 @@
 [Filter by related data](Filter-dynamic-content-items-by-Related-data-items-via-the-URL)  
 [Highlight filtered items](Highlight-filtered-dynamic-content-items-by-URL)  
 [Generate MVC widgets for existing Dynamic Content types](Generate-MVC-widgets-for-existing-Dynamic-Content-Types)
+[Access Parent Child items in Dynamic widget views](wiki/Access-Parent-Child-items-in-Dynamic-widget-views)
 
 **Utilize Frontend Packages**  
 [Page templates based on layouts](Page-templates-based-on-layout-files-with-Feather)  
@@ -68,6 +71,7 @@
 [List of selectors scripts](List-of-selectors-scripts)  
 
 **Advanced**  
+[Display error message when exception occurs](wiki/Display-error-message-when-exception-occurs) 
 [Refer to resources inside views](Refer-to-resources-inside-MVC-views)  
 [Priorities for resolving views](Priorities-for-resolving-MVC-widgets-views)  
 [VirtualFile structure explained](VirtualFile-structure-explained)  
