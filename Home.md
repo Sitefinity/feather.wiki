@@ -35,6 +35,7 @@
 <a href="Filter-dynamic-content-items-by-Related-data-items-via-the-URL">Filter by related data</a><br>
 <a href="Highlight-filtered-dynamic-content-items-by-URL">Highlight filtered items</a><br>
 <a href="wiki/Generate-MVC-widgets-for-existing-Dynamic-Content-Types">Generate MVC widgets for existing Dynamic Content types</a>
+<a href="wiki/Access-Parent-Child-items-in-Dynamic-widget-views">Access Parent Child items in Dynamic widget views</a>
 </p>
 </blockquote>
 
@@ -88,6 +89,7 @@
 
 <p><strong>Advanced</strong><br>
 <blockquote>
+<a href="wiki/Display-error-message-when-exception-occurs">Display error message when exception occurs</a><br>
 <a href="Refer-to-resources-inside-MVC-views">Refer to resources inside views</a><br>
 <a href="Priorities-for-resolving-MVC-widgets-views">Priorities for resolving views</a><br>
 <a href="VirtualFile-structure-explained">VirtualFile structure explained</a>  </p>
