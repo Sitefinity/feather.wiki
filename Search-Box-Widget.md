@@ -1,5 +1,7 @@
 Use this widget to give the opportunity to your users to search for a content in the website. If you drop the Search Box widget on the page, a text box for entering search keywords will appear.
 
+**PREREQUISITES**: You have created at least one search index. For more information, see [Administartion: Create search indexes](http://docs.sitefinity.com/administartion-create-search-indexes).
+
 ## Configure Search Box widget
 To configure the Search Box widget perform the following:
 
@@ -19,4 +21,10 @@ To configure the Search Box widget perform the following:
 
 5. Click *Save*  
     The designer window closes and the *Search box* widget is configured to display the search box.  
-  
+
+## Advanced options
+You can specify additional properties to the control by clicking the Advanced button in the designer.
+* *DisableSuggestions*  
+    If you enter true, Sitefinity disables listed suggestions while typing in the search box.
+* *SuggestionFields*  
+    Lists the fields to be used in the search suggestions. You must also include these fields in the search index.
