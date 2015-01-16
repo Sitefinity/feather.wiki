@@ -9,18 +9,18 @@ Use this widget to display already created news.
 2.Choose which news of all the created news you want to display.
 In **Which news to display?** radio button select one of the following:
 
-#### All published news
+##### All published news
 
 All created news are displayed.
 
-#### Selected news...
+##### Selected news...
 
 Custom selection of news items.
 To select the news you want to display, click *Select* button.
 A list of all news appears.
 Select the one or more news items and click *Done selecting*.
 
-#### Filtered news by...
+##### Filtered news by...
 
 You can narrow the displayed news, using categories, tags, and dates.
 
