@@ -8,7 +8,7 @@ To configure the _Search results_ widget, perform the following:
 The _Search Results_ window appears.  
 2. Select one of the following:
   * _Use paging_  
-This option divides the list on pages up to 20 items per page. You can change number of items per page setting.
+This option divides the list on pages up to 20 items per page. You can change number of items per page.
   * _Use limit_  
 This option shows only limited number of items. Default number of items is 20 items in total and you can change it. 
   * _No limit and paging_  
