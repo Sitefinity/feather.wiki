@@ -50,13 +50,22 @@ If you select *No limit and paging* radio button, the system displays all the co
 
 In *Sort countries* drop-down box select a sorting criterion for the countries. Possible options are:
 
-**Last published - default value
+* Last published
+* Last modified
+* By Title (A-Z)
+* By Title (Z-A)
+* As set manually
+* As set in Advanced mode
 
-**Last modified 
+The first four options sorts the items respectively by *PublicationDate*, *LastModified* and *Title*.
 
-**By Title (A-Z)
+###### As set manually
 
-**By Title (Z-A)
+This option can be used only when *Selected countries…*  option is selected from the designer’s *Content tab*. By selecting *As set manually* the selected items will be displayed as they are reordered in the *Content* tab. In case other option in the *Content* tab is selected but the selected sorting option is *As set manually*, the items are sorted by the default option: *Last published*.
+
+###### As set in Advanced mode
+
+If you wish to sort the items by property that is not displayed in the sort dropdown you have to add a new sorting expression in the designer’s *Advanced* mode. For example, if you want to sort news by news’ *Content* property, go to *Advanced -> Model* and add *Content ASC* for *SortExpression*. Then *As set in Advanced mode* option will be selected by default in the sort dropdown.
 
 * List template
 
