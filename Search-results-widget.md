@@ -2,7 +2,7 @@ Use the _Search results_ widget to configure where and how to display the result
 
 **PREREQUISITES**: You have created at least one search index and have added the [Search box](https://github.com/Sitefinity/feather/wiki/Search-Box-Widget) widget somewhere on your website.
 
-To configure the _Search results_ widget, perform the following:
+##Configure Search results widget
 
 1. After you have dragged the _Search results_ widget on your page, click _Edit_ button in the upper-right corner of the widget.  
 The _Search Results_ window appears.  
@@ -18,15 +18,17 @@ Default value of Sort results is _Most relevant results on top_. You can change 
 4. Check _Allow users to sort results_ if you wish users to be able to change sort results option on frontend.  
 This option enables dropdown with sorting options on a frontend page with _Search results_ widget.   
 5. Under _Template_ select the template which is used to display the search results on the page.  
-_Templates_ dropdown lists all _Search results_ widget templates created from Sitefinity backend and all Search results views created under MVC\View folder of your Sitefinity project.  
-  * Create Search results widget template from Sitefinity backend:  
-To create new widget template for _Search results_ widget go to _Design > Widget Templates > Create a template_. Select _SearchResults (MVC)_ from _This template is applied to..._ dropdown, enter template and template name.  
-  * Create Search results view under MVC\View folder of Sitefinity project:  
-To create new view for _Search results_ widget go to MVC\View folder of your Sitefinity project. Create new folder with "SearchResults" name under View folder. Add new .cshtml file with "SearchResults" in its name.  
+_Templates_ dropdown lists all _Search results_ widget templates created from Sitefinity backend and all Search results views created in the file system.  
 6. Apply styling to _Search results_ widget:  
 Expand _More options_ and set _Style_ and _CSS classes_. CSS classes are applied to the _div_ element containing _Search results_ widget.  
 In case you have created predefined styles, _Style_ dropdown is enabled and lists your predefined styles.
 For more information about predefined styles, see [Adding predefined styles to widget](https://github.com/Sitefinity/feather/wiki/Adding-predefined-styles-to-widget)  
 7. When you are finished, click Save.  
 
-The _Search results_ window closes and the _Search results_ widget is configured to display the search results.  
+The _Search results_ window closes and the _Search results_ widget is configured to display the search results. 
+
+##Create new widget template  
+###From the backend  
+To create new widget template for _Search results_ widget go to _Design > Widget Templates > Create a template_. Select _SearchResults (MVC)_ from _This template is applied to..._ dropdown, enter template and template name. Template name should stars with "SearchResults".  
+###In the file system  
+To create new view for _Search results_ widget go to ~MVC\View folder of your Sitefinity project. Create new folder with "SearchResults" name under View folder. Add new .cshtml file which name starts with "SearchResults".  
