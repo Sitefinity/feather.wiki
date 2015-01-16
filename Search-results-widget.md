@@ -21,7 +21,7 @@ This option enables dropdown with sorting options on a frontend page with _Searc
 _Templates_ dropdown lists all _Search results_ widget templates created from Sitefinity backend and all Search results views created under MVC\View folder of your Sitefinity project.  
   * Create Search results widget template from Sitefinity backend:  
 To create new widget template for _Search results_ widget go to _Design > Widget Templates > Create a template_. Select _SearchResults (MVC)_ from _This template is applied to..._ dropdown, enter template and template name.  
-  * Create Search results views under MVC\View folder of Sitefinity project:  
+  * Create Search results view under MVC\View folder of Sitefinity project:  
 To create new view for _Search results_ widget go to MVC\View folder of your Sitefinity project. Create new folder with "SearchResults" name under View folder. Add new .cshtml file with "SearchResults" in its name.  
 6. Apply styling to _Search results_ widget:  
 Expand _More options_ and set _Style_ and _CSS classes_. CSS classes are applied to the _div_ element containing _Search results_ widget.  
