@@ -9,32 +9,32 @@ Use this widget to display already created news.
 2.Choose which news of all the created news you want to display.
 In **Which news to display?** radio button select one of the following:
 
-* All published news
+#### All published news
 
 All created news are displayed.
 
-* Selected news...
+#### Selected news...
 
 Custom selection of news items.
 To select the news you want to display, click *Select* button.
 A list of all news appears.
 Select the one or more news items and click *Done selecting*.
 
-* Filtered news by...
+#### Filtered news by...
 
 You can narrow the displayed news, using categories, tags, and dates.
 
 Select one or more of the following:
 
-** Categories…
+* Categories…
 
 Click the *Select* button to select the categories from which you want to display news and click *Done selecting*.
 
-** Tags…
+* Tags…
 
 Click *Select* button to select the tags, so that news tagged with those particular tags will be displayed and click *Done selecting*.
 
-** Dates…
+* Dates…
 
 Click *Select* button.
 Select one of the predefined time intervals, so that news created during that interval will be displayed or choose *Custom range…* and use the *From* and *To* input fields to select a time interval. When finished click *Done selecting*.
