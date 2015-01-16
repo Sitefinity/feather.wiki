@@ -12,8 +12,8 @@
 <a href="wiki/News-Widget">News</a><br>
 <a href="wiki/Dynamic-Content-Widget">Dynamic Content</a><br>
 <a href="wiki/Social-Share-Widget">Social Share</a><br>
-<a href="wiki/Search-Box-Widget">Search Box</a></br>
-<a href="wiki/Search-Results-Widget">Search Results</a></br>
+<a href="wiki/Search-Box-Widget">Search Box</a><br>
+<a href="wiki/Search-Results-Widget">Search Results</a><br>
 <a href="wiki/Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget">Use Images in Content Block</a></p>
 </blockquote>
 
