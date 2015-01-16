@@ -9,7 +9,7 @@ Use this widget to display already created news.
 2.Choose which news of all the created news you want to display.
 In **Which news to display?** radio button select one of the following:
 
-##### All published news
+* ##### All published news
 
 All created news are displayed.
 
