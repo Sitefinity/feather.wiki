@@ -24,4 +24,4 @@ To create new widget template for the Social Share widget go to
 _Design -> Widget Templates -> Create a template_  
 and choose Social Share (MVC) from the dropdown. It should appear in the templates dropdown of the designer, when opening Social Share widget for Edit.
 ### In the file system
-Another way to create new widget template is to add it directly in the file system. Go to the project folder and navigate to ~\MVC\Views. Create SocialShare folder and add new view (as a .cshtml file) with "SocialShare" in its name. It should appear in the templates dropdown of the designer, when opening Social Share widget for Edit.
+Another way to create new widget template is to add it directly in the file system. Go to the project folder and navigate to _~\MVC\Views_. Create SocialShare folder and add new view (as a .cshtml file) with "SocialShare" in its name. It should appear in the templates dropdown of the designer, when opening Social Share widget for Edit.  
