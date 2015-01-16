@@ -39,4 +39,4 @@ To create new widget template for the Search Box widget go to
 _Design -> Widget Templates -> Create a template_  
 and choose Search Box (MVC) from the dropdown. The name of your template have to start with *SearchBox*. It should appear in the templates dropdown of the designer, when opening Search Box widget for Edit.
 ### In the file system
-Another way to create new widget template is to add it directly in the file system. Go to the project folder and navigate to ~\MVC\Views. Create SearchBox folder and add new view (as a .cshtml file) with "SearchBox" in its name. It should appear in the templates dropdown of the designer, when opening Social Share widget for Edit.
+To create new view for Search box widget go to ~MVC\View folder of your Sitefinity project. Create new folder with "SearchBox" name under View folder. Add new .cshtml file which name starts with "SearchBox". 
