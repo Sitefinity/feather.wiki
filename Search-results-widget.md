@@ -25,7 +25,7 @@ To create new widget template for _Search results_ widget go to _Design > Widget
 To create new view for _Search results_ widget go to MVC\View folder of your Sitefinity project. Create new folder with "SearchResults" name under View folder. Add new .cshtml file with "SearchResults" in its name.  
 6. Apply styling to _Search results_ widget:  
 Expand _More options_ and set _Style_ and _CSS classes_. CSS classes are applied to the _div_ element containing _Search results_ widget.  
-In case you have created predefined styles, _Style_ dropdown is enabled and lists all your predefined styles.
+In case you have created predefined styles, _Style_ dropdown is enabled and lists your predefined styles.
 For more information about predefined styles, see [Adding predefined styles to widget](https://github.com/Sitefinity/feather/wiki/Adding-predefined-styles-to-widget)  
 7. When you are finished, click Save.  
 
