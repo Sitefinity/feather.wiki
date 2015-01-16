@@ -19,9 +19,9 @@ Default value of Sort results is _Most relevant results on top_. You can change 
 This option enables dropdown with sorting option on a frontend page with _Search results_ widget.   
 5. Under _Template_ select the template which is used to display the search results on the page.  
 _Templates_ dropdown lists all _Search results_ widget templates created from Sitefinity backend and all Search results views created under MVC\View folder of your Sitefinity project.  
-  * _Create Search results widget template from Sitefinity backend_  
+  * Create Search results widget template from Sitefinity backend  
 To create news widget template for _Search results_ widget go to _Design > Widget Templates > Create a template_. Select _SearchResults (MVC)_ from _This template is applied to..._ dropdown, enter template and template name.  
-  * _Create Search results views under MVC\View folder of Sitefinity project_  
+  * Create Search results views under MVC\View folder of Sitefinity project  
 To create new view for _Search results_ widget go to MVC\View folder of your Sitefinity project. Create new folder with "SearchResults" name under View folder. Add new .cshtml file with "SearchResults" in its name.  
 6. Apply styling to _Search results_ widget:  
 Expand _More options_ and set _Style_ and _CSS classes_. CSS classes are applied to the _<div>_ element containing _Search results_ widget.  
