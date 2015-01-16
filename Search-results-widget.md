@@ -1,6 +1,6 @@
 Use the _Search results_ widget to configure where and how to display the results of a search that a user performed on your website.
 
-PREREQUISITES: You have created at least one search index and have added the [Search box](https://github.com/Sitefinity/feather/wiki/Search-Box-Widget) widget somewhere on your website.
+**PREREQUISITES**: You have created at least one search index and have added the [Search box](https://github.com/Sitefinity/feather/wiki/Search-Box-Widget) widget somewhere on your website.
 
 To configure the _Search results_ widget, perform the following:
 
