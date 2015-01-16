@@ -1,42 +1,50 @@
-Use this widget to give the opportunity to your users to search for a content in the website. If you drop the Search Box widget on the page, a text box for entering search keywords will appear.
+You use the _Search box_ widget to enable users to search for content on your website. Once you drop the widget on a page, a text box for entering search keywords is displayed.
 
-**PREREQUISITES**: You have created at least one search index. For more information, see [Administartion: Create search indexes](http://docs.sitefinity.com/administartion-create-search-indexes).
+**PREREQUISITES**:
+You created at least one search index. For more information, see [Administartion: Create search indexes](http://docs.sitefinity.com/administartion-create-search-indexes).
 
-## Configure Search Box widget
-To configure the Search Box widget perform the following:
+## Configure the Search box widget
 
-1. Drag the widget on your page
-2. Click Edit button in the upper-right corner of the widget.  
-    The Search Box designer window appears.  
-3. In the *Where to search?* dropdown box select the search index, which you want to use for this search box.  
-    The search index is a predefined set of search content. For example, you can create a search index that contains all news. When a user enters a search word, it will be applied to all news items on your website.  
-    You can manage search indexes in *Administration > Search indexes*  
-4. In *Where to display search results?* you must select the page where the search results will be displayed.  
-    You can select the same page, where the search box is located, or you can select a different page.  
-    To select a page, perform the following:
-  1. Click *Select a page…* button.  
-  2. From the list of pages that appears, select a page and click *Done selecting*.  
-    The page appears in Search window. If you want to change it, click *Change* button.  
-  3. **IMPORTANT**: The page, where you choose to display the search results, must have the *[Search results widget](https://github.com/Sitefinity/feather/wiki/Search-results-widget)* added to it.
+1. Drag and drop the _Search box_ widget on a page.
+2. In the upper-right corner of the widget, click the *Edit* button to open the designer of the Search box widget.  
+3. Expand the *Where to search?* dropdown menu and select the search index you want to use for this search box.  
+    The search index is a predefined set of search content. For example, you can create a search index that contains all news. When a user enters a search word, it is applied to all news items on your website.  
+    **NOTE:** You can manage search indexes in *Administration > Search indexes*.  
+4. Under *Where to display search results?*, click the *Select a page* button. 
 
-5. Click *Save*  
-    The designer window closes and the *Search box* widget is configured to display the search box.  
-6. Apply styling to _Search box_ widget:  
-Expand _More options_ and set _Style_ and _CSS classes_. CSS classes are applied to the _div_ element containing _Search box_ widget.  
-In case you have created predefined styles, _Style_ dropdown is enabled and lists your predefined styles.
+5. From the list of pages, select a page and click *Done selecting*.  
+    **NOTE:** You can select the page on which the search box is located, as well as any other page. You can also change the selected page later on. 
+    
+    **IMPORTANT**: You must add the *[Search results widget](https://github.com/Sitefinity/feather/wiki/Search-results-widget)* to the page that will display the search results.
+
+6. Click *Save*.  
+   
+7. To apply styling to the _Search box_ widget, expand _More options_ and set _Style_ and _CSS classes_. 
+CSS classes are applied to the _div_ element that contains the _Search box_ widget.  
+In case you created predefined styles, you can use the _Style_ dropdown menu, which lists your predefined styles.
 For more information about predefined styles, see [Adding predefined styles to widget](https://github.com/Sitefinity/feather/wiki/Adding-predefined-styles-to-widget)  
 
 ## Advanced options
-You can specify additional properties to the control by clicking the Advanced button in the designer.
+You can specify additional properties of the _Search box_ widget by clicking the *Advanced* button in the designer. You can configure the following:
 * *DisableSuggestions*  
-    If you enter true, Sitefinity disables listed suggestions while typing in the search box.
+    Enter **true**, so that Sitefinity disables listed suggestions while typing in the search box.
 * *SuggestionFields*  
-    Lists the fields to be used in the search suggestions. You must also include these fields in the search index.
+    Lists the fields to be used in the search suggestions. You must include these fields in the search index.
 
-## Create new widget template
+## Create new widget templates
 ### From the backend
-To create new widget template for the Search Box widget go to  
-_Design -> Widget Templates -> Create a template_  
-and choose Search Box (MVC) from the dropdown. The name of your template have to start with *SearchBox*. It should appear in the templates dropdown of the designer, when opening Search Box widget for Edit.
+To create a new widget template for the _Search box_ widget in the backend:
+1. Navigate to  
+_Design -> Widget Templates -> Create a template_. 
+2. From the dropdown menu, choose *Search Box (MVC)*. 
+
+    **NOTE:** The name of your template must start with *SearchBox*. 
+
+Once you create the new template, you can use it when you open the _Search box_ widget for editing.
+
 ### In the file system
-To create new view for Search box widget go to ~MVC\View folder of your Sitefinity project. Create new folder with "SearchBox" name under View folder. Add new .cshtml file which name starts with "SearchBox". 
+You can also create a new widget template by adding it directly into the file system:
+1. Navigate to the project folder -> *~\MVC\Views*. 
+2. Create a *SearchBox* folder.
+3. Add a new view as a **.cshtml** file with "SearchBox" in its name. 
+Once you create the new template, you can use it when you open the _Search box_ widget for editing.
