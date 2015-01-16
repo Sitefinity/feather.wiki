@@ -71,7 +71,8 @@
 [List of selectors scripts](List-of-selectors-scripts)  
 
 **Advanced**  
-[Display error message when exception occurs](wiki/Display-error-message-when-exception-occurs) 
+[Display error message when exception occurs](wiki/Display-error-message-when-exception-occurs)
+
 [Refer to resources inside views](Refer-to-resources-inside-MVC-views)  
 [Priorities for resolving views](Priorities-for-resolving-MVC-widgets-views)  
 [VirtualFile structure explained](VirtualFile-structure-explained)  
