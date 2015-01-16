@@ -1,14 +1,14 @@
-DynamicContent widgets in Feather provide intuitive helper methods for working with hierarchical content types. This bring forth the functionality to display parent/child items of the hierarchical content types in the widget views using simple helper methods.
+DynamicContent widgets in Feather provide you with intuitive helper methods for working with hierarchical content types. Using these simple helper methods, you can display the parent and child items of the hierarchical content types in the widget views.
 
 ### Access Child items
 
-To access the child items of dynamic content object you can use the following helper method inside detail templates of the widget:
+To access the child items of dynamic content object, you use the following helper method inside the detail templates of the widget:
 
     @using Telerik.Sitefinity.Frontend.DynamicContent.Mvc.Helpers;
 
     @Model.Item.ChildItems("ChildType1")
 
-This will return collection of ItemViewModel type therefore the properties of the child items could be accessed like this: 
+This method returns a collection of the **ItemViewModel** type. As a result, you can access the properties of the child items using the following code: 
 
 
     @using Telerik.Sitefinity.Frontend.DynamicContent.Mvc.Helpers
@@ -24,9 +24,9 @@ This will return collection of ItemViewModel type therefore the properties of th
         }
     </ul>
 
-### Access Parent item
+### Access Parent items
 
-To access the parent item of dynamic content object you can use the following helper method inside detail templates of the widget:
+To access the parent item of dynamic content object, you use the following helper method inside the detail templates of the widget:
 
     @using Telerik.Sitefinity.Frontend.DynamicContent.Mvc.Helpers;
 
