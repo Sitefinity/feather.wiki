@@ -8,7 +8,7 @@ To configure the Search Box widget perform the following:
     The Search Box designer window appears.  
 3. In the *Where to search?* dropdown box select the search index, which you want to use for this search box.  
     The search index is a predefined set of search content. For example, you can create a search index that contains all news. When a user enters a search word, it will be applied to all news items on your website.  
-    You can manage search indexes in Administration > Search indexes  
+    You can manage search indexes in *Administration > Search indexes*  
 4. In *Where to display search results?* you must select the page where the search results will be displayed.  
     You can select the same page, where the search box is located, or you can select a different page.  
     To select a page, perform the following:
