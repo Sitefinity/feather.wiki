@@ -12,9 +12,9 @@
 [News](News-Widget)  
 [Dynamic Content](Dynamic-Content-Widget)  
 [Social Share](Social-Share-Widget)  
-[Search Box](wiki/Search-Box-Widget)
-[Search Results](wiki/Search-Results-Widget)
-[Use Images in Content Block](Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget)
+[Search Box](wiki/Search-Box-Widget)  
+[Search Results](wiki/Search-Results-Widget)  
+[Use Images in Content Block](Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget)  
 
 **Customize Stock Widgets**  
 [Change widget templates](Change-MVC-widget-templates)  
@@ -30,7 +30,7 @@
 [Filter dynamic content items](Filter-dynamic-content-items-by-URL)  
 [Filter by related data](Filter-dynamic-content-items-by-Related-data-items-via-the-URL)  
 [Highlight filtered items](Highlight-filtered-dynamic-content-items-by-URL)  
-[Generate MVC widgets for existing Dynamic Content types](Generate-MVC-widgets-for-existing-Dynamic-Content-Types)
+[Generate MVC widgets for existing Dynamic Content types](Generate-MVC-widgets-for-existing-Dynamic-Content-Types)  
 [Access Parent Child items in Dynamic widget views](wiki/Access-Parent-Child-items-in-Dynamic-widget-views)
 
 **Utilize Frontend Packages**  
@@ -54,7 +54,7 @@
 [Add custom commands](Add-custom-commands-for-editing-widget-with-Feather)  
 [Use the old designer](Use-the-old-WebForms-widget-designer-with-Feather-widgets)  
 [Use a custom window](Use-a-custom-widget-designer-window)  
-[Customize the property editor ] (Customize-properties-displayed-inside-the-property-editor)
+[Customize the property editor ] (Customize-properties-displayed-inside-the-property-editor)  
 [Create a custom designer view for Dynamic Content widgets](How-to-create-custom-designer-view-for-Dynamic-content-MVC-widgets)
 
 **Use Content Selectors**  
@@ -71,8 +71,7 @@
 [List of selectors scripts](List-of-selectors-scripts)  
 
 **Advanced**  
-[Display error message when exception occurs](wiki/Display-error-message-when-exception-occurs)
-
+[Display error message when exception occurs](wiki/Display-error-message-when-exception-occurs)  
 [Refer to resources inside views](Refer-to-resources-inside-MVC-views)  
 [Priorities for resolving views](Priorities-for-resolving-MVC-widgets-views)  
 [VirtualFile structure explained](VirtualFile-structure-explained)  
