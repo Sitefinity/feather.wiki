@@ -17,10 +17,14 @@ To configure the Search Box widget perform the following:
   1. Click *Select a page…* button.  
   2. From the list of pages that appears, select a page and click *Done selecting*.  
     The page appears in Search window. If you want to change it, click *Change* button.  
-  3. **IMPORTANT**: The page, where you choose to display the search results, must have the *[Search results widget](http://some-url)* added to it.
+  3. **IMPORTANT**: The page, where you choose to display the search results, must have the *[Search results widget](https://github.com/Sitefinity/feather/wiki/Search-results-widget)* added to it.
 
 5. Click *Save*  
     The designer window closes and the *Search box* widget is configured to display the search box.  
+6. Apply styling to _Search box_ widget:  
+Expand _More options_ and set _Style_ and _CSS classes_. CSS classes are applied to the _div_ element containing _Search box_ widget.  
+In case you have created predefined styles, _Style_ dropdown is enabled and lists your predefined styles.
+For more information about predefined styles, see [Adding predefined styles to widget](https://github.com/Sitefinity/feather/wiki/Adding-predefined-styles-to-widget)  
 
 ## Advanced options
 You can specify additional properties to the control by clicking the Advanced button in the designer.
