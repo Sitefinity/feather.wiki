@@ -1,4 +1,10 @@
-### Upgrade to Feather 1.1.40
+### From Feather 1.1.30 to Feather 1.1.40
+There are breaking changes in the News widget. To upgrade to the latest feather, you need to:
+
+1. Backup the content of ResourcePackages to another location
+2. [[Install Feather as a Nuget Package]]
+3. Manually update your custom News widget's views in order to use the ContentDetailsViewModel model. You can use the stock views of the News widget as a reference (i.e. the [list view](https://github.com/Sitefinity/feather-widgets/blob/master/Telerik.Sitefinity.Frontend.News/MVC/Views/News/List.NewsList.cshtml) and the [detail view](https://github.com/Sitefinity/feather-widgets/blob/master/Telerik.Sitefinity.Frontend.News/MVC/Views/News/Detail.DetailPage.cshtml))
+3. Restore your modified files from the backup to ResourcePackages folder
 
 ### From Feather 1.1.20 to Feather 1.1.30
 No breaking changes. To upgrade to the latest feather, you need to:
