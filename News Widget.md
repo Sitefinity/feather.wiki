@@ -59,7 +59,7 @@ If you select No limit and paging radio button, the system displays all the news
 
 * Sort news
 
-In *Sort news* dropdown box select a sorting criterion for the news.There are several sorting options:
+In *Sort news* drop-down box select a sorting criterion for the news. Possible options are:
 
 * Last published
 * Last modified
