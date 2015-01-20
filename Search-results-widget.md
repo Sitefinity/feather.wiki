@@ -38,3 +38,6 @@ To create a new view for the _Search results_ widget:
 1. Navigate to ~MVC\View folder of your Sitefinity project. 
 2. Under the *View* folder, create a new folder, named *SearchResults*.
 3. Add a new **.cshtml** file. The name of the file must start with *SearchResults*.  
+
+This is a link to the current Search results razor template, that ships with Feather.
+https://github.com/Sitefinity/feather-widgets/blob/master/Telerik.Sitefinity.Frontend.Search/Mvc/Views/SearchResults/SearchResults.cshtml
