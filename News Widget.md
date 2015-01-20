@@ -1,202 +1,144 @@
-Use this widget to display already created news.
+You use the *News* widget to display news items on your website pages.
+You select what content to display and then specify how news items are listed and displayed individually.
 
-**PREREQUISITES**: You have created at least one news item. For more information, see [Creating and editing news](http://docs.sitefinity.com/create-news-items).
+**PREREQUISITES**: You created at least one news item. For more information, see [Create news items](http://docs.sitefinity.com/create-news-items).
 
-###Content
+###Choose what content to display
 
-1.Click *Edit* button in the upper-right corner of the widget. The News designer Content view appears where the text editor is displayed.
+1.In the upper-right corner of the *News* widget, click *Edit*. 
 
-2.Choose which news of all the created news you want to display.
-In **Which news to display?** radio button select one of the following:
+2.In the *Content* tab page, choose which news items you want to display.
+Choose between the following options:
 
-* All published news
+* *All published news* - all created news are displayed.
 
-All created news are displayed.
+* *Selected news...* - a custom selection of news items is displayed.
+To select one or more news items you want to display, click the *Select* button.
 
-* Selected news...
+* *Filtered news by...* - narrow down news items displayed by using:
 
-Custom selection of news items.
-To select the news you want to display, click *Select* button.
-A list of all news appears.
-Select the one or more news items and click *Done selecting*.
+    * *Categories…* 
+    Select categories from which to display news.
+    * *Tags…* 
+    Select the tags by which to narrow down news that are displayed.
+    * *Dates…* 
+    Select one of the predefined time intervals or choose *Custom range…* to select a more specific time interval, in which the displayed news must be created.
+**NOTE**: You can select more than one filter and narrow down results using combinations of filters, for example by both categories and dates.
 
-* Filtered news by...
-
-You can narrow the displayed news, using categories, tags, and dates.
-
-Select one or more of the following:
-
-** Categories…
-
-Click the *Select* button to select the categories from which you want to display news and click *Done selecting*.
-
-** Tags…
-
-Click *Select* button to select the tags, so that news tagged with those particular tags will be displayed and click *Done selecting*.
-
-** Dates…
-
-Click *Select* button.
-Select one of the predefined time intervals, so that news created during that interval will be displayed or choose *Custom range…* and use the *From* and *To* input fields to select a time interval. When finished click *Done selecting*.
+3.When finished, click *Done selecting*.
 
 ###List settings
+List settings define how news items are listed by the *News* widget. Choose one of the following options:
 
-On this tab you choose how to display the news you have selected.
+* *Use paging*
+Sitefinity divides the news into pages. In the input field, specify how many news items per page to display.
 
-* Use paging 
+* *Use limit* 
+Sitefinity displays only a limited number of news items. In the input field, specify how many news items to display.
 
-If you select Use paging radio button, the system divides the news into pages.
-In the input field you specify how many news per page you want to display.
+* *No limit and paging*
+Sitefinity displays all news that meet the requirements and filters you set in the *Content* tab.
 
-* Use limit
+* *Sort news*
+By default, last published news items are listed on top. You can select a different sorting criterion:
+	* *Last published*
+	* *Last modified*
+	* *By Title (A-Z)*
+	* *By Title (Z-A)*
+	* *As set manually*
+	This option is available only when you selected specific news in the *Content* tab using  *Selected news…*. If you select *As set manually*, news items are displayed in the same order as in the *Content* tab. 
+	* *As set in Advanced mode*
+	To sort the list of news items by property that is not defined in the sort dropdown menu, you must add a new sorting expression in the designer’s *Advanced* mode. For example, to sort news using the *Content* property of news, navigate to *Advanced -> Model* and, for *SortExpression*, add *Content ASC*. As a result, in the sort dropdown menu, the *As set in Advanced mode* option is selected by default.
 
-If you select Use limit radio button, the system displays only a limited number of the news you have chosen to display.
-In the input field, you specify how many news you want to display.
+* *List template*
+Select the template you want to use to list news items on the webpage.
 
-* No limit and paging
-
-If you select No limit and paging radio button, the system displays all the news that you have selected in Content tab.
-
-* Sort news
-
-In *Sort news* drop-down box select a sorting criterion for the news. Possible options are:
-
-* Last published
-* Last modified
-* By Title (A-Z)
-* By Title (Z-A)
-* As set manually
-* As set in Advanced mode
-
-The first four options sorts the items respectively by *PublicationDate*, *LastModified* and *Title*.
-
-###### As set manually
-
-This option can be used only when *Selected news…*  option is selected from the designer’s *Content tab*. By selecting *As set manually* the selected items will be displayed as they are reordered in the *Content* tab. In case other option in the *Content* tab is selected but the selected sorting option is *As set manually*, the items are sorted by the default option: *Last published*.
-
-###### As set in Advanced mode
-
-If you wish to sort the items by property that is not displayed in the sort dropdown you have to add a new sorting expression in the designer’s *Advanced* mode. For example, if you want to sort news by news’ *Content* property, go to *Advanced -> Model* and add *Content ASC* for *SortExpression*. Then *As set in Advanced mode* option will be selected by default in the sort dropdown.
-
-* List template
-
-In List template, select the template that is used to display the news on the webpage.
-
-* CSS classes
-
-Applies additional Css classes to the News widget.
-You do this by specifying the class names under the More options section.
+* *CSS classes*
+Expand *More options* section to specify CSS file names and apply additional CSS classes to the *News* widget.
 
 ###Single item settings
 
-On this tab you choose the way to display the news.
+Single item settings define how individual news items are displayed. Choose one of the following options:
 
-1.Open single item in...
+* *Open single item in...*
+Select one of the following options:
+	* *Auto-generated page*
+When you click a news item, it is displayed in an automatically generated page with the same layout as the list page.
 
-In *Open single item in…*, select one of the following:
+	* *Selected existing page…*
+From the list of existing pages, select the specific page in which news items are displayed. 
+**NOTE**: To display a news item in a page, the page must have a *News* widget added in advance.
 
-* Auto-generated page
+* *Detail template*
+Select the template you want to use to display news items on the webpage.
 
-When a news item is clicked it is displayed in a page which is automatically generated and has the same layout as the list page.
-
-* Selected existing page…
-
-You select a page from the existing pages with certain layout where a news item will be displayed when clicked. 
-
-**NOTE**: In order to display the news, the page you have selected must have the News widget added.
-
-2.Detail template
-
-You select the template which is used to display the news on the webpage.
-
-3.CSS classes
-
-Applies additional Css classes to the News widget.
-You do this by specifying the class names under the More options section.
+* CSS classes
+Expand *More options* section to specify CSS file names and apply additional CSS classes to the *News* widget.
 
 ###Advanced settings
 
-You can specify additional properties to the control by clicking the Advanced button in the designer.
+In *Advanced* settings, you specify individual properties of the widget:
 
-1.DetailsPageId
+* *DetailsPageId*
+Gets the ID of the page you selected in the *Selected exsting page..* option in the *Single item settings* tab page.
 
-Gets the Id of the page selected in the Single item settings view under Selected exsting page.. option.
+* *DetailTemplateName*
+Gets the template you selected in the *Detail template* dropdown menu in the *Single item settings* tab page.
 
-2.DetailTemplateName
+* *DisableCanonicalUrlMetaTag*
+Sets a **rel="canonical"** metatag to news items. For more information, see [Use canonical URLs](https://support.google.com/webmasters/answer/139066?hl=en).
 
-Gets the template chosen in the Single item settings view under Detail template dropdown,
+* *ListTemplateName*
+Gets the template you chose in the *List template* dropdown menu in the *List settings* tab page.
 
-3.DisableCanonicalUrlMetaTag
-
-Sets a rel="canonical" meta tag to the news items. For more information, see [canonical urls](https://support.google.com/webmasters/answer/139066?hl=en).
-
-4.ListTemplateName
-Gets the template chosen in the List settings view under List template dropdown,
-
-5.OpenInSamePage
-
-Defines whether to open the detail view in a new window when clicling on the news item title in list view. Default value is False. 
+* *OpenInSamePage*
+Defines whether when you click on a news item title to open the detail view in a new window  The default value is *False*. 
 
 ###Model settings
 
-Displays all the properties that are directly bound to the model of the control. You can access these properties by clicking the Model button in the Advanced view.
+Model settings display all properties directly bound to the *News* widget model. Access these properties by clicking the *Model* button in *Advanced* settings.
 
-1.DetailCssClass
+* *DetailCssClass*
+Gets and sets an additional CSS class to the detail view of a news item.
 
-Gets/sets an additional css class to the details view.
+* *DisplayMode*
+Gets the value you selected in the *Simple List settings* tab page:
+	* *Paging*
+	This is the default option.
+	* *Limit*
+	* *All*
 
-2.DisplayMode
+* *EnableSocialSharing*
+To enable users to share your content in Facebook, Google+, Twitter, and so on, set the value of this property to **True**. By default, the value is **False**.
+**NOTE**: The way your content is shared also depends on the settings that you applied in [Basic settings](http://www.sitefinity.com/documentation/documentationarticles/user-guide/basic-settings/social-sharing).
 
-Gets the value selected in the Simple List settings view. Default value is *Paging*.
+* *FilterExpression*
+Filters news items based on an additional filter expression.
 
-Other possible values are:
+* *ItemsPerPage*
+Defines the number of news items per page when paging is enabled. The default value is **20**.
 
-* Limit
-* All
+* *ListCssClass*
+Gets and sets an additional CSS class to the list view.
 
-3.EnableSocialSharing
+* *ProviderName*
+If you have more than one providers added, you can use a news providers different than the default one. To do this, specify the name of this provider.
+**NOTE**: If you leave this property value empty, the default news provider is used.
 
-When set to True, enables sharing to Facebook, Google+, etc. for your content depending on the settings that you have applied in [Basic settings](http://www.sitefinity.com/documentation/documentationarticles/user-guide/basic-settings/social-sharing). Default value is False. 
+* *SelectionMode*
+Gets the option that you chose in the *Content* tab page. The possible values you can chose from are:
 
-4.FilterExpression
+	* *AllItems*
+	* *SelectedItems*
+	* *FilteredItems*
 
-Filters news items based on additional filter expression.
+* *SerializedAdditionalFilters*
+In case news items are filtered based on a date, tags, or categories, the IDs of the selected filter criterions are serialized and populated in that field. 
 
-5.ItemsPerPage
+* *SerializedSelectedItemsIds*
+In case news items are items you specifically selected, the IDs of the selected news items are serialized and populated in that field. For example:
+**["3f47d0b8-2d22-6e58-888c-ff0000bfc4e0"]**
 
-Defines the number of news items per page when paging is enabled. Default value is 20.
-
-6.ListCssClass
-
-Gets/sets an additional css class to the list view.
-
-7.ProviderName
-
-If you have more than one providers added, you can specify the name of the non-default provider. When left empty - the default provider is used.
-
-8.SelectionMode
-
-Gets the option that is chosen in the Content view Which news to display? section. Possible values:
-
-* AllItems
-
-* SelectedItems
-
-* FilteredItems
-
-9.SerializedAdditionalFilters
-
-10.SerializedSelectedItemsIds
-
-When news items are filteres based on Date, Tags or Categories, the ids o the selected filter criterions are serialized and populated in that field. For example:
-
-["3f47d0b8-2d22-6e58-888c-ff0000bfc4e0"]
-
-11.SerializedSelectedTaxonomies
-
-12.SerializedTaxonomyFilter
-
-13.SortExpression
-
-Adds additional sort expression for the news items. Default value is *PublicationDate DESC*. 
+* *SortExpression*
+Adds additional sorting expression for the news items. The default value is **PublicationDate DESC**. 
 
