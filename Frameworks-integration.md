@@ -24,6 +24,7 @@ All of the Feather packages are already available to, once you've installed the 
 
 ## How to upgrade the framework packages?
 There are two ways of upgrading.
+
 1. Via NuGet - I honestly have no idea how this is supposed to happen. :-) someone?
 2. Download the GitHub repo - Feather packages are open source. You can find the source files on GitHub - <https://github.com/sitefinity/feather-packages>. To get the latest versions just clone the repo or download it as a zip and replace the ResourcePackages folder.
 
