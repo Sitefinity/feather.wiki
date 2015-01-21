@@ -21,6 +21,7 @@ That's all you need to do! No rebuilding the project and no DLL replacement.
 
 ### Creating a widget template
 Creating a widget template is just as easy:
+
 1. Go to `%project-root%/ResourcePackages/Bootstrap/MVC/Views/News`
 2. Duplicate the List template if you want to change the List view or the Details template if you want to change the Details view
 3. Give a name to the new file, keeping in mind the following structure - List.XXXXXX.cshtml or Detail.XXXXXX.cshtml, respectively
