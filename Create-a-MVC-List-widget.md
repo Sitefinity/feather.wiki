@@ -36,45 +36,45 @@ Create a new class named `ListController` that derives from the` System.Web.Mvc.
 <pre lang="c#"><code>
 //gets or sets the title of list 
 public string ListTitle
-        {
-            get
-            {
-                return this.listTitle;
-            }
+{
+    get
+    {
+        return this.listTitle;
+    }
 
-            set
-            {
-                this.listTitle = value;
-            }
-        }
+    set
+    {
+        this.listTitle = value;
+    }
+}
 
 //gets or sets the type of the list
 public ListMode ListType { get; set; }
 
 //gets or sets a serialized list items
- public string ListItems
-        {
-            get
-            {
-                return this.listItems;
-            }
+public string ListItems
+{
+    get
+    {
+        return this.listItems;
+    }
 
-            set
-            {
-                this.listItems = value;
-            }
-        }
+    set
+    {
+        this.listItems = value;
+    }
+}
 
 #region Private fields and constants
 
-        /// <summary>
+        /// &lt;summary&gt;
         /// The list title
-        /// </summary>
+        /// &lt;/summary&gt;
         private string listTitle = "My list title";
 
-        /// <summary>
+        /// &lt;summary&gt;
         /// The list items
-        /// </summary>
+        /// &lt;/summary&gt;
         private string listItems = "[\"First Item\", \"Second Item\", \"Third Item\"]";
 
         #endregion
@@ -91,16 +91,16 @@ public ActionResult Index()
    return this.View();
 }
 
-private IList<string> DeserializeItems()
-        {
-            var serializer = new JavaScriptSerializer();
-            IList<string> items = new List<string>();
+private IList&lt;string&gt; DeserializeItems()
+{
+    var serializer = new JavaScriptSerializer();
+    IList&lt;string&gt; items = new List&lt;string&gt;();
 
-            if (!string.IsNullOrEmpty(this.ListItems))
-                items = serializer.Deserialize<IList<string>>(this.ListItems);
+    if (!string.IsNullOrEmpty(this.ListItems))
+        items = serializer.Deserialize&lt;IList&lt;string&gt;&gt;(this.ListItems);
 
-            return items;
-        }
+    return items;
+}
 </code></pre>
 
 Note: You need to add a reference to `System.Web.Extensions` assembly to resolve `JavaScriptSerializer`class.
