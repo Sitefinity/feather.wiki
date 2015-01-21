@@ -1,5 +1,3 @@
-# Getting started for front end developers
-
 ## How to use Feather widgets
 Feather widgets are standard MVC widgets which can be found in the widgets' toolbox. You can drag them on a page or a template like any other widget. 
 Each Feather widget has options in the UI for update of its preferences. For example, the News widget has options for selecting which news to display, how to sort them and how many news items should be rendered. Here's an example of how the options dialog looks like:
