@@ -12,6 +12,7 @@ All of the widget templates are located in the `ResourcePackages` folder in the 
 ### Editing a widget template
 Let's say you're using the Bootstrap package and want to modify the markup of the news widget. 
 Here's what you need to do:
+
 1. Go to `%project-root%/ResourcePackages/Bootstrap/MVC/Views/News`
 2. Choose which template you want to edit - Detail or List
 3. Edit the file and save it
