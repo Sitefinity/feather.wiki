@@ -1,216 +1,171 @@
-If you have created and activated a dynamic module, the system automatically creates a widget and displays the widget in the content widget group. You use the widget to select which of your dynamic content to display on the website and to choose how to display the content.
 
-**PREREQUISITES**: You have created at least one dynamic content type. For more information, see [Dynamic modules](http://docs.sitefinity.com/overview-dynamic-modules-and-the-module-builder).
+Once you create and activate a dynamic module, Feather automatically creates a *Dynamic content* widget. You can see the widget in the content widget group. You use the *Dynamic content* widget to specify what dynamic content to display on your website pages and how to display the content.
 
-After you have dragged the widget on your page you must configure it to display content types. The following tutorial assumes you have dynamic content type with name Countries.
+After you drag and drop the *Dynamic content* widget on your page, you must configure it to display content types. 
 
-###Content view
+In the following tutorial,  you will use and display a dynamic content type, named *Countries*.
 
-1.Click *Edit* button in the upper-right corner of the widget.
 
-2.Choose which dynamic items you want to display. In *Which countries to display?* radio button select one of the following:
+**PREREQUISITES**: You created at least one dynamic content type. For more information, see [Dynamic modules](http://docs.sitefinity.com/overview-dynamic-modules-and-the-module-builder).
 
-* All published countries
 
+###Choose what content to display
+
+You choose what dynamic content to display in the *Content* tab page of the widget designer.
+
+1.In the upper-right corner of the *Dynamic content* widget, click the *Edit* button .
+
+2.Under *Which countries to display?*, choose which dynamic items you want to display:
+
+* *All published countries*  
 All created items are displayed.
 
-* Selected countries
+* *Selected countries*  
+Custom selection of one or more dynamic content items. 
 
-Custom selection of dynamic content items. To select the countries you want to display, click *Select* button. A list of all countries appears. Select the one or more countries and click *Done selecting*.
-
-* Narrow selection by...
-
-You can narrow the displayed countries using dates.
-
-**Dates…
-
-Click *Select* button. 
-
-Select one of the predefined time intervals, so that news created during that interval will be displayed or choose *Custom range…* and use the *From* and *To* input fields to select a time interval. When finished click *Done selecting*.
+* *Narrow selection by...*  
+Narrow down the number of dynamic content items displayed using dates.
+Select one of the predefined time intervals, so that dynamic content intems created during that interval are displayed or choose *Custom range…* and select a time interval.
 
 ###List settings
 
-On this tab you choose how to display the news you have selected.
+List settings define how dynamic content, in this case countries, are listed and displayed by the widget.
 
-* Use paging 
+* *Use paging *  
+Feather divides the list of countries into pages. In the input field, specify how many countries per page you want displayed.
 
-If you select Use paging radio button, the system divides the countries into pages.
-In the input field you specify how many countries per page you want to display.
+* *Use limit*  
+Feather displays only a limited number of countries. In the input field, specify how many countries you want displayed.
 
-* Use limit
+* *No limit and paging* 
+Feather displays all countries that you selected in the *Content* tab page.
 
-If you select Use limit radio button, the system displays only a limited number of the countries you have chosen to display.
-In the input field, you specify how many countries you want to display.
+* *Sort countries*  
+Select a sorting criterion for listing the countries:
 
-* No limit and paging
+	* *Last published*  
+	This option is selected by default.
+	* *Last modified*
+	* *By Title (A-Z)*
+	* *By Title (Z-A)*
+	* *As set manually*  
+	This option is available only if you used the *Selected countries…*  option in the *Content* tab page. If you select the *As set manually* option, countries are displayed in the order as they are listed in the *Content* tab page.
+	* *As set in Advanced mode*  
+	To sort dynamic content items by property that is not displayed in the sort dropdown menu, you must add a new sorting expression in the widget designer’s *Advanced* mode. For example, if you want to sort countries by their *Content* property, navigate to *Advanced -> Model* and add *Content ASC* for *SortExpression*. As a result, in the sort dropdown menu, the *As set in Advanced mode* option is selected by default.
 
-If you select *No limit and paging* radio button, the system displays all the countries that you have selected in the Content view.
+* *List template*  
+Select the template you want to use to display the list of countries on the page.
 
-* Sort countries
-
-In *Sort countries* drop-down box select a sorting criterion for the countries. Possible options are:
-
-* Last published
-* Last modified
-* By Title (A-Z)
-* By Title (Z-A)
-* As set manually
-* As set in Advanced mode
-
-The first four options sorts the items respectively by *PublicationDate*, *LastModified* and *Title*.
-
-###### As set manually
-
-This option can be used only when *Selected countries…*  option is selected from the designer’s *Content tab*. By selecting *As set manually* the selected items will be displayed as they are reordered in the *Content* tab. In case other option in the *Content* tab is selected but the selected sorting option is *As set manually*, the items are sorted by the default option: *Last published*.
-
-###### As set in Advanced mode
-
-If you wish to sort the items by property that is not displayed in the sort dropdown you have to add a new sorting expression in the designer’s *Advanced* mode. For example, if you want to sort news by news’ *Content* property, go to *Advanced -> Model* and add *Content ASC* for *SortExpression*. Then *As set in Advanced mode* option will be selected by default in the sort dropdown.
-
-* List template
-
-In List template, select the template that is used to display the news on the webpage.
-
-* CSS classes
-
-Applies additional Css classes to the Dynamic content widget.
-You do this by specifying the class names under the More options section.
+* *CSS classes*  
+Apply additional CSS classes to the *Dynamic content* widget by expanding *More options* and specifying the CSS class names.
 
 ###Single item settings
 
-On this tab you choose the way to display the dynamic content items.
+Single item settings define how individual dynamic content items, in this case countries, are displayed on the page. Choose one of the following options:
 
-1.Open single item in...
+* *Open single item in...*  
+Select one of the following:
 
-In *Open single item in…*, select one of the following:
+	* *Auto-generated page*  
+When you click a dynamic content item, it is displayed in an automatically generated page that has the same layout as the list page.
 
-* Auto-generated page
+	* *Selected existing page…*  
+Select a page from the list of existing pages that has the desired layout. When you click on the dynamic content item, it is displayed in this specific page.
+**NOTE**: The page on which you want the dynamic content item displayed, must have a *Dynamic content* widget added.
 
-When a dynamic content item is clicked it is displayed in a page which is automatically generated and has the same layout as the list page.
+* *Detail template*  
+Select the template you want to use to display the dynamic content items on the page.
 
-* Selected existing page…
-
-You select a page from the existing pages with certain layout where a dynamic content item will be displayed when clicked. 
-
-**NOTE**: In order to display the dynamic content items, the page you have selected must have the Dynamic content widget added.
-
-2.Detail template
-
-You select the template which is used to display the dynamic content items on the webpage.
-
-3.CSS classes
-
-Applies additional Css classes to the Dynamic content widget.
-You do this by specifying the class names under the More options section.
+* *CSS classes*  
+Apply additional CSS classes to the *Dynamic content* widget by expanding *More options* and specifying the CSS class names.
 
 ###Advanced settings
 
-You can specify additional properties to the control by clicking the Advanced button in the designer.
+In *Advanced* settings, you specify additional widget properties.
 
-1.DetailsPageId
+* *DetailsPageId*  
+Gets the ID of the page you selected under *Selected existing page...* option in the *Single item settings* tab page.
 
-Gets the Id of the page selected in the Single item settings view under *Selected existing page...* option.
+* *DetailTemplateName*  
+Gets the template you chose in *Detail template* dropdown menu in the *Single item settings* tab page.
 
-2.DetailTemplateName
+* *ListTemplateName*  
+Gets the template you chose in the *List template* dropdown menu in the *List settings* tab page.
 
-Gets the template chosen in the Single item settings view under Detail template drop-down.
-
-3.ListTemplateName
-
-Gets the template chosen in the List settings view under List template drop-down,
-
-4.OpenInSamePage
-
-Defines whether to open the detail view in a new window when clicking on the dynamic content item title in list view. Default value is *False*. 
+* *OpenInSamePage*  
+Specifies whether when clicking on the dynamic content item to open its detail view in a new window when. The default value is **False**. 
 
 ###Model settings
 
-Displays all the properties that are directly bound to the model of the control. You can access these properties by clicking the Model button in the Advanced view.
+*Model* settings include all properties directly bound to the widget model. You access these properties by clicking the *Model* button in *Advanced* settings. Define the following properties:
 
-1.CurrentlyOpenParentType
+* *CurrentlyOpenParentType*
 
-2.DetailCssClass
+* *DetailCssClass*  
+Gets and sets an additional CSS class to the details view.
 
-Gets/sets an additional CSS class to the details view.
+* *DisableCanonicalUrlMetaTag*  
+Sets a **rel="canonical"** meta tag to the  dynamic content items. For more information, see [Canonical URLs](https://support.google.com/webmasters/answer/139066?hl=en).
 
-3.DisableCanonicalUrlMetaTag
+* *DisplayMode*  
+Gets the value you selected in the *Simple List settings* tab page. Choose one of the following options: 
+	* *Paging*  
+	This option is selected by default.
+	* *Limit*
+	* *All*
 
-Sets a rel="canonical" meta tag to the news items. For more information, see [canonical urls](https://support.google.com/webmasters/answer/139066?hl=en).
+* *EnableSocialSharing*  
+To enable users to share your website content in Facebook, Google+, Twitter, and so on, set this property to **True**. The default value is **False**. 
 
-4.DisplayMode
+* *FilterExpression*  
+Filters dynamic content items based on an additional filter expression.
 
-Gets the value selected in the Simple List settings view. Default value is *Paging*.
+* *ItemsPerPage*  
+Defines the number of dynamic content items per page when paging is enabled. The default value is **20**.
 
-Other possible values are:
+* *ListCssClass*  
+Gets and sets an additional CSS class to the list view.
 
-* Limit
-* All
+* *ListMode*
 
-5.EnableSocialSharing
+* *ParentFilterMode*
 
-When set to True, enables sharing to Facebook, Google+, etc. for your content. Default value is False. Default value is False. 
+* *ProviderName*  
+If you added more than one providers for dynamic content items, you can use a non-default provider by specifying its name. If you leave this property value empty, the default provider is used.
 
-6.FilterExpression
+* *RelatedFieldName*  
+Gets the option you selected in the *Content* tab page. The possible values are:
 
-Filters news items based on additional filter expression.
+	* *AllItems*
 
-7.ItemsPerPage
+	* *SelectedItems*
 
-Defines the number of news items per page when paging is enabled. Default value is 20.
+	* *FilteredItems*
 
-8.ListCssClass
-
-Gets/sets an additional css class to the list view.
-
-9.ListMode
-
-
-
-10.ParentFilterMode
-
-
-
-11.ProviderName
-
-If you have more than one providers added, you can specify the name of the non-default provider. When left empty - the default provider is used.
-
-12.RelatedFieldName
-
-Gets the option that is chosen in the Content view Which news to display? section. Possible values:
-
-* AllItems
-
-* SelectedItems
-
-* FilteredItems
-
-13.RelatedItemProviderName
-
+* *RelatedItemProviderName*  
 The name of the provider that the related data uses.
 
-14.RelatedItemType
+* *RelatedItemType*  
 
-When news items are filteres based on Date, Tags or Categories, the ids o the selected filter criterions are serialized and populated in that field. For example:
-
-["3f47d0b8-2d22-6e58-888c-ff0000bfc4e0"]
-
-15.RelationTypeToDisplay
-
+* *RelationTypeToDisplay*  
 The relation type specifies whether related items are children or parents of the source item.
 
-16.SelectionMode
+* *SelectionMode*
+
+* *SerializedAdditionalFilters*  
+In case dynamic content items are filtered based on a date, tags, or categories, the IDs of the selected filter criterions are serialized and populated in that field.
+
+* *SerializedSelectedItemsIds*  
+In case you specifically selected dynamic content items, the IDs of the selected items are serialized and populated in that field. For example: ["3g47d0b8-2d22-6e58-888c-ff0000bfc4e0"]
+
+* *SerializedSelectedParentsIds*  
+In case you specifically selected dynamic content items based on their parent, the IDs of the selected parent items are serialized and populated in that field. For example: ["3e47d0b8-2d22-6e58-888c-ff0000bfc4e0"]
+
+* *ShowListViewOnEmptyParentFilter*
+
+* *SortExpression*  
+Adds an additional sorting expression for the dynamic content items. The default value is **PublicationDate DESC**.
+
+----------
 
 
-17.SerializedAdditionalFilters
-
-Adds additional sort expression for the news items. Default value is *PublicationDate DESC*.
-
-18.SerializedSelectedItemsIds
-
-19.SerializedSelectedParentsIds
-
-20.ShowListViewOnEmptyParentFilter
-
-21.SortExpression
-
-Default value is Title DESC.
