@@ -30,8 +30,9 @@ Creating a widget template is just as easy:
 ![Templates dropdown](images/templates-dropdown.png)
 6. Select the template from the dropdown and hit "Save"
 
-Voilà! 
-Click `Save`, publish the page and you'll see the that the new template is now applied to the widget. 
+Voilà!
+
+Publish the page and you'll see the that the new template is now applied to the widget. 
 
 
 That's how easy it is to use the widget, modify them and create new templates.
