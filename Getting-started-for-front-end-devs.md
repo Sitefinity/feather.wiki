@@ -31,7 +31,6 @@ Creating a widget template is just as easy:
 6. Select the template from the dropdown and hit "Save"
 
 Voilà!
-
 Publish the page and you'll see the that the new template is now applied to the widget. 
 
 
