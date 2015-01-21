@@ -26,10 +26,12 @@ Creating a widget template is just as easy:
 2. Duplicate the List template if you want to change the List view or the Details template if you want to change the Details view
 3. Give a name to the new file, keeping in mind the following structure - List.XXXXXX.cshtml or Detail.XXXXXX.cshtml, respectively
 4. Open the file, make your changes and save
-5. Open the CMS and you'll see that your new template appears in the Templates dropdown  [[image of the news designer with the templates dropdown opened]]
+5. Open the CMS and you'll see that your new template appears in the templates dropdown
+![Templates dropdown](images/templates-dropdown.png)
 6. Select the template from the dropdown and hit "Save"
 
-Voilà! Click `Save`, publish the page and you'll see the that the new template is now applied to the widget. 
+Voilà! 
+Click `Save`, publish the page and you'll see the that the new template is now applied to the widget. 
 
 
 That's how easy it is to use the widget, modify them and create new templates.
