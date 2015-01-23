@@ -15,7 +15,7 @@ For every framework that _Feather_ supports, a package is created that contains 
  - Framework files(_CSS_, _JS_, fonts, etc.) - _Feather_ uses `npm` to load the specific framework and `GruntJS` to integrate it in the package, thus making the update process easier. If you're already familiar with the framework you can start using its classes straight away, without the need to load it separately.
  - The grid system of the framework is integrated with our layout widget templates. 
 
-![Bootstrap layout widgets](images/bootstrap-layout-widgets.png)
+![Bootstrap layout widgets](Documentation/Images/bootstrap-layout-widgets.png)
 
 _Feather_ framework packages are updated as soon as a new version of the supported frameworks is released.
 
@@ -31,4 +31,4 @@ All _Feather_ packages are available, once you install the _Feather_ module. In 
 
 ## How to use a different frontend framework?
 With Feather you can use your own fronend framework. To do this you need to create a new folder within the `ResourcePackages` folder that mirrors the structure of the framework packages that are already included with _Feather_. Once you create a `default.cshtml` file in `\ResourcePackages\%your-framework%\MVC\Views\Layouts`, Sitefinity creates a new page template based on the `default.cshtml` file.
-![New template example](images/new-template-example.png)
+![New template example](Documentation/Images/new-template-example.png)
