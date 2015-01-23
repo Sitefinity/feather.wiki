@@ -2,7 +2,7 @@
 _Feather_ widgets are standard MVC widgets found in the widgets' toolbox that can be placed on a page or a template to perform different functionality. 
 Each _Feather_ widget provides options for configuring its preferences in the UI. For example, the _News_ widget has options for selecting which news to display, how to sort them and how many news items should be rendered on the page. Here's an example of how the options dialog looks like:
 
-![News option dialog](images/news-options-dialog.png)
+![News option dialog](Documentation/Images/news-options-dialog.png)
 
 ## Widgets in the file system
 Front end developers have always wanted full control over the rendered HTML. This was also one of our key goals when developing _Feather_ and we're happy to provide you with the ability to modify the markup of the _Feather_ widgets according to your preferences.
@@ -32,7 +32,7 @@ Creating a widget template is just as easy:
 3. Give a name to the new file, keeping in mind the following structure - _List.[ViewName].cshtml_ or _Detail.[ViewName].cshtml_, respectively
 4. Open the file, make your changes and save
 5. Open the CMS and you'll see that your new template in the templates dropdown
-![Templates dropdown](images/templates-dropdown.png)
+![Templates dropdown](Documentation/Images/templates-dropdown.png)
 6. Select the template from the dropdown and click _Save_
 
 After you publish the page the new template is applied to the widget.
