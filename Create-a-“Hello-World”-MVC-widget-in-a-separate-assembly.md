@@ -24,7 +24,7 @@ Add a _Mvc_ folder on the root level of the new class library and create folders
 
 The following picture illustrates the folder structure you need to create inside your project for your MVC widget:
  
-![Folder Structure](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/MvcFolderStructure.png)
+![Folder Structure](Documentation/Images/MvcFolderStructure.png)
 
 ## Add assembly references
 

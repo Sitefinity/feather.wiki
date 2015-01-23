@@ -2,7 +2,7 @@ This tutorial demonstrates how to add a hierarchical taxon selector in a MVC wid
 
 The image below shows a hierarchical selector for the News widget:
 
-![Image title](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/categoriesSelector.JPG)
+![Image title](Documentation/Images/categoriesSelector.JPG)
 
 ### Adding a hierarchical taxon selector
 

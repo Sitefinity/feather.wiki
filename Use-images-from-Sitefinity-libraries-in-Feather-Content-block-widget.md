@@ -2,7 +2,7 @@ Like the Content Block widget in Sitefinity, when using the MVC Content block, y
 
 Currently if you open the "Insert image" button from the MVC Content Block widget, you could only add a web address as shown in the image below: 
 
-![Insert image](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/contentBlockInsertImage.JPG)
+![Insert image](Documentation/Images/contentBlockInsertImage.JPG)
 
 The following article will explain how to select images from Sitefinity libraries and add them to the MVC Content block widget.
 
@@ -19,7 +19,7 @@ You could benefit from all the functions that the standard Content block offers 
 
 5. Click More button and select Use shared option:
 
-![Use shared](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/UseSharedOption.JPG)
+![Use shared](Documentation/Images/UseSharedOption.JPG)
 
 A new selector opens to choose from existing shared content blocks.
 
@@ -29,6 +29,6 @@ A new selector opens to choose from existing shared content blocks.
 
 As a result you should be able to see the selected image in the MVC Content block and a message that this content is shared. See image below:
 
-![Shared Content](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/SharedContent.JPG)
+![Shared Content](Documentation/Images/SharedContent.JPG)
 
 From now on you are ready to use Images from the Sitefinity libraries.

@@ -58,15 +58,15 @@ $scope.$watch('ids', function (newValue, oldValue) {
 
 The image below shows the multiple-selection of news items in the News widget designer:
 
-![Image title](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/multipleSelection.JPG)
+![Image title](Documentation/Images/multipleSelection.JPG)
 
 Once the **Done selecting** button is clicked, you can see the selected news items in the Content view:
 
-![Image title](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/multipleSelection2.JPG)
+![Image title](Documentation/Images/multipleSelection2.JPG)
 
 When the multiple select option is enabled, you could also reorder the selected items in the Selected view of the widget designer. See image below:
 
-![Image title](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/reorderItems.JPG)
+![Image title](Documentation/Images/reorderItems.JPG)
 
 This could be configured by the **sf-sortable** attribute. When set to "**true**" you can click on items and move them up or down to be able to reorder them. 
 

@@ -27,7 +27,7 @@ After a new template is created, you can further map it to the control by openin
 
 The following image displays how Airport templates for List and Detail views are mapped to the Airports custom MVC widget:
 
-![Image title](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/MapppingTemplatesInDesigner.JPG)
+![Image title](Documentation/Images/MapppingTemplatesInDesigner.JPG)
 
 4.Embedded resources
 

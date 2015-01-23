@@ -1,6 +1,6 @@
 This tutorial demonstrates how to add a page selector in a MVC widget designer's view. For more information, see [Pages](http://www.sitefinity.com/documentation/documentationarticles/user-guide/pages) in Sitefinity. For more detailed information on selectors in MVC Feather, see the basic principles of [using a content selector](https://github.com/Sitefinity/feather/wiki/Use-a-single-content-item-selector).
 
-![Image title](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/pageSelector.JPG)
+![Image title](Documentation/Images/pageSelector.JPG)
 
 ### Adding a page selector
 

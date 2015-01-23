@@ -41,4 +41,4 @@ MVC Dynamic content widgets are displayed through templates for List and Detail 
 
 As a result you will be redirected to the detail view of the widget and you can see your customized Address field:
 
-![Image title](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/AddressFieldCustomizedView.JPG)
+![Image title](Documentation/Images/AddressFieldCustomizedView.JPG)

@@ -2,7 +2,7 @@ This tutorial demonstrates how to add a dynamic items selector in a MVC widget d
 
 The following image shows a dynamic items selector for Parent dynamic types **Countries** through the **Cities** MVC widget designer:
 
-![Image title](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/dynamicItemsSelector.JPG)
+![Image title](Documentation/Images/dynamicItemsSelector.JPG)
 
 ### Adding a dynamic items selector
 

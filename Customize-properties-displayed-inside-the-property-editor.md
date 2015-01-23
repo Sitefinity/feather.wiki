@@ -29,4 +29,4 @@ You can add this attribute to a property to specify whether a complex property s
 [TypeConverter(typeof(ExpandableObjectConverter))]
 public INavigationModel Model { set; get; }
 ```
-![expandable property](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/DesignerFirstLevel.png)![child properties](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/designerSecondLevel.png)
+![expandable property](Documentation/Images/DesignerFirstLevel.png)![child properties](Documentation/Images/designerSecondLevel.png)

@@ -2,7 +2,7 @@ This tutorial demonstrates how to add a taxon selector in a MVC widget designer'
 
 The image below shows a flat taxon selector for the News widget:
 
-![Image title](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/tagsSelector.JPG)
+![Image title](Documentation/Images/tagsSelector.JPG)
 
 ### Adding a flat taxon selector
 

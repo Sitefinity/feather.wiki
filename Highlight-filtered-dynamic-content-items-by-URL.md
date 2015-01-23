@@ -79,4 +79,4 @@ http://domain:XXX/countries/bulgaria/
 
 As a result you will see all the countries but Bulgaria is highlighted:
 
-![Highlighted countries](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/HighlightedCountries.JPG)
+![Highlighted countries](Documentation/Images/HighlightedCountries.JPG)

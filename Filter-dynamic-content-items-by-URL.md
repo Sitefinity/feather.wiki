@@ -8,7 +8,7 @@ For module with name Travelling Agency, section with name Travelling Agency is c
 
 1. Create new page with name **Cities** and drag and drop the **Cities MVC** widget on the page. The widget must look similar to the image below:
 
-![Cities](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/CitiesMVC.JPG)
+![Cities](Documentation/Images/CitiesMVC.JPG)
 
 2.Click the **Edit** button to open the widget designer.
 
@@ -16,7 +16,7 @@ For module with name Travelling Agency, section with name Travelling Agency is c
 
 As a result the widget designer changes and notifies you that Cities will be displayed from currently open Countries:
 
-![Cities Designer](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/CitiesDesigner.JPG)
+![Cities Designer](Documentation/Images/CitiesDesigner.JPG)
 
 You can also select the countries to filter by using the dynamic item selector from the *From selected countries only...* radio button. For more information, see [Use the dynamic item selector](https://github.com/Sitefinity/feather/wiki/Use-a-dynamic-items-selector).
 
@@ -34,7 +34,7 @@ You will receive a list of all the cities for Bulgaria.
 
 When you click on an item title, by default you are redirected to the details view of the item:
 
- ![City Detail View](https://raw.githubusercontent.com/Sitefinity/feather/master/Documentation/Images/CityDetailView.JPG)
+ ![City Detail View](Documentation/Images/CityDetailView.JPG)
 
 To control whether to open the detail view when clicking on the title you use the **ListMode** property in the Advanced/Model view of the widget designer. The default value is "False" which means that detail view will be opened.
 
