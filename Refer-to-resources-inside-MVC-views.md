@@ -13,6 +13,16 @@ You can use the Sitefinity built-in jQuery library (version 1.8.3) to further cu
 
 In the sample above, ScriptRef is a special enumerator class, part of the Sitefinity assembly with several predefined libraries which you could easily register as *JQuery*, *MicrosoftAjax*, *KendoAll*, *JQueryCookie*, *JQueryFancyBox* etc. 
 
+###Register scripts using ResourceHelper.GetWebResourceUrl
+
+You can register scripts using ResourceHelper’s static method GetWebResourceUrl. The following line registers jQuery in the MVC view:
+
+ ```
+@Html.Script(ResourceHelper.GetWebResourceUrl(ScriptRef.JQuery))
+ ```
+
+This method gets a URL reference to a resource. If CDN is enabled it gets the resource from CDN. Otherwise it gets the resource embedded in “Telerik.Sitefinity.Resources” assembly.
+
 ###Register other JavaScript libraries
 
 To correctly include a version of jQuery that is different than the built-in version, you need to:
