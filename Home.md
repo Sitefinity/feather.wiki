@@ -92,7 +92,8 @@
 <a href="wiki/Display-error-message-when-exception-occurs">Display error message when exception occurs</a><br>
 <a href="Refer-to-resources-inside-MVC-views">Refer to resources inside views</a><br>
 <a href="Priorities-for-resolving-MVC-widgets-views">Priorities for resolving views</a><br>
-<a href="VirtualFile-structure-explained">VirtualFile structure explained</a>  </p>
+<a href="VirtualFile-structure-explained">VirtualFile structure explained</a><br>
+<a href="Ability-to-retrieve-the-URL-reference-to-an-embedded-resource">Ability to retrieve the URL reference to an embedded resource</a>  </p>
 </blockquote>
 
 <p><strong>Samples</strong><br>
