@@ -25,3 +25,6 @@ _Design -> Widget Templates -> Create a template_
 and choose Social Share (MVC) from the dropdown. It should appear in the templates dropdown of the designer, when opening Social Share widget for Edit.
 ### In the file system
 Another way to create new widget template is to add it directly in the file system. Go to the project folder and navigate to _~\MVC\Views_. Create SocialShare folder and add new view (as a .cshtml file) with "SocialShare" in its name. It should appear in the templates dropdown of the designer, when opening Social Share widget for Edit.  
+
+Here is a link to the default Social share widget template, that Feather ships with:
+https://github.com/Sitefinity/feather-widgets/blob/master/Telerik.Sitefinity.Frontend.SocialShare/Mvc/Views/SocialShare/SocialShare.cshtml
