@@ -11,15 +11,29 @@ The Navigation designer view appears.
 
 * Top-level pages (and their child-pages if template allows)
 
-The Navigation widget displays links to pages that are at top level in the structure of pages and have no parent.
+    The Navigation widget displays links to pages that are at top level in the structure of pages and have no parent.
+
+* All pages under particular page
+
+    The system displays links to pages that are children of only one particular page.
+    * To select the page, click _Select page_ button.
+    * In the treeview that appears, select the parent page and click _Done selecting_.
 
 * All pages under currently opened page
 
-The system displays links to pages that are children of the currently opened page.
+    The system displays links to pages that are children of the currently opened page.
 
 * All sibling pages of currently opened page
 
-The system displays links to pages that are siblings of the currently opened page.
+    The system displays links to pages that are siblings of the currently opened page.
+
+* Custom selection of pages…
+
+    The system displays links only to pages that you select.
+    * To select pages for the navigation, click _Select pages_ button.
+    The _Select Pages_ window appears.
+    * In the treeview that appears, select the checkboxes of the pages, which you want to be part of the navigation.
+    * When finished, click _Done selecting_.
 
 3.For navigation templates that have more than one level of navigation, you can setup the depth of the navigation nodes.
 
