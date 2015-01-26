@@ -1,12 +1,15 @@
 <table>
 <tbody>
+
+<!--- first row -->
 <tr>
-<td valign="top" width=50%>
 
 <!--- first column -->
+<td valign="top" width=33%>
 
 <p><strong>Use Stock Widgets</strong><br>
 <blockquote>
+<a href="wiki/Content-Block-Widget">Content Block</a><br>
 <a href="wiki/Content-Block-Widget">Content Block</a><br>
 <a href="wiki/Navigation-Widget">Navigation</a><br>
 <a href="wiki/News-Widget">News</a><br>
@@ -14,31 +17,42 @@
 <a href="wiki/Social-Share-Widget">Social Share</a><br>
 <a href="wiki/Search-Box-Widget">Search Box</a><br>
 <a href="wiki/Search-Results-Widget">Search Results</a><br>
-<a href="wiki/Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget">Use Images in Content Block</a></p>
+<a href="wiki/Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget">Use Images in Content Block</a><br>
+</p>
 </blockquote>
+</td>
 
+<td valign="top" width=33%>
 <p><strong>Customize Stock Widgets</strong><br>
 <blockquote>
 <a href="Change-MVC-widget-templates">Change widget templates</a><br>
 <a href="Add-related-data-to-News-widget">Add related data to News widget</a><br>
 <a href="Adding-predefined-styles-to-widget">Add predefined styles to widget</a>  </p>
 </blockquote>
+</td>
 
+<td valign="top">
 <p><strong>Dynamic Widget</strong><br>
 <blockquote>
 <a href="How-to-change-the-view-of-a-specific-field-in-a-single-Dynamic-content-MVC-widget">Change the view of a specific field</a><br>
 <a href="How-to-customize-an-existing-field-in-Dynamic-content-MVC-widget">Customize an existing field</a><br>
 <a href="How-to-access-properties-of-the-DynamicContentItem">Access properties of content items</a><br>
 <a href="How-to-customize-the-view-of-the-Dynamic-content-MVC-widget">Modify scaffolding templates</a><br>
-<a href="How-to-change-the-view-of-a-specific-field-in-all-Dynamic-content-MVC-widgets">Modify field scaffolding</a>  </p>
+<a href="How-to-change-the-view-of-a-specific-field-in-all-Dynamic-content-MVC-widgets">Modify field scaffolding</a><br>
 <a href="Filter-dynamic-content-items-by-URL">Filter dynamic content items</a><br>
 <a href="Filter-dynamic-content-items-by-Related-data-items-via-the-URL">Filter by related data</a><br>
 <a href="Highlight-filtered-dynamic-content-items-by-URL">Highlight filtered items</a><br>
-<a href="wiki/Generate-MVC-widgets-for-existing-Dynamic-Content-Types">Generate MVC widgets for existing Dynamic Content types</a>
+<a href="wiki/Generate-MVC-widgets-for-existing-Dynamic-Content-Types">Generate MVC widgets for existing Dynamic Content types</a><br>
 <a href="wiki/Access-Parent-Child-items-in-Dynamic-widget-views">Access Parent Child items in Dynamic widget views</a>
 </p>
 </blockquote>
+</td>
+</tr>
 
+<!--- second row -->
+
+<tr>
+<td valign="top">
 <p><strong>Utilize Frontend Packages</strong><br>
 <blockquote>
 <a href="Page-templates-based-on-layout-files-with-Feather">Page templates based on layouts</a><br>
@@ -46,7 +60,9 @@
 <a href="Create-a-layout-file">Create a layout file</a><br>
 <a href="Add-customizable-grid-controls-based-on-simple-HTML">Customize grid controls</a>  </p>
 </blockquote>
+</td>
 
+<td valign="top">
 <p><strong>Create Custom widgets</strong><br>
 <blockquote>
 <a href="Create-a-%E2%80%9CHello-World%E2%80%9D-MVC-widget-in-a-separate-assembly">Create a widget in separate assembly</a><br>
@@ -55,10 +71,9 @@
 <a href="Helper-methods-for-getting-localized-data">Get localized data</a><br>
 <a href="Helper-methods-for-enabling-the-Inline-Editing-feature">Enable Inline Editing</a>  </p>
 </blockquote>
-
 </td>
-<td valign="top">
 
+<td valign="top">
 <p><strong>Modify Widget Designers</strong><br>
 <blockquote>
 <a href="Create-a-custom-designer-view">Create a custom designer view</a><br>
@@ -71,7 +86,12 @@
 <a href="Customize-properties-displayed-inside-the-property-editor">Customize the property editor </a>
 <a href="How-to-create-custom-designer-view-for-Dynamic-content-MVC-widgets">Create a custom designer view for Dynamic Content widgets</a></p>
 </blockquote>
+</td>
+</tr>
 
+<!--- third row -->
+<tr>
+<td valign="top">
 <p><strong>Use Content Selectors</strong><br>
 <blockquote>
 <a href="Use-a-news-selector">News selector</a><br>
@@ -86,7 +106,9 @@
 <a href="Use-content-selectors-outside-of-a-widget-designer's-view">Use content selectors in your frontend pages</a><br>
 <a href="List-of-selectors-scripts">List of selectors scripts</a>  </p>
 </blockquote>
+</td>
 
+<td valign="top">
 <p><strong>Advanced</strong><br>
 <blockquote>
 <a href="wiki/Display-error-message-when-exception-occurs">Display error message when exception occurs</a><br>
@@ -95,13 +117,14 @@
 <a href="VirtualFile-structure-explained">VirtualFile structure explained</a><br>
 <a href="Retrieve-the-URL-reference-to-an-embedded-resource">Retrieve the URL reference to an embedded resource</a>  </p>
 </blockquote>
+</td>
 
+<td valign="top"> 
 <p><strong>Samples</strong><br>
 <blockquote>
 <a href="Create-a-MVC-List-widget">Create a MVC List widget</a><br>
 <a href="DevMagazine-site-overview">Complete website</a>  </p>
 </blockquote>
-
 </td>
 </tr>
 </tbody></table>
