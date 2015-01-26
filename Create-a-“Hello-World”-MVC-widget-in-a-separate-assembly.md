@@ -125,7 +125,7 @@ Now you can implement the view that shows the message from the model, populated 
 1.	In the Properties section, mark the view as an _Embedded Resource_.
 1.	Paste the following code in the file:
 
-```csharp
+```html
 @model MyFirstMvcWidget.Mvc.Models.MessageWidgetModel
 
 <h1>
