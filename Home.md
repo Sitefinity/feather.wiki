@@ -10,7 +10,6 @@
 <p><strong>Use Stock Widgets</strong><br>
 <blockquote>
 <a href="wiki/Content-Block-Widget">Content Block</a><br>
-<a href="wiki/Content-Block-Widget">Content Block</a><br>
 <a href="wiki/Navigation-Widget">Navigation</a><br>
 <a href="wiki/News-Widget">News</a><br>
 <a href="wiki/Dynamic-Content-Widget">Dynamic Content</a><br>
