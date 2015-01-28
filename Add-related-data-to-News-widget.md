@@ -18,10 +18,10 @@ For more details about creating new MVC widget template check [this article](htt
 <div class="sfMultiRelatedItmsWrp">
     <h2 class="sfrelatedItmTitle">Related news</h2>
     <ul class="sfrelatedList sflist">
-       	@foreach (var relatedItem in Model.DetailItem.GetRelatedItems<Telerik.Sitefinity.News.Model.NewsItem>("RelatedNews"))
+       	@foreach (var relatedItem in Model.Item.Fields.RelatedNews)
         {
             <li class="sfrelatedListItem sflistitem">
-                @Html.ActionLink(relatedItem.Title, relatedItem.ItemDefaultUrl)    
+                @Html.ActionLink((string)relatedItem.Fields.Title, (string)relatedItem.Fields.ItemDefaultUrl)    
             </li>
         }
     </ul>
