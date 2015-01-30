@@ -68,7 +68,7 @@
 [DateTime picker](Use-a-DateTime-picker)  
 [TimeSpan selector](Use-a-TimeSpan--selector)  
 [Language selector](Use-a-Language-selector)   
-[Site selector](Use-a-Site-selector)
+[Site selector](Use-a-Site-selector)  
 [Use a single content item selector](Use-a-single-content-item-selector)  
 [Use a multiple content item selector](Use-a-multiple-content-item-selector)  
 [Use content selectors in your frontend pages] (Use-content-selectors-outside-of-a-widget-designer's-view)  
