@@ -60,6 +60,7 @@
 **Use Content Selectors**  
 [News selector](Use-a-news-selector)  
 [Page selector](Use-a-page-selector)  
+[Multisite page selector](Use-a-multisite-page-selector)  
 [Flat taxon selector](Use-a-flat-taxon-selector)  
 [Hierarchical taxon selector](Use-a-hierarchical-taxon-selector)  
 [Dynamic items selector](Use-a-dynamic-items-selector)  
