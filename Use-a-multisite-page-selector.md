@@ -1,7 +1,7 @@
 This tutorial demonstrates how to add a multisite page selector in a designer's view. 
 This selector will provide you with the functionality to select diferent pages for the site and language that you choose. For more information on basic page selector, see [using of page selector](https://github.com/Sitefinity/feather/wiki/Use-a-page-selector).
 
-![Image title](Documentation/Images/multisitePageSelector.JPG)
+![Image title](Documentation/Images/MultiSitePageSelector.png)
 
 ### Adding a multisite page selector
 
