@@ -1,3 +1,11 @@
+### From Feather 1.1.50.2 to Feather 1.1.60.2
+There are breaking changes in the Navigation widget. To upgrade to the latest feather, you need to:
+
+1. Backup the content of ResourcePackages to another location
+2. [[Install Feather as a Nuget Package]]
+3. Restore your modified files from the backup to ResourcePackages folder
+4. In case you already have Navigation widget on your pages and it is configured to use “Custom selection of pages” you should re-select the pages again.
+
 ### From Feather 1.1.40.0 to Feather 1.1.50.2
 
 1. Backup the content of ResourcePackages to another location
