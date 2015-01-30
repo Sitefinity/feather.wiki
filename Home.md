@@ -29,7 +29,11 @@
 <a href="Adding-predefined-styles-to-widget">Add predefined styles to widget</a>  </p>
 </blockquote>
 </td>
+</tr>
 
+<!--- second row -->
+
+<tr>
 <td valign="top">
 <p><strong>Dynamic Widget</strong><br>
 <blockquote>
@@ -46,11 +50,7 @@
 </p>
 </blockquote>
 </td>
-</tr>
 
-<!--- second row -->
-
-<tr>
 <td valign="top">
 <p><strong>Utilize Frontend Packages</strong><br>
 <blockquote>
@@ -60,7 +60,11 @@
 <a href="Add-customizable-grid-controls-based-on-simple-HTML">Customize grid controls</a>  </p>
 </blockquote>
 </td>
+</tr>
 
+<!--- third row -->
+
+<tr>
 <td valign="top">
 <p><strong>Create Custom widgets</strong><br>
 <blockquote>
@@ -88,7 +92,7 @@
 </td>
 </tr>
 
-<!--- third row -->
+<!--- forth row -->
 <tr>
 <td valign="top">
 <p><strong>Use Content Selectors</strong><br>
@@ -117,7 +121,11 @@
 <a href="Retrieve-the-URL-reference-to-an-embedded-resource">Retrieve the URL reference to an embedded resource</a>  </p>
 </blockquote>
 </td>
+</tr>
 
+<!--- fifth row -->
+
+<tr>
 <td valign="top"> 
 <p><strong>Samples</strong><br>
 <blockquote>
