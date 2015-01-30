@@ -100,6 +100,7 @@
 <blockquote>
 <a href="Use-a-news-selector">News selector</a><br>
 <a href="Use-a-page-selector">Page selector</a><br>
+<a href="Use-a-multisite-page-selector">Multisite page selector</a><br>
 <a href="Use-a-flat-taxon-selector">Flat taxon selector</a><br>
 <a href="Use-a-hierarchical-taxon-selector">Hierarchical taxon selector</a><br>
 <a href="Use-a-dynamic-items-selector">Dynamic items selector</a><br>
