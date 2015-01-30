@@ -40,7 +40,12 @@ angular.module('designer').requires.push('sfSelectors');
 3. In your **DesignerView._YourView_.cshtml** place the following tag somewhere in the html:
 
     ```html
-<sf-list-selector sf-news-selector sf-selected-item="selectedItem" sf-selected-item-id="selectedId" sf-provider="provider"/>
+<sf-multisite-page-selector sf-site="sfSite"
+        sf-culture="sfCulture"
+        sf-selected-item="sfSelectedItem.selectedPage"
+        sf-selected-item-id="sfSelectedItem.pageId"
+        sf-bind-on-load="true">
+</sf-multisite-page-selector>
     ```
 
 You can use the attributes **sf-selected-item** and **sf-selected-item-id** to access the selected value. The values of the attributes are scope properties that you must have added in your widgets controller:
