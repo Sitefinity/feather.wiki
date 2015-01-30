@@ -1,6 +1,6 @@
 This tutorial demonstrates how to add a site selector in a designer's view. For more information on selectors in MVC, see principles of [using a content selector](https://github.com/Sitefinity/feather/wiki/Use-a-single-content-item-selector).
 
-![Image title](Documentation/Images/newsSelector.JPG)
+![Image title](Documentation/Images/SiteSelector.png)
 
 ### Adding a site selector
 
