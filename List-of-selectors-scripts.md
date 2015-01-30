@@ -19,8 +19,7 @@ The following article lists all available scripts according to the selectors str
       * sf-services.js
 
  * date-time
-
-     * sf-date-filter.html
+      * sf-date-filter.html
       * sf-date-filter.js
       * sf-date-time-picker.html
       * sf-date-time-picker.js
@@ -32,15 +31,34 @@ The following article lists all available scripts according to the selectors str
        * sf-dynamic-items-selector.html
        * sf-dynamic-items-selector.js
 
+ * localization
+       * sf-language-selector.js
+       * sf-language-selector.html
+       * sf-language-service.js
+
+ * multi-site
+       * sf-multisite-page-selector.js
+       * sf-multisite-page-selector.html
+       * sf-multi-site-service.js
+       * sf-site-selector.html
+       * sf-site-selector.js
+
  * news
       * sf-news-item-service.js
       * sf-news-selector.html
       * sf-news-selector.js
 
  * pages
+      * sf-external-urls-view.html
+      * sf-external-urls-view.js
       * sf-page-selector.html
       * sf-page-selector.js
       * sf-page-service.js
+      * sf-selected-pages-view.html
+      * sf-selected-pages-view.js
+
+ * search
+      * sf-search-service.js
 
  * taxonomies
       * sf-flat-taxon-service.js
@@ -53,4 +71,9 @@ The following article lists all available scripts according to the selectors str
       * sf-taxon-selector.js
       * sf-taxonomy-service.js
 
-
+ * tools
+      * sf-link-selector.js
+      * sf-link-selector.html
+      * sf-link-selector-modal.js
+      * sf-link-selector-modal.html
+      * sf-link-service.js

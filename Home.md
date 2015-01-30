@@ -17,7 +17,7 @@
 <a href="wiki/Search-Box-Widget">Search Box</a><br>
 <a href="wiki/Search-Results-Widget">Search Results</a><br>
 <a href="wiki/Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget">Use Images in Content Block</a><br>
-<a href="wiki/Use-Link-selector-in-Feather-Content-block-widget">Use Link selector in Content Block</a><br>
+<a href="wiki/Use-Link-selector-in-Content-block-widget">Use Link selector in Content Block</a><br>
 </p>
 </blockquote>
 </td>
@@ -100,6 +100,7 @@
 <blockquote>
 <a href="Use-a-news-selector">News selector</a><br>
 <a href="Use-a-page-selector">Page selector</a><br>
+<a href="Use-a-multisite-page-selector">Multisite page selector</a><br>
 <a href="Use-a-flat-taxon-selector">Flat taxon selector</a><br>
 <a href="Use-a-hierarchical-taxon-selector">Hierarchical taxon selector</a><br>
 <a href="Use-a-dynamic-items-selector">Dynamic items selector</a><br>
