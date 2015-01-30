@@ -106,6 +106,7 @@
 <a href="Use-a-dynamic-items-selector">Dynamic items selector</a><br>
 <a href="Use-a-DateTime-picker">DateTime picker</a><br>
 <a href="Use-a-TimeSpan--selector">TimeSpan selector</a><br>
+<a href="Use-a-Site-selector">Site selector</a><br>
 <a href="Use-a-single-content-item-selector">Use a single content item selector</a><br>
 <a href="Use-a-multiple-content-item-selector">Use a multiple content item selector</a><br>
 <a href="Use-content-selectors-outside-of-a-widget-designer's-view">Use content selectors in your frontend pages</a><br>

@@ -1,4 +1,4 @@
-This tutorial demonstrates how to add a site selector in a designer's view. For more information on selectors in MVC, see principles of [using a content selector](https://github.com/Sitefinity/feather/wiki/Use-a-single-content-item-selector).
+This tutorial demonstrates how to add a site selector in a designer's view. This selector will provide you with the functionality to select diferent site defined in Sitefinity backend. For more information on selectors in MVC, see principles of [using a content selector](https://github.com/Sitefinity/feather/wiki/Use-a-single-content-item-selector).
 
 ![Image title](Documentation/Images/SiteSelector.png)
 
