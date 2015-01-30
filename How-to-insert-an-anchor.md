@@ -6,7 +6,7 @@ For example you would have a list of links at the top of the page linking to the
 
 1) Insert an anchor - in html mode you should add an id attribute to the element, that  you would like to link to.
 
-`<h3 id="#form">Contact form</h3>`
+`<h3 id="form">Contact form</h3>`
 
 2) Insert a link to anchor
 
