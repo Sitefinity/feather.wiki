@@ -65,4 +65,6 @@ public string SelectedId
 </code></pre>
 
 
-Use the **sf-site** and **sf-culture** attributes to select with which site and culture are selected by default. The attribute values will be updated as soon as user select another site/culture from the dropdowns. Please note that the culture dropdown will be automatically populated with the cultures available for the currently selected site.
+Use the **sf-site** and **sf-culture** attributes to select with which site and culture are selected by default. The attribute values will be updated as soon as user select another site/culture from the dropdowns. 
+Please note that the culture dropdown will be automatically populated with the cultures available for the currently selected site.
+In case you have one site only, the dropdown for selecting site will be hidden. 
