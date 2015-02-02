@@ -122,7 +122,8 @@
 <a href="Refer-to-resources-inside-MVC-views">Refer to resources inside views</a><br>
 <a href="Priorities-for-resolving-MVC-widgets-views">Priorities for resolving views</a><br>
 <a href="VirtualFile-structure-explained">VirtualFile structure explained</a><br>
-<a href="Retrieve-the-URL-reference-to-an-embedded-resource">Retrieve the URL reference to an embedded resource</a>  </p>
+<a href="Retrieve-the-URL-reference-to-an-embedded-resource">Retrieve the URL reference to an embedded resource</a><br>
+<a href="sfInfiniteScroll-directive">sfInfiniteScroll directive</a>  </p>
 </blockquote>
 </td>
 </tr>
