@@ -36,7 +36,7 @@ angular.module('designer').requires.push('sfSelectors');
 
 ###Getting or setting the selected site
 
-You can use the attributes "**sf-site**" to access the selected site. The value of the attribute is a scope property (“sfSite”) that you must add in your widgets controller:
+You can use the attributes **sf-site** to access the selected site. The value of the attribute is a scope property (“sfSite”) that you must add in your widgets controller:
 
  <pre lang="c#"><code>
 public string Site
@@ -46,7 +46,7 @@ public string Site
 }
 </code></pre>
 
-The “sfSite” property has the following JSON structure:
+The **sf-site** has the following JSON properties structure
 
  <pre lang="javascript"><code>
 {"CultureDisplayNames" : [values],
@@ -64,4 +64,4 @@ The “sfSite” property has the following JSON structure:
  "UIStatus" : "[Online/Offline]"}
 </code></pre>
 
-**NOTE** If you don’t supply a value for the  ‘sfSite’ , the _Site selector_ selects the default Sitefinity backend site. 
+**NOTE** If you don’t supply a value for the  _sfSite_ , the _Site selector_ selects the default Sitefinity backend site. 
