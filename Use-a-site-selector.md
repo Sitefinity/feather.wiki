@@ -1,4 +1,4 @@
-The following sample demonstrates how to add a _Site selector_ in your widget designer. The _Site selector_ is used to select different sites defined in your Sitefinity application. For more information on how to use selectors in _Feather_, see [Use a single content items selector](/Use-a-single-content-item-selector).
+The following sample demonstrates how to add a _Site selector_ in your widget designer. The _Site selector_ is used to select different sites defined in your Sitefinity application. For more information on how to use selectors in _Feather_, see [Use a single content items selector](Use-a-single-content-item-selector).
 
 ![Image title](Documentation/Images/SiteSelector.png)
 
