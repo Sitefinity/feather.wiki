@@ -19,7 +19,7 @@ The following sample demonstrates how to add a _Site selector_ in your widget de
 }
     ```
 
-    **NOTE**: For more information on the scripts that you must load, see [List of selectors scripts](https://github.com/Sitefinity/feather/wiki/List-of-selectors-scripts).
+    **NOTE**: For more information on the scripts that you must load, see [List of selectors scripts](List-of-selectors-scripts).
 
 2. In your designerview-_yourview_.js place the following snippet right before the definition of your custom view controller:
 
