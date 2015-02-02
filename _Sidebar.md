@@ -79,6 +79,8 @@
 [Refer to resources inside views](Refer-to-resources-inside-MVC-views)  
 [Priorities for resolving views](Priorities-for-resolving-MVC-widgets-views)  
 [VirtualFile structure explained](VirtualFile-structure-explained)  
+[Retrieve the URL reference to an embedded resource](Retrieve-the-URL-reference-to-an-embedded-resource")  
+[sfInfiniteScroll directive](sfInfiniteScroll-directive)
 
 **Samples**  
 [Create a MVC List widget](Create-a-MVC-List-widget)  
