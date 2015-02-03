@@ -6,7 +6,7 @@ The sfTree is a directive with an [isolated scope](https://docs.angularjs.org/gu
 
 Markup:
 ```HTML
-   <sf-tree ng-model="selectedItemId" sf-request-children="requestChildrenCallback(parent)" />
+   <sf-tree ng-model="selectedItemId" sf-request-children="requestChildrenCallback(parent)" sf-identifier="Key" sf-has-children-field="IsParent" sf-expand-on-select/>
 ```
 Angular JavaScript:
 ```Javascript
@@ -16,17 +16,17 @@ Angular JavaScript:
             var result = $q.defer();
 
             if (!parent) {
-                result.resolve([{ Id: '1', Title:'Title Root 1' }, { Id: '2', Title:'Root 2' }]);
+                result.resolve([{ Key: '1', Title:'Title Root 1', IsParent:true }, { Key: '2', Title:'Root 2' }]);
             }
             else {
-                result.resolve([{ Id: parent.Id + '#1', Title:'1st child of '+ parent.Id }, { Id: parent.Id + '#2', Title:'2nd child of '+ parent.Id }]);
+                result.resolve([{ Key: parent.Key + '#1', Title:'1st child of '+ parent.Key, IsParent:true }, { Key: parent.Key + '#2', Title:'2nd child of '+ parent.Key }]);
             }
 
             return result.promise;
         };
 ```
 
-This example adds 2 root elements to the tree and on expand always returns two new children.
+This example adds 2 root elements to the tree and the first one (as each first child successor) always has 2 children. The above tree will expand when an item is selected (if it has children (IsParrent === true)) due to the presence of sf-expand-on-select attribute. When sf-has-children-field attribute is present, the property that shows if an item has children will be evaluated. If it wasn't there, all items will visually appear as if they have children (until you try to expand the tree and you get a response with empty array - after this the item will no longer appear that it has children). The default identifier property of an item is 'Id'. In all other cases sf-identifier attribute must specify the identifier field name (in the above example - 'Key').
 
 ## Adding sfTree in a designer view:
 
