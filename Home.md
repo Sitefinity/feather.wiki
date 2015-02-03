@@ -110,7 +110,8 @@
 <a href="Use-a-Language-selector">Language selector</a><br>
 <a href="Use-a-single-content-item-selector">Use a single content item selector</a><br>
 <a href="Use-a-multiple-content-item-selector">Use a multiple content item selector</a><br>
-<a href="Use-content-selectors-outside-of-a-widget-designer's-view">Use content selectors in your frontend pages</a><br>
+<a href="Use-a-sfCollection-directive">Use content selectors in your frontend pages</a><br>
+<a href="Use-content-selectors-outside-of-a-widget-designer's-view">Use a 'sfCollection' directive</a><br>
 <a href="List-of-selectors-scripts">List of selectors scripts</a>  </p>
 </blockquote>
 </td>
