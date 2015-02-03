@@ -124,6 +124,7 @@
 <a href="VirtualFile-structure-explained">VirtualFile structure explained</a><br>
 <a href="Retrieve-the-URL-reference-to-an-embedded-resource">Retrieve the URL reference to an embedded resource</a><br>
 <a href="sfInfiniteScroll-directive">sfInfiniteScroll directive</a>  </p>
+<a href="sfTree">Generic items tree directive</a><br>
 </blockquote>
 </td>
 </tr>
