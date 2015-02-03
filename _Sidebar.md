@@ -68,6 +68,7 @@
 [DateTime picker](Use-a-DateTime-picker)  
 [TimeSpan selector](Use-a-TimeSpan--selector)  
 [Language selector](Use-a-Language-selector)   
+[Link selector](Use-a-Link-selector)
 [Site selector](Use-a-Site-selector)  
 [Use a single content item selector](Use-a-single-content-item-selector)  
 [Use a multiple content item selector](Use-a-multiple-content-item-selector)  
