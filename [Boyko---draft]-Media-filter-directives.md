@@ -22,3 +22,9 @@ The media flat taxon filter can be used to set filter for any flat taxonomy like
    <span sf-media-flat-taxon-filter ng-model="filterObject" sf-taxonomy-id="CB0F3A19-A211-48a7-88EC-77495C0F5374" sf-title="Tags" sf-field="Tags"></span>
 ```
 ## sfLibraryFilter
+
+The library filter directive is used to configure the filter object in order to display media from a specific library. It gets libraries for the specified media type in **sf-media-type** attribute.
+
+```HTML
+   <span sf-library-filter ng-model="filterObject" sf-media-type="images"></span>
+```
