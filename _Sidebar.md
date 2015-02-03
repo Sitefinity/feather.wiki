@@ -81,6 +81,7 @@
 [VirtualFile structure explained](VirtualFile-structure-explained)  
 [Retrieve the URL reference to an embedded resource](Retrieve-the-URL-reference-to-an-embedded-resource")  
 [sfInfiniteScroll directive](sfInfiniteScroll-directive)
+[Media filter directives](Media-filter-directives)
 
 **Samples**  
 [Create a MVC List widget](Create-a-MVC-List-widget)  
