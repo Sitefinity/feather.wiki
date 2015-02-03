@@ -22,9 +22,11 @@ The *DevMagazine* demo site is based on the popular frontend framework [Bootstra
 
 #### Structure
 
-The *DevMagazine* project consists of three parts - the *SitefinityWebApp* and a code library - **DevMagazine.Core**. 
+The *DevMagazine* project consists of three parts - the *SitefinityWebApp* and two code libraries - **DevMagazine.Core** and **DevMagazine.Search**. 
 
 *DevMagazine.Core* - this code library contains generic methods that work with the Sitefinity API.
+
+*DevMagazine.Search* - this code library contains the UI components related to the Search functionality.
 
 *SitefinityWebApp* - as any other Sitefinity application, the *SitefinityWebApp* contains all the information required for a Sitefinity site plus the Feather ResourcePackages (Bootstrap), and all widget templates.
 
@@ -64,7 +66,7 @@ Topics are displayed in the navigation bar as items that you can select - *.NET*
 
 #### Search 
 
-The *DevMagazine* provides search capability, as well, via the *Search* button next to the *Navigation* bar. Once you hit the *Enter* key, the window location is redirected to the *Results* page. The search functionality is achieved by using combination of build-in Feather widgets - *SearchBox* and *SearchResults*. These widgets utilize the Sitefinity Search engine and enhance its capabilities and speed.
+The *DevMagazine* provides search capability, as well, via the *Search* button in the *Navigation* bar. You use a custom search widget to serve the search functionality. Once you hit the *Enter* key, the window location is redirected to the *Results* page. The search implementation in the demo site uses the Sitefinity Search engine, which enhances its capabilities and speed.
 
 #### Social sharing
 
