@@ -10,7 +10,9 @@ Markup:
 ```
 Angular JavaScript:
 ```Javascript
-   scope.requestChildren = function (parent) {
+   scope.requestChildrenCallback = function (parentObj) {
+            parentObj = parentObj || {};
+            var parent = parentObj.parent;
             var result = $q.defer();
 
             if (!parent) {
