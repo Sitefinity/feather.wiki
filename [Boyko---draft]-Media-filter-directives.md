@@ -4,6 +4,21 @@ By understanding how the media filter directives work you could easily customize
 
 ## sfMediaBasicFilters
 
+This directive does not have a default template since the appearance will differ for each media type. When it is used a *sf-template-url* attribute has to be set. In the image selector the following template is set: *client-components/selectors/media/sf-image-basic-filters.html*.
+
+```HTML
+   <span sf-media-basic-filters ng-model="filterObject" sf-template-url="client-components/selectors/media/sf-image-basic-filters.html"></span>
+```
+
 ## sfMediaFlatTaxonFilter
 
+The media flat taxon filter can be used to set filter for any flat taxonomy like Tags. If your site has custom flat taxonomies you could add additional sf-media-flat-taxon-filter with the appropriate attributes:
+
+- **sf-title** : Text that is displayed above the taxons;
+- **sf-taxonomy-id** : Id of the custom taxonomy;
+- **sf-field** : Name of the custom field that contains the taxons;
+
+```HTML
+   <span sf-media-flat-taxon-filter ng-model="filterObject" sf-taxonomy-id="CB0F3A19-A211-48a7-88EC-77495C0F5374" sf-title="Tags" sf-field="Tags"></span>
+```
 ## sfLibraryFilter
