@@ -68,7 +68,10 @@ The *DevMagazine* provides search capability, as well, via the *Search* button n
 
 #### Social sharing
 
-As any website nowadays, the *DevMagazine* demo site provides a social share widget. This actually is a *Content* widget placed in the page template. The widget contains icons and the corresponding URLs.
+As any website nowadays, the *DevMagazine* demo site provides a social share widget. In it you can see two different approaches for displaying social share buttons:
+- Through a *Content* widget placed in the page template. The widget contains icons and the corresponding URLs.
+- By droping the *SocialShare* widget on the page or page template.
+- By enabling option "EnableSocialSharing" of the *News* or *ContentBlock* widget which will show the build in *SocialShare* widget.
 
 ### Requirements
 
