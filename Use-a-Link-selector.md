@@ -1,5 +1,7 @@
 This tutorial demonstrates how to add a link selector in a designer’s view. This selector will provide you with the functionality to generate hyperlinks to a website, a page from this site, a specific anchor in the text, or an e-mail address. For more information on how to use the link selector, see [Use Link selector in Content block widget](https://github.com/Sitefinity/feather/wiki/Use-Link-selector-in-Content-block-widget).
 
+![Image title](Documentation/Images/linkSelector.png)
+
 ### Adding a link selector
 
 1. In your **DesignerView._YourView_.json** file you have to add a scripts array. The content of the file should be similar to:
