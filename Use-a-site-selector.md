@@ -1,4 +1,4 @@
-This tutorial demonstrates how to add a site selector in a designer's view. This selector will provide you with the functionality to select diferent site defined in Sitefinity backend. For more information on selectors in MVC, see principles of [using a content selector](https://github.com/Sitefinity/feather/wiki/Use-a-single-content-item-selector).
+The following sample demonstrates how to add a _Site selector_ in your widget designer. The _Site selector_ is used to select different sites defined in your Sitefinity application. For more information on how to use selectors in _Feather_, see [Use a single content items selector](Use-a-single-content-item-selector).
 
 ![Image title](Documentation/Images/SiteSelector.png)
 
@@ -19,7 +19,7 @@ This tutorial demonstrates how to add a site selector in a designer's view. This
 }
     ```
 
-**NOTE**: For more information on the scripts that you must load, see [List of selectors scripts](https://github.com/Sitefinity/feather/wiki/List-of-selectors-scripts).
+    **NOTE**: For more information on the scripts that you must load, see [List of selectors scripts](List-of-selectors-scripts).
 
 2. In your designerview-_yourview_.js place the following snippet right before the definition of your custom view controller:
 
@@ -27,23 +27,26 @@ This tutorial demonstrates how to add a site selector in a designer's view. This
 var designerModule = angular.module('designer');
 angular.module('designer').requires.push('sfSelectors');
     ```
-3. In your **DesignerView._YourView_.cshtml** place the following tag somewhere in the html:
+3. In your **DesignerView._YourView_.cshtml** place the following tag where you want to render the _Site selector_:
 
     ```html
 <sf-site-selector sf-site="sfSite"></sf-site-selector>
     ```
+**NOTE** If _Sitefinity_ is in _single site_ mode the _Site selector_ is not rendered.
 
-You can use the attributes "**sf-site**" to access the selected site. The value of the attribute is a scope property (“sfSite”) that you must have added in your widgets controller:
+###Getting or setting the selected site
+
+You can use the attributes **sf-site** to access the selected site. The value of the attribute is a scope property (“sfSite”) that you must add in your widgets controller:
 
  <pre lang="c#"><code>
 public string Site
-        {
-            get;
-            set;
-        }
+{
+    get;
+    set;
+}
 </code></pre>
 
-The “sf-site” has the following JSON properties structure:
+The **sf-site** has the following JSON properties structure
 
  <pre lang="javascript"><code>
 {"CultureDisplayNames" : [values],
@@ -61,4 +64,4 @@ The “sf-site” has the following JSON properties structure:
  "UIStatus" : "[Online/Offline]"}
 </code></pre>
 
-If you don’t supply a ‘sfSite’ value, the selector will initially select the default Sitefinity backend site. The selector won’t be rendered if Sitefinity is in single site mode.
+**NOTE** If you don’t supply a value for the  _sfSite_ , the _Site selector_ selects the default Sitefinity backend site. 

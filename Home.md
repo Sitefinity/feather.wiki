@@ -108,9 +108,11 @@
 <a href="Use-a-TimeSpan--selector">TimeSpan selector</a><br>
 <a href="Use-a-Site-selector">Site selector</a><br>
 <a href="Use-a-Language-selector">Language selector</a><br>
+<a href="Use-a-Link-selector">Link selector</a><br>
 <a href="Use-a-single-content-item-selector">Use a single content item selector</a><br>
 <a href="Use-a-multiple-content-item-selector">Use a multiple content item selector</a><br>
-<a href="Use-content-selectors-outside-of-a-widget-designer's-view">Use content selectors in your frontend pages</a><br>
+<a href="Use-a-sfCollection-directive">Use content selectors in your frontend pages</a><br>
+<a href="Use-a-sfCollection-directive">Use a 'sfCollection' directive</a><br>
 <a href="List-of-selectors-scripts">List of selectors scripts</a>  </p>
 </blockquote>
 </td>
@@ -122,8 +124,12 @@
 <a href="Refer-to-resources-inside-MVC-views">Refer to resources inside views</a><br>
 <a href="Priorities-for-resolving-MVC-widgets-views">Priorities for resolving views</a><br>
 <a href="VirtualFile-structure-explained">VirtualFile structure explained</a><br>
-<a href="Retrieve-the-URL-reference-to-an-embedded-resource">Retrieve the URL reference to an embedded resource</a>  </p>
+<a href="Retrieve-the-URL-reference-to-an-embedded-resource">Retrieve the URL reference to an embedded resource</a><br>
+<a href="sfInfiniteScroll-directive">sfInfiniteScroll directive</a><br>  
+<a href="Media-filter-directives">Media filter directives</a><br>  
+<a href="Generic-items-tree-directive">Generic items tree directive</a><br>
 </blockquote>
+</p>
 </td>
 </tr>
 

@@ -68,7 +68,8 @@
 [DateTime picker](Use-a-DateTime-picker)  
 [TimeSpan selector](Use-a-TimeSpan--selector)  
 [Language selector](Use-a-Language-selector)   
-[Site selector](Use-a-Site-selector)
+[Link selector](Use-a-Link-selector)
+[Site selector](Use-a-Site-selector)  
 [sfCollection directive](Use-a-sfCollection-directive)
 [Use a single content item selector](Use-a-single-content-item-selector)  
 [Use a multiple content item selector](Use-a-multiple-content-item-selector)  
@@ -80,6 +81,10 @@
 [Refer to resources inside views](Refer-to-resources-inside-MVC-views)  
 [Priorities for resolving views](Priorities-for-resolving-MVC-widgets-views)  
 [VirtualFile structure explained](VirtualFile-structure-explained)  
+[Retrieve the URL reference to an embedded resource](Retrieve-the-URL-reference-to-an-embedded-resource")  
+[sfInfiniteScroll directive](sfInfiniteScroll-directive)  
+[Media filter directives](Media-filter-directives)  
+[Generic items tree directive](Generic-items-tree-directive)
 
 **Samples**  
 [Create a MVC List widget](Create-a-MVC-List-widget)  

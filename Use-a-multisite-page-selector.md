@@ -1,5 +1,5 @@
-This tutorial demonstrates how to add a multisite page selector in a designer's view. 
-This selector will provide you with the functionality to select diferent pages for the site and language that you choose. For more information on basic page selector, see [using of page selector](https://github.com/Sitefinity/feather/wiki/Use-a-page-selector).
+The following sample demonstrates how to add a _Multisite page selector_ in your widget designer. 
+The _Multisite page selector_ is used to select different pages, based on the sites and available languages defined in your Sitefinity application. For more information on basic page selector, see [Use a page selector](Use-a-page-selector).
 
 ![Image title](Documentation/Images/MultiSitePageSelector.png)
 
@@ -7,8 +7,7 @@ This selector will provide you with the functionality to select diferent pages f
 
 1. In your **DesignerView._YourView_.json** file you have to add a **scripts** array. The content of the file should be similar to:
 
-```json
-
+    ```json
 {
     "priority": 1,
     "scripts": [
@@ -27,9 +26,8 @@ This selector will provide you with the functionality to select diferent pages f
     ]
 }
 
-```
-
-**NOTE**: For more information on the scripts that you must load, see [List of selectors scripts](https://github.com/Sitefinity/feather/wiki/List-of-selectors-scripts).
+    ```
+    **NOTE**: For more information on the scripts that you must load, see [List of selectors scripts](List-of-selectors-scripts).
 
 2. In your designerview-_yourview_.js place the following snippet right before the definition of your custom view controller:
 
@@ -37,7 +35,7 @@ This selector will provide you with the functionality to select diferent pages f
 var designerModule = angular.module('designer');
 angular.module('designer').requires.push('sfSelectors');
     ```
-3. In your **DesignerView._YourView_.cshtml** place the following tag somewhere in the html:
+3. In your **DesignerView._YourView_.cshtml** place the following tag where you want to render the _Multisite page selector_:
 
     ```html
 <sf-multisite-page-selector sf-site="sfSite"
@@ -47,24 +45,24 @@ angular.module('designer').requires.push('sfSelectors');
         sf-bind-on-load="true">
 </sf-multisite-page-selector>
     ```
+    **NOTE** The dropdown for the culture is automatically populated with the cultures available for the currently selected site. If Sitefinity is in single site mode the site dropdown is not rendered.
 
-You can use the attributes **sf-selected-item** and **sf-selected-item-id** to access the selected value. The values of the attributes are scope properties that you must have added in your widgets controller:
+###Getting or setting the selected site
+
+You can use the attributes **sf-selected-item** and **sf-selected-item-id** to access the selected value. The values of the attributes are scope properties that you must add in your widgets controller:
 
  <pre lang="c#"><code>
 public object SelectedItem
-        {
-            get;
-            set;
-        }
+{
+    get;
+    set;
+}
 
 public string SelectedId
-        {
-            get;
-            set;
-        }
+{
+    get;
+    set;
+}
 </code></pre>
 
-
-Use the **sf-site** and **sf-culture** attributes to select with which site and culture are selected by default. The attribute values will be updated as soon as user select another site/culture from the dropdowns. 
-Please note that the culture dropdown will be automatically populated with the cultures available for the currently selected site.
-In case you have one site only, the dropdown for selecting site will be hidden. 
+Use the **sf-site** and **sf-culture** attributes to specify which site and culture are selected by default. The attribute values are updated as soon as the user selects a different site or culture from the dropdowns. 

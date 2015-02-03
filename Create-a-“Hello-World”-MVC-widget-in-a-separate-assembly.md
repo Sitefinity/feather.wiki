@@ -39,9 +39,11 @@ You must reference in your project the following assemblies:
 1.	In Visual Studio, open the **MyFirstMvcWidget** class library and expand the **Properties** node.  
 1.	Open the **AssemblyInfo.cs** file and add the following code line:
 
-
-        using Telerik.Sitefinity.Frontend.Mvc.Infrastructure.Controllers.Attributes;
-        [assembly: ControllerContainer] 
+```csharp
+using Telerik.Sitefinity.Frontend.Mvc.Infrastructure.Controllers.Attributes;
+[assembly: ControllerContainer] 
+```
+        
 
 
 The process of creating a controller, view, and a model is almost identical to the one you follow in a regular ASP.NET MVC project. For more information about  ASP.NET MVC, see:
@@ -64,47 +66,55 @@ In this example, you  will use plain C# classes for the model. Classes are not p
 
 1.	Open the **MessageWidgetModel.cs** file and paste the following code:
 
-        public class MessageWidgetModel
-        {
-            /// <summary>
-            /// Gets or sets the message.
-            /// </summary>
-            public string Message { get; set; }
-        }
-
+```csharp
+namespace MyFirstMvcWidget.Mvc.Models
+{
+    public class MessageWidgetModel
+    {
+        /// <summary>
+        /// Gets or sets the message.
+        /// </summary>
+        public string Message { get; set; }
+    }
+}
+```
 ### Create the controller
 
 1.	In Visual Studio, create new class named MessageWidgetController inside the _Controllers_ folder. 
 1.	Open the **MessageWidgetController.cs** file and paste the following code:
 
-        [ControllerToolboxItem(Name = "MessageWidget", Title = "MessageWidget", SectionName = "MvcWidgets")]
-        public class MessageWidgetController : Controller
+```csharp
+namespace MyFirstMvcWidget.Mvc.Controllers
+{
+    [ControllerToolboxItem(Name = "MessageWidget", Title = "MessageWidget", SectionName = "MvcWidgets")]
+    public class MessageWidgetController : Controller
+    {
+        /// <summary>
+        /// Gets or sets the message.
+        /// </summary>
+        [Category("String Properties")]
+        public string Message { get; set; }
+
+        /// <summary>
+        /// This is the default Action.
+        /// </summary>
+        public ActionResult Index()
         {
-            /// <summary>
-            /// Gets or sets the message.
-            /// </summary>
-            [Category("String Properties")]
-            public string Message { get; set; }
-
-            /// <summary>
-            /// This is the default Action.
-            /// </summary>
-            public ActionResult Index()
+            var model = new MessageWidgetModel();
+            if (string.IsNullOrEmpty(this.Message))
             {
-                var model = new MessageWidgetModel();
-                if (string.IsNullOrEmpty(this.Message))
-                {
-                    model.Message = "Hello, World!";
-                }
-                else
-                {
-                    model.Message = this.Message;
-                }
-
-                return View("Default", model);
+                model.Message = "Hello, World!";
             }
-        }
+            else
+            {
+                model.Message = this.Message;
+            }
 
+            return View("Default", model);
+        }
+    }
+}
+```
 As any other MVC controller, your controller must inherit the **System.Web.Mvc.Controller** class. You add an **Index** method that returns an object of type **ActionResult**. As a rule of thumb, the **Index** action returns a list of items from the model. Since you created a custom model in the previous step, so now you modify the code of the **Index** action to populate the **Message** of the **Model**.
 
 ### Create the view
@@ -115,12 +125,13 @@ Now you can implement the view that shows the message from the model, populated 
 1.	In the Properties section, mark the view as an _Embedded Resource_.
 1.	Paste the following code in the file:
 
-        @model MessageWidget.Mvc.Models.MessageWidgetModel
+```html
+@model MyFirstMvcWidget.Mvc.Models.MessageWidgetModel
 
-        <h1>
-            @Html.Raw(Model.Message)
-        </h1>
-    
+<h1>
+    @Html.Raw(Model.Message)
+</h1>
+```
 The **Raw** helper method is introduced in MVC 3 and it helps to output any HTML without encoding it.
 
 ## Add the widget in Sitefinity

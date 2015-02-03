@@ -1,4 +1,4 @@
-This tutorial demonstrates how to add a language selector in a designer's view. This selector will provide you with the functionality to select diferent culture defined in Sitefinity backend. For more information on selectors in MVC, see principles of [using a content selector](https://github.com/Sitefinity/feather/wiki/Use-a-single-content-item-selector).
+The following sample demonstrates how to add a _Language selector_ in your widget designer. The _Language selector_ is used to select diferent culture defined in your _Sitefinity_ application. For more information on how to use selectors in _Feather_, see [Use a single content item selector](Use-a-single-content-item-selector).
 
 ![Image title](Documentation/Images/LanguageSelector.png)
 
@@ -19,7 +19,7 @@ This tutorial demonstrates how to add a language selector in a designer's view. 
 }
     ```
 
-**NOTE**: For more information on the scripts that you must load, see [List of selectors scripts](https://github.com/Sitefinity/feather/wiki/List-of-selectors-scripts).
+    **NOTE**: For more information on the scripts that you must load, see [List of selectors scripts](List-of-selectors-scripts).
 
 2. In your designerview-_yourview_.js place the following snippet right before the definition of your custom view controller:
 
@@ -27,13 +27,16 @@ This tutorial demonstrates how to add a language selector in a designer's view. 
 var designerModule = angular.module('designer');
 angular.module('designer').requires.push('sfSelectors');
     ```
-3. In your **DesignerView._YourView_.cshtml** place the following tag somewhere in the html:
+3. In your **DesignerView._YourView_.cshtml** place the following tag where you want to render the _Language selector_:
 
     ```html
 <sf-language-selector sf-site="sfSite" sf-culture="sfCulture"></sf-language-selector>
     ```
+**NOTE** The “**sf-site**” attribute is required for the _Language selector_. 
 
-The “**sf-site**” attribute is required for the selector. It will be used for loading the culture for the given site provided by this attribute. You can use the optional attribute “**sf-culture**” to access the selected culture. The value of this attributes are scope properties (“sfCulture and sfSite”) that you must have added in your widgets controller:
+### Getting or setting the selected culture
+
+The **sf-site** attribute is used for loading the culture for the given site provided by this attribute. You can use the optional attribute **sf-culture** to access the selected culture. The value of this attributes are scope properties (_sfCulture_ and _sfSite_) that you must add in your widgets controller:
 
  <pre lang="c#"><code>
   public string Culture
@@ -49,9 +52,9 @@ The “**sf-site**” attribute is required for the selector. It will be used fo
   }
 </code></pre>
 
-The selector will not be rendered if you don’t supply a ‘sfSite’ attribute value. This particular selector works in its best mode in conjunction with site selector, where language selector will use the provide site for displaying the site’s cultures.
+If you don’t supply a _sfSite_ attribute value the _Language selector_ is not rendered . The _Language selector_ can be combined to work alongside a _Site selector_ to display the selected site's available cultures.
 
--	The “sf-site” has the following JSON properties structure:
+The **sf-site** has the following JSON properties structure:
  <pre lang="javascript"><code>
  {"CultureDisplayNames" : [values],
   "Id" : [Guid],
@@ -68,7 +71,7 @@ The selector will not be rendered if you don’t supply a ‘sfSite’ attribute
   "UIStatus" : "[Online/Offline]"}
 </code></pre>
 
--	The “sf-culture” has the following JSON properties structure:
+The **sf-culture** has the following JSON properties structure:
 <pre lang="javascript"><code>
 {"Culture":["en"],
 "DisplayName":["English"],
