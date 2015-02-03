@@ -108,6 +108,7 @@
 <a href="Use-a-TimeSpan--selector">TimeSpan selector</a><br>
 <a href="Use-a-Site-selector">Site selector</a><br>
 <a href="Use-a-Language-selector">Language selector</a><br>
+<a href="Use-a-Link-selector">Link selector</a><br>
 <a href="Use-a-single-content-item-selector">Use a single content item selector</a><br>
 <a href="Use-a-multiple-content-item-selector">Use a multiple content item selector</a><br>
 <a href="Use-a-sfCollection-directive">Use content selectors in your frontend pages</a><br>
