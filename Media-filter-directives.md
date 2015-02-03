@@ -21,6 +21,19 @@ The media flat taxon filter can be used to set filter for any flat taxonomy like
 ```HTML
    <span sf-media-flat-taxon-filter ng-model="filterObject" sf-taxonomy-id="CB0F3A19-A211-48a7-88EC-77495C0F5374" sf-title="Tags" sf-field="Tags"></span>
 ```
+
+##sfMediaHierarchicalTaxonFilter
+
+The hierarchical taxon filter can be used to set filter by both custom and built-in hierarchical taxonomies (like Categories). To filter by custom taxonomies add additional sf-media-hierarchical-taxon-filter with the following attributes:
+ 
+- **sf-title** : Text that is displayed above the taxons;
+- **sf-taxonomy-id** : Id of the custom taxonomy;
+- **sf-field** : Name of the custom field that contains the taxons;
+
+```HTML
+   <span sf-media-hierarchical-taxon-filter sf-model="filterObject" sf-taxonomy-id="E5CD6D69-1543-427b-AD62-688A99F5E7D4" sf-title="Categories" sf-field="Category"></span>
+```
+
 ## sfLibraryFilter
 
 The library filter directive is used to configure the filter object in order to display media from a specific library. It gets libraries for the specified media type in **sf-media-type** attribute.
