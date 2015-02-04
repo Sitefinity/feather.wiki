@@ -76,11 +76,11 @@
 [List of selectors scripts](List-of-selectors-scripts)  
 
 **Use Custom Directives**  
-[Infinite scroll directive](sfInfiniteScroll-directive)
-[Media filter directives](Media-filter-directives)
-[Generic items tree directive](Generic-items-tree-directive)
-[Sort box directive](Sort-box-directive)
-[Collection directive](Use-a-sfCollection-directive)
+[Infinite scroll directive](sfInfiniteScroll-directive)  
+[Media filter directives](Media-filter-directives)  
+[Generic items tree directive](Generic-items-tree-directive)  
+[Sort box directive](Sort-box-directive)  
+[Collection directive](Use-a-sfCollection-directive)  
 
 **Advanced**  
 [Display error message when exception occurs](Display-error-message-when-exception-occurs)  
