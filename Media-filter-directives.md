@@ -38,7 +38,7 @@ By understanding how the media filter directives work you could easily customize
 This directive does not have a default template since the appearance will differ for each media type. When it is used a *sf-template-url* attribute has to be set. In the image selector the following template is set: *client-components/selectors/media/sf-image-basic-filters.html*.
 
 ```HTML
-   <span sf-media-basic-filters ng-model="filterObject" sf-template-url="client-components/selectors/media/sf-image-basic-filters.html"></span>
+   <span sf-media-basic-filters sf-model="filterObject" sf-template-url="client-components/selectors/media/sf-image-basic-filters.html"></span>
 ```
 
 ## sfMediaFlatTaxonFilter
@@ -50,7 +50,7 @@ The media flat taxon filter can be used to set filter for any flat taxonomy like
 - **sf-field** : Name of the custom field that contains the taxons;
 
 ```HTML
-   <span sf-media-flat-taxon-filter ng-model="filterObject" sf-taxonomy-id="CB0F3A19-A211-48a7-88EC-77495C0F5374" sf-title="Tags" sf-field="Tags"></span>
+   <span sf-media-flat-taxon-filter sf-model="filterObject" sf-taxonomy-id="CB0F3A19-A211-48a7-88EC-77495C0F5374" sf-title="Tags" sf-field="Tags"></span>
 ```
 
 ##sfMediaHierarchicalTaxonFilter
@@ -70,5 +70,5 @@ The hierarchical taxon filter can be used to set filter by both custom and built
 The library filter directive is used to configure the filter object in order to display media from a specific library. It gets libraries for the specified media type in **sf-media-type** attribute.
 
 ```HTML
-   <span sf-library-filter ng-model="filterObject" sf-media-type="images"></span>
+   <span sf-library-filter sf-model="filterObject" sf-media-type="images"></span>
 ```
