@@ -72,12 +72,12 @@
 [Site selector](Use-a-Site-selector)  
 [Use a single content item selector](Use-a-single-content-item-selector)  
 [Use a multiple content item selector](Use-a-multiple-content-item-selector)  
-[Use content selectors in your frontend pages] (Use-content-selectors-outside-of-a-widget-designer's-view)  
+[Use content selectors in your frontend pages](Use-content-selectors-outside-of-a-widget-designer's-view)  
 [List of selectors scripts](List-of-selectors-scripts)  
 
 **Use Custom Directives**  
 [Infinite scroll directive](sfInfiniteScroll-directive)
-[Media filter directives](Media-filter-directives)  
+[Media filter directives](Media-filter-directives)
 [Generic items tree directive](Generic-items-tree-directive)
 [Sort box directive](Sort-box-directive)
 [Collection directive](Use-a-sfCollection-directive)
