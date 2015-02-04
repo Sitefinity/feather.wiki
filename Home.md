@@ -128,7 +128,7 @@
 <a href="sfInfiniteScroll-directive">sfInfiniteScroll directive</a><br>  
 <a href="Media-filter-directives">Media filter directives</a><br>  
 <a href="Generic-items-tree-directive">Generic items tree directive</a><br>
-<a href="Sort-box-directive">Generic items tree directive</a><br>
+<a href="Sort-box-directive">Sort box directive</a><br>
 </blockquote>
 </p>
 </td>
