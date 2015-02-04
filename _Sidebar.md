@@ -70,11 +70,17 @@
 [Language selector](Use-a-Language-selector)   
 [Link selector](Use-a-Link-selector)
 [Site selector](Use-a-Site-selector)  
-[sfCollection directive](Use-a-sfCollection-directive)
 [Use a single content item selector](Use-a-single-content-item-selector)  
 [Use a multiple content item selector](Use-a-multiple-content-item-selector)  
 [Use content selectors in your frontend pages] (Use-content-selectors-outside-of-a-widget-designer's-view)  
 [List of selectors scripts](List-of-selectors-scripts)  
+
+**Use Custom Directives**  
+[Infinite scroll directive](sfInfiniteScroll-directive)
+[Media filter directives](Media-filter-directives)  
+[Generic items tree directive](Generic-items-tree-directive)
+[Sort box directive](Sort-box-directive)
+[Collection directive](Use-a-sfCollection-directive)
 
 **Advanced**  
 [Display error message when exception occurs](Display-error-message-when-exception-occurs)  
@@ -83,8 +89,6 @@
 [VirtualFile structure explained](VirtualFile-structure-explained)  
 [Retrieve the URL reference to an embedded resource](Retrieve-the-URL-reference-to-an-embedded-resource")  
 [sfInfiniteScroll directive](sfInfiniteScroll-directive)  
-[Media filter directives](Media-filter-directives)  
-[Generic items tree directive](Generic-items-tree-directive)
 
 **Samples**  
 [Create a MVC List widget](Create-a-MVC-List-widget)  
