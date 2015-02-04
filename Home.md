@@ -112,23 +112,18 @@
 <a href="Use-a-single-content-item-selector">Use a single content item selector</a><br>
 <a href="Use-a-multiple-content-item-selector">Use a multiple content item selector</a><br>
 <a href="Use-a-sfCollection-directive">Use content selectors in your frontend pages</a><br>
-<a href="Use-a-sfCollection-directive">Use a 'sfCollection' directive</a><br>
 <a href="List-of-selectors-scripts">List of selectors scripts</a>  </p>
 </blockquote>
 </td>
 
 <td valign="top">
-<p><strong>Advanced</strong><br>
+<p><strong>Use Custom Directives</strong><br>
 <blockquote>
-<a href="wiki/Display-error-message-when-exception-occurs">Display error message when exception occurs</a><br>
-<a href="Refer-to-resources-inside-MVC-views">Refer to resources inside views</a><br>
-<a href="Priorities-for-resolving-MVC-widgets-views">Priorities for resolving views</a><br>
-<a href="VirtualFile-structure-explained">VirtualFile structure explained</a><br>
-<a href="Retrieve-the-URL-reference-to-an-embedded-resource">Retrieve the URL reference to an embedded resource</a><br>
-<a href="sfInfiniteScroll-directive">sfInfiniteScroll directive</a><br>  
+<a href="sfInfiniteScroll-directive">Infinite scroll directive</a><br>  
 <a href="Media-filter-directives">Media filter directives</a><br>  
 <a href="Generic-items-tree-directive">Generic items tree directive</a><br>
 <a href="Sort-box-directive">Sort box directive</a><br>
+<a href="Use-a-sfCollection-directive">Collection directive</a><br>
 </blockquote>
 </p>
 </td>
@@ -137,6 +132,18 @@
 <!--- fifth row -->
 
 <tr>
+<td valign="top">
+<p><strong>Advanced</strong><br>
+<blockquote>
+<a href="wiki/Display-error-message-when-exception-occurs">Display error message when exception occurs</a><br>
+<a href="Refer-to-resources-inside-MVC-views">Refer to resources inside views</a><br>
+<a href="Priorities-for-resolving-MVC-widgets-views">Priorities for resolving views</a><br>
+<a href="VirtualFile-structure-explained">VirtualFile structure explained</a><br>
+<a href="Retrieve-the-URL-reference-to-an-embedded-resource">Retrieve the URL reference to an embedded resource</a><br>
+</blockquote>
+</p>
+</td>
+
 <td valign="top"> 
 <p><strong>Samples</strong><br>
 <blockquote>
