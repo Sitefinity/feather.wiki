@@ -43,13 +43,14 @@ The following article explains the basic principles of using a _‘sfCollection�
        sf-model="[selectedItem]"
        sf-multiselect="[false/true]"
        sf-identifier="[Title]" 
+       sf-deselectable="[false/true]"
        sf-template-url="[path to your template]"></sf-collection>
     ```
-The required ‘sf-data’ attribute represents the items loaded by the _‘sfCollection’_ directive. The                   ‘sf-multiselect’ attribute is an optional attribute which is used for configure the directive in single or multiple selection mode depending on the value provided. The ‘sf-model’ is another optional attribute that provides the selected item (in single mode) or items (in multi select mode).  The ‘sf-identifier’ attribute specifies the property which value will be exposed in the ‘sf-model’ collection. The _‘sfCollection’_ directive will initialize this property to ‘Id’ if user doesn’t specify any. The _‘sfCollection’_ directive doesn’t expose any visual representation by default so user should provide a ‘sf-template-url’ attribute in order to set its html template view. 
+The required ‘sf-data’ attribute represents the items loaded by the _‘sfCollection’_ directive. The                   ‘sf-multiselect’ attribute is an optional attribute which is used for configure the directive in single or multiple selection mode depending on the value provided. The ‘sf-model’ is another optional attribute that provides the selected item (in single mode) or items (in multi select mode).  The ‘sf-identifier’ attribute specifies the property which value will be exposed in the ‘sf-model’ collection. The _‘sfCollection’_ directive will initialize this property to ‘Id’ if user doesn’t specify any. The _‘sfCollection’_ directive doesn’t expose any visual representation by default so user should provide a ‘sf-template-url’ attribute in order to set its html template view. The _'sfDeselectable'_ attribute specifies if selected item should be removed or not form the array of selected items. Set its value to _'true'_ if you want to remove from collection, otherwise set it to false.
 
 The _‘sfCollection’_ directive emits a custom selection event in order to provide notification when item is selected. Follow the code bellow in order to subscribe to the event:
 
-`cope.$on('sf-collection-item-selected', function (event, item) {
+`scope.$on('sf-collection-item-selected', function (event, item) {
        });
 `
 
