@@ -1,4 +1,12 @@
-sfSortBox is a directive which provides functionality for displaying sort options in a select element and binding to the selected one via the sf-model attribute. By default there are 4 values (New-uploaded first, New-modified first, Title (A-Z), Title (Z-A)) with the corresponding sf-model binding values (DateCreated DESC, LastModified DESC, Title ASC, Title DESC)), but you can provide your custom array of options via the sf-sort-options attribute. 
+The 'sfSortBox' directive provides functionality for displaying sort options.
+
+## Attributes
+
+#### sf-sort-options
+  The 'sf-sort-options' attribute accepts an array variable that contains the sort options. By default there are four sort options ("Last created first" - "DateCreated DESC"; "Last modified first" - "LastModified DESC"; "Title (A-Z)" - "Title ASC"; "Title (Z-A)" - "Title DESC")
+
+#### sf-model
+  The 'sf-model' attribute accepts the scope variable that will have reference to the selected sort option value.
 
 ## Usage:
 
