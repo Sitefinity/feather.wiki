@@ -124,6 +124,7 @@
 <a href="Generic-items-tree-directive">Generic items tree directive</a><br>
 <a href="Sort-box-directive">Sort box directive</a><br>
 <a href="Use-a-sfCollection-directive">Collection directive</a><br>
+<a href="Search-box-directive">Search box directive</a><br>
 </blockquote>
 </p>
 </td>
