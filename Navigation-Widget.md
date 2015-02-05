@@ -90,7 +90,7 @@ If you specify any value different that 1 in the Simple view, it will be copied 
 
 3.SelectionMode
 
-This property reflects the value that is selected from the Display.. section in Simple view. Possible values:
+This property reflects the value that is selected from the Display section in Simple view. Possible values:
 
 - TopLevelPages
 - CurrentPageChildren
