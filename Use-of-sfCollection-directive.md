@@ -1,7 +1,8 @@
-The following article explains the basic principles of using a _‘sfCollection’_ directive. This directive will provide you with the functionality to display a collection of items and also selecting single or multiple items as well.  
+The following article explains the basic principles of using the _‘sfCollection’_ directive. This directive provides functionality to display a collection of items and also selecting single or multiple items as well.  
 
-### Adding a 'sfCollection'
-
+### Adding a 'sfCollection' in a custom Designer
+Very often one would like to customize a widget designer in order to fulfill the specific business requirements. In this line of thoughts you can add tge 'sfCollection' directive to your custom designer by doing the following:
+ 
 1. In your **DesignerView._YourView_.json** file you have to add a **scripts** array. The content of the file should be similar to:
 
     ```json
