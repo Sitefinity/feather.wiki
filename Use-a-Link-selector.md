@@ -57,7 +57,7 @@ public string Link
 }
 </code></pre>
 
-Add the following code in the designer's controller: 
+Add the following code in your designer's controller: 
 
 ```js
 designerModule.controller('YourView', ['$scope', 'propertyService', 'sfLinkService', function ($scope, propertyService, linkService) {
