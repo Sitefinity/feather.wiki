@@ -32,13 +32,13 @@ angular.module('designer').requires.push('sfSelectors');
     ```html
 <sf-site-selector sf-site="sfSite"></sf-site-selector>
     ```
-**NOTE** If _Sitefinity_ is in _single site_ mode the _Site selector_ is not rendered.
+**NOTE** If you don’t supply a value for the  _sfSite_ , the _Site selector_ selects the default Sitefinity backend site. In addition, if _Sitefinity_ is in _single site_ mode the _Site selector_ is not rendered. 
 
-###Getting or setting the selected site
+### Getting or setting the selected site
 
-You can use the attributes **sf-site** to access the selected site. The value of the attribute is a scope property (“sfSite”) that you must add in your widgets controller:
+You can use the attributes **sf-site** to access the selected site. You must add the following property in your widget's MVC controller:
 
- <pre lang="c#"><code>
+<pre lang="c#"><code>
 public string Site
 {
     get;
@@ -46,7 +46,37 @@ public string Site
 }
 </code></pre>
 
-The **sf-site** has the following JSON properties structure
+Add the following code in your designer's controller:
+```js
+designerModule.controller('SettingsCtrl', ['$scope', 'propertyService', function ($scope, propertyService) {
+	$scope.feedback.showLoadingIndicator = true;
+	
+	propertyService.get()
+		.then(function (data) {
+			if (data) {
+				$scope.properties = propertyService.toAssociativeArray(data.Items);
+				$scope.sfSite = $.parseJSON($scope.properties.Site.PropertyValue);
+			}
+		},
+		function (data) {
+			$scope.feedback.showError = true;
+			if (data)
+				$scope.feedback.errorMessage = data.Detail;
+		})
+		.finally(function () {
+			$scope.feedback.showLoadingIndicator = false;
+		});
+
+	$scope.$watch('sfSite', function (newValue, oldValue) {
+		if (newValue) {
+			$scope.properties.Site.PropertyValue = JSON.stringify(newValue);
+		}
+	});
+}]);
+```
+In the code above, you use the _propertyService_ to load the properties of your widget. Next, you create a scope property to hold the **Site** value. You can watch for any changes in the scope in order to update the widget properties. For more information on getting and setting the selected item see [Use a single content items selector](Use-a-single-content-item-selector#getting-or-setting-the-selected-item). 
+
+The value of the **sf-site** attribute is the _sfSite_ scope property which has the following JSON structure:
 
  <pre lang="javascript"><code>
 {"CultureDisplayNames" : [values],
@@ -63,5 +93,3 @@ The **sf-site** has the following JSON properties structure
  "SiteUrl" : [Url],
  "UIStatus" : "[Online/Offline]"}
 </code></pre>
-
-**NOTE** If you don’t supply a value for the  _sfSite_ , the _Site selector_ selects the default Sitefinity backend site. 
