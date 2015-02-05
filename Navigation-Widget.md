@@ -39,7 +39,7 @@ To do this, after you place the *Navigation* widget on your page, you must perfo
     * *Horizontal*  
     Links to pages are displayed horizontally (one next to the other).
     * *Vertical*  
-    Links to pages are displayed vertically andtThere is no hierarchy.
+    Links to pages are displayed vertically and there is no hierarchy.
     * *Tabs*  
     Links to pages are displayed horizontally. If you select a parent page or a group page, all its child pages are displayed in a tabstrip.
     * *Sitemap*  
