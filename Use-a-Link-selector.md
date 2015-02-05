@@ -1,5 +1,5 @@
 The following sample demonstrates how to add a _Link selector_ in your widget designer. The _Link selector_ generates hyperlinks to a website, a page from this site, a specific anchor in the text, or an e-mail address. 
-For more information on how to use the _Link selector_, see [Use Link selector in Content block widget](https://github.com/Sitefinity/feather/wiki/Use-Link-selector-in-Content-block-widget).
+For more information on how to use the _Link selector_, see [Use Link selector in Content block widget](Use-Link-selector-in-Content-block-widget).
 
 ![Image title](Documentation/Images/linkSelector.png)
 
@@ -43,7 +43,7 @@ angular.module('designer').requires.push('sfSelectors');
 <sf-link-selector sf-link-html="link" sf-selected-item="selectedItem" sf-editor-content="editorContent"></sf-link-selector>
     ```
 
-**NOTE**: If you use the _Link selector_ in a text editor, you can select a word or a phrase to convert into a hyperlink. The selected word or hyperlink must be passed to **sf-link-html** attribute. You can use **sf-selected-item** attribute to access the link item generated from the value of **sf-link-html**. 
+    **NOTE**: If you use the _Link selector_ in a text editor, you can select a word or a phrase to convert into a hyperlink. The selected word or hyperlink must be passed to **sf-link-html** attribute. You can use **sf-selected-item** attribute to access the link item generated from the value of **sf-link-html**. 
 
 ### Getting or setting the hyperlink
 
@@ -88,7 +88,7 @@ designerModule.controller('YourView', ['$scope', 'propertyService', 'sfLinkServi
 }]); 
 ```
 
-In the code above, you use the _propertyService_ to load the properties from the widget. Next, you create a scope property which holds value of the **Link** property. Then in the designer of your widget you can select what type of hyperlink to create. When you click _Save_ the _getHtmlLink_ function of the _sfLinkService_ is called and you pass the value of **sf-selected-item** attribute. The _getHtmlLink_ function returns a hyperlink and you can save its outerHTML in the **Link** property.
+In the code above, you use the _propertyService_ to load the properties from the widget. Next, you create a scope property to hold the value of the **Link** property. Then in the designer of your widget you can select what type of hyperlink to create. When you click _Save_ the _getHtmlLink_ function of the _sfLinkService_ is called and you pass the value of **sf-selected-item** attribute. The _getHtmlLink_ function returns a hyperlink and you can save its outerHTML in the **Link** property.
 
 The _Link selector_ has an option to set a hyperlink to an anchor. To do this, you can use the **sf-editor-content** attribute. The attribute value must contain text from which anchors can be extracted. Fox example, you can set the _editorContent_ property in the scope of your designer's controller to have the following value:
 
