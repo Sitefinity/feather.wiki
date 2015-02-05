@@ -81,6 +81,7 @@
 [Generic items tree directive](Generic-items-tree-directive)  
 [Sort box directive](Sort-box-directive)  
 [Collection directive](Use-a-sfCollection-directive)  
+[Search box directive](Search-box-directive)
 
 **Advanced**  
 [Display error message when exception occurs](Display-error-message-when-exception-occurs)  
@@ -88,8 +89,6 @@
 [Priorities for resolving views](Priorities-for-resolving-MVC-widgets-views)  
 [VirtualFile structure explained](VirtualFile-structure-explained)  
 [Retrieve the URL reference to an embedded resource](Retrieve-the-URL-reference-to-an-embedded-resource")  
-[sfInfiniteScroll directive](sfInfiniteScroll-directive)  
-[Search box directive](Search-box-directive)
 
 **Samples**  
 [Create a MVC List widget](Create-a-MVC-List-widget)  
