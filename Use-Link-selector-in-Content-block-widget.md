@@ -1,80 +1,34 @@
-The Content block widget now has an advanced UI that gives you the ability to add hyperlinks to specific websites, page from this site, a specific anchor in the text, or an e-mail address. 
+You can set hyperlinks in your site to make it easy for your audience and readers to jump to related content. This content may be on a specific website, page from the same site the reader is reading text on, a specific anchor in the text, or an e-mail address. 
+To set links, you use the *Insert hyperlink* button in the _Content block_ widget. To set and remove hyperlinks, use the following buttons, part of the basic display mode of the toolbar:
 
-### Insert hyperlink
-#### Setting a hyperlink to a webpage
+![Image title](Documentation/Images/linkSelector.png)
 
-1. Select a word or phrase which you want to make a hyperlink.
-2. Click *Insert hyperlink* button. 
+### Insert hyperlinks
+1. Open the _Content block_ widget.
+2. Select the phrase or part of the text that you want to make into a hyperlink.
+3. Click the *Insert hyperlink* button. 
+4. In the dialog, select where the hyperlink links to:
+    * Web address
+        * In the *Web address* input field, enter the address of the webpage, which you want to reference.  
+        For example, **www.sitefinity.com**.
+     
+    * Page from this site
+	    * From the _Site_ dropdown menu, select the site that contains the page you want to link to
+	    * From the _Language_ dropdown menu, select the translation of the page you want to link to.
 
-    A window appears.
-3. On *Web address* tab, perform the following:
-    * In *Web address* input field, enter the address of the webpage, which you want to reference. 
+    * Anchor in the text
+	    * From the *Anchor* dropdown menu, from the list of inserted anchors select the anchor you want to link to.
+	    For more information about inserting anchors, see [How to insert an anchor](https://github.com/Sitefinity/feather/wiki/How-to-insert-an-anchor)
 
-      For example, www.sitefinity.com.
-    * In *Text to display* input field, enter the name of the link as you want it to appear on your webpage.
+    * Email
+     In *Email address* input field, enter the email address, which you want to reference to, for example, john@sitefinity.com.
+5. In the *Text to display* input field, enter the name of the link as you want it to be displayed on your webpage.
+	    By default, the word or phrase that you selected appears in the field.
+	    **NOTE**: If you are putting a link to an email address, this input field is not visible.
+6. If you are inserting a link to a website or a page, if you want the linked site or page to open in a separate window once clicked, select the *Open this link in a new window* checkbox.
+7. Click the *Insert link* button.
 
-      By default the word or phrase that you have selected appears in the field. You can change the word that appears as a hyperlink on your webpage.
-    * Select the *Open this link in a new window* checkbox if you want the linked website to open in new window.
-4. When finished, click *Insert link*.
+### Remove hyperlinks
 
-    The system sets the hyperlink and changes its formatting.
-
-#### Setting a hyperlink to a page from this site
-
-1. Select a word or a phrase which you want to make a hyperlink.
-2. Click *Insert hyperlink* button.
-    
-    A window appears.
-3. On *Page from this site* tab, perform the following:
-    * In *Site* dropdown box, select the site from which you want to select a page.
-
-    * In *Language* dropdown box, select the translation of the page you want to select.
-
-    * In *Text to display* input field, enter the name of the link as you want to appear on your website.
-
-      By default the word or phrase that you have selected appears in the field. If no word or phrase is selected, selecting a page will set page’s name to *Text to display* field .You can change the word that appears as a hyperlink on your webpage.
-
-    * Select the *Open this link in a new window* checkbox if you want the linked website to open in new window.
-5. When finished, click *Insert link*.
-
-    The system sets the hyperlink and changes its formatting.
-
-#### Setting a hyperlink to a place in the text
-
-1. Select a word or phrase which you want to make a hyperlink.
-2. Click *Insert hyperlink* button.
-
-    A window appears.
-3. On *Anchor* tab, perform the following:
-    * In *Anchor* dropdown box, select the anchor from the list of already inserted anchors in the text, which you want to reference.
-      
-      You can read more about how to insert an anchor in this article: [How to insert an anchor](https://github.com/Sitefinity/feather/wiki/How-to-insert-an-anchor)
-    * In *Text to display* input field, enter the name of the link as you want it to appear on your webpage.
-
-      By default the word or phrase that you have selected appears in the field. You can change the word that appears as a hyperlink on your webpage.
-4. When finished, click *Insert link*.
-    
-    The system sets the hyperlink and changes its formatting.
-
-#### Setting a hyperlink to an e-mail address
-
-1. Select a word or phrase which you want to make a hyperlink.
-    
-2. Click *Insert hyperlink* button.
-
-    A window appears.
-3. On *Email* tab, perform the following:
-    * In *Email address* input field, enter the e-mail address which you want to reference.
-    
-      For example, john@sitefinity.com.
-    * In *Text to display* input field, enter the name of the link as you want it to appear on your webpage.
-4. When finished, click *Insert link*.
-    
-    The system sets the hyperlink and changes its formatting.
-
-### Remove hyperlink
-
-1. To remove a hyperlink to a webpage, a page from this site, a specific anchor in the text, or an e-mail address, select the whole hyperlinked word or phrase.
-2. Click *Remove hyperlink* button in the toolbar. 
-
-    The system removes the link and the formatting.
+1. To remove a hyperlink , select the whole word or phrase that represents the hyperlink.
+2. In the toolbar, click the *Remove hyperlink* button.
