@@ -7,7 +7,7 @@ To do this, after you place the *Navigation* widget on your page, you must perfo
 1. Open the *Navigation* widget designer.
 2. To choose which pages to display as links in the navigation, select one of the following options:
 
-    * *Top-level pages* (and their child-pages if template allows)
+    * *Top-level pages* (and their child-pages if template allows)  
         The *Navigation* widget displays links to pages that are on top level in the pages' hierarchical structure and have no parent.
     
     * *All pages under particular page*  
