@@ -1,7 +1,4 @@
-Use hyperlinks to forward the reader of the text to specific websites, page from this site, a specific anchor in the text, or an e-mail address. You use the *Insert hyperlink* button in the Content block to set such hyperlinks and anchors in text.
-To set and remove hyperlinks, use the following buttons, which are part of the basic display mode of the toolbar:
-
-![Image title](Documentation/Images/linkSelector.png)
+The Content block widget now has an advanced UI that gives you the ability to add hyperlinks to specific websites, page from this site, a specific anchor in the text, or an e-mail address. 
 
 ### Insert hyperlink
 #### Setting a hyperlink to a webpage
@@ -63,7 +60,6 @@ To set and remove hyperlinks, use the following buttons, which are part of the b
 
 1. Select a word or phrase which you want to make a hyperlink.
     
-    When the hyperlink is clicked on the website it opens your e-mail client.
 2. Click *Insert hyperlink* button.
 
     A window appears.
@@ -78,7 +74,7 @@ To set and remove hyperlinks, use the following buttons, which are part of the b
 
 ### Remove hyperlink
 
-1. To remove a hyperlink to a webpage, a page from this site, a specific anchor in the text, or an e-mail address, select the hyperlinked word or phrase.
+1. To remove a hyperlink to a webpage, a page from this site, a specific anchor in the text, or an e-mail address, select the whole hyperlinked word or phrase.
 2. Click *Remove hyperlink* button in the toolbar. 
 
     The system removes the link and the formatting.
