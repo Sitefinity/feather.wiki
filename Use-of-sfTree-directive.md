@@ -25,6 +25,12 @@ The 'sfTree' directive provides functionality for displaying items in a hierarch
 #### sf-has-children-field
    The 'sf-has-children-field' attribute accepts the name of the field that determines whether a node has children. Note that if the attribute's value is not specified then it is always assumed that a node has children (until one actually request it's children and receive an empty array as response).
 
+## Events
+
+The ‘sfTree’ directive emits a custom selection event in order to provide notification when item is selected. Follow the code bellow in order to subscribe to the event:
+
+scope.$on('sf-tree-item-selected', function (event, item) { }); 
+
 ## Usage:
 
 The sfTree is a directive with an [isolated scope](https://docs.angularjs.org/guide/directive#isolating-the-scope-of-a-directive) that is defined in a module with the same name (sfTree).
