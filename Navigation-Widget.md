@@ -1,105 +1,75 @@
-Use this widget to display website navigation with MVC. The widget displays only visible pages. 
+Use the *Navigation* widget to display website navigation as navigation links.
+To do this, after you place the *Navigation* widget on your page, you must perform some configuration steps. 
+**NOTE**: Navigation links can link only to visible pages. 
 
-After you have dragged the Navigation widget on your page you must configure it to display navigation links. 
+. 
 
-###Navigation view
+###Configure the navigation view
 
-1.Click Edit button in the upper-right corner of the widget.
-The Navigation designer view appears.
+1. Open the *Navigation* widget designer.
+2. To choose which pages to display as links in the navigation, select one of the following options:
 
-2.Choose which pages to display in the navigation, by selecting one of the following:
+* *Top-level pages* (and their child-pages if template allows)
+    The *Navigation* widget displays links to pages that are on top level in the pages' hierarchical structure and have no parent.
 
-* Top-level pages (and their child-pages if template allows)
+* *All pages under particular page*
+    The *Navigation* widget displays links to pages that are children of just one specific page.
+	    a. Click the _Select page_ button.
+	    b. In the treeview, select the parent page and click _Done selecting_.
 
-    The Navigation widget displays links to pages that are at top level in the structure of pages and have no parent.
+* *All pages under currently opened page*
+    The *Navigation* widget displays links to pages that are children of the currently opened page.
 
-* All pages under particular page
+* *All sibling pages of currently opened page*
+    The *Navigation* widget displays links only to pages that are siblings of the currently opened page.
 
-    The system displays links to pages that are children of only one particular page.
-    * To select the page, click _Select page_ button.
-    * In the treeview that appears, select the parent page and click _Done selecting_.
+* *Custom selection of pages…*
+   The *Navigation* widget displays links only to specific pages you select.
+    a. Click the _Select pages_ button.
+    b. In the treeview, select the checkboxes next to the pages that you want to be part of the navigation.
+    c. When finished, click _Done selecting_.
 
-* All pages under currently opened page
+3. For navigation templates that have more than one level of navigation, you can setup the depth of the navigation nodes:
+To do this, under *Levels to include*, choose one of the following options:
+* *All*
+When you select a parent or a group page, the *Navigation* widget always displays its children pages as well.
+* *Number*
+The *Navigation* widget displays the children pages only up to a level of your choice. Choose a level from the *Number* dropdown menu.
+For example, if you select 2, the system displays only the top two levels of navigation - the top pages and their immediate children.
 
-    The system displays links to pages that are children of the currently opened page.
+4. From the *Template* dropdown menu, select the template you want to used for displaying navigation:
 
-* All sibling pages of currently opened page
+* *Horizontal*
+Links to pages are displayed horizontally (one next to the other).
+* *Vertical*
+Links to pages are displayed vertically andtThere is no hierarchy.
+* *Tabs*
+Links to pages are displayed horizontally. If you select a parent page or a group page, all its child pages are displayed in a tabstrip.
+* *Sitemap*
+Links to top level pages are displayed horizontally. If a top level page is a parent page or a group page that contains other pages, these pages are displayed in a column below their parent page. Only the first two levels of hierarchy are displayed.
 
-    The system displays links to pages that are siblings of the currently opened page.
+5. To apply responsive design for the Navigation widget only, follow the procedures described in .
 
-* Custom selection of pages…
+6. To apply additional CSS classes to the *Navigation* widget, under the *More options* section specify the CSS class names.
 
-    The system displays links only to pages that you select.
-    * To select pages for the navigation, click _Select pages_ button.
-    The _Select Pages_ window appears.
-    * In the treeview that appears, select the checkboxes of the pages, which you want to be part of the navigation.
-    * When finished, click _Done selecting_.
+###Define advanced properties
 
-3.For navigation templates that have more than one level of navigation, you can setup the depth of the navigation nodes.
+To define additional advanced properties of the *Navigation* widget, in the widget designer, click *Advanced properties* and define the following: 
 
-Under Levels to include, select one of the following:
+* *CssClass*
+If you specified a CSS class in the *Simple view* of the widget, the value is copied in the *Advanced view* as well.
 
-* All
+* *LevelsToInclude*
+If you specified any value different that **1** in the *Simple view* of the widget, it is copied in the *Advanced view* as well.
 
-When you select a parent or a group page, the system always displays its children pages.
+* *SelectionMode*
+This property displays the value that you selected in the *Display* section in the *Simple view* of the widget. Possible values are:
+	* *TopLevelPages*
+	* *CurrentPageChildren*
+	* *CurrentPageSiblings*
 
-* Number
+* *ShowParentPage*
+The default value is **False**. If you set this property to **True**, you can see the parent page in the navigation.
 
-The system displays the children pages only up to the level you have selected in the dropdown box.
-For example, if you have selected 2, the system displays only top level pages and their children.
-
-4.Select the template used for the navigation.
-
-In Template dropdown box, choose one of the following:
-
-* Horizontal
-
-The system displays links to the pages horizontally (one next to the other).
-
-* Vertical
-
-The system displays links to the pages vertically. There is no hierarchy.
-
-* Tabs
-
-The system displays links to the pages horizontally. If you select a parent page or a group page, the system displays all children pages in a tabstrip.
-
-* Sitemap
-
-The system displays links to top level pages horizontally. If a top level page is a parent page or a group page, containing other pages, they are displayed in a column below their parent page. Only the first two levels of hierarchy are displayed.
-
-5.Responsive design
-
-You can apply responsive design for the Navigation widget only. This way its appearance will be different for different devices, used to view the website. See for more information.
-
-6.Apply additional Css classes to the Navigation widget.
-
-You do this by specifying the class names under the More options section.
-
-###Advanced properties
-
-You can specify additional properties to the control by clicking the Advanced button in the designer. 
-
-1.CssClass
-
-If you specify any css class in the Simple view, the value will be copied in the Advanced view.
-
-2.LevelsToInclude
-
-If you specify any value different that 1 in the Simple view, it will be copied in the Advanced view.
-
-3.SelectionMode
-
-This property reflects the value that is selected from the Display section in Simple view. Possible values:
-
-- TopLevelPages
-- CurrentPageChildren
-- CurrentPageSiblings
-
-4.ShowParentPage
-
-Default value is False. When set to True, you will be able to see the parent page in the navigation.
-
-5.TemplateName
-
-Reflects the selection in the Template dropdown in the Simple view.
+* *TemplateName*
+Reflects your selection in the *Template* dropdown menu in the *Simple view* of the widget.
