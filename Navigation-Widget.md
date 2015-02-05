@@ -27,15 +27,14 @@ To do this, after you place the *Navigation* widget on your page, you must perfo
         * In the treeview, select the checkboxes next to the pages that you want to be part of the navigation.  
         * When finished, click _Done selecting_.
 
-3. For navigation templates that have more than one level of navigation, you can setup the depth of the navigation nodes:
-To do this, under *Levels to include*, choose one of the following options:
+3. For navigation templates that have more than one level of navigation, you can setup the depth of the navigation nodes. To do this, under *Levels to include*, choose one of the following options:
     * *All*  
     When you select a parent or a group page, the *Navigation* widget always displays its children pages as well.
     * *Number*  
     The *Navigation* widget displays the children pages only up to a level of your choice. Choose a level from the *Number* dropdown menu.
     For example, if you select 2, the system displays only the top two levels of navigation - the top pages and their immediate children.
 
-4. From the *Template* dropdown menu, select the template you want to used for displaying navigation:
+4. From the *Template* dropdown menu, select the template you want to use for displaying navigation:
 
     * *Horizontal*  
     Links to pages are displayed horizontally (one next to the other).
