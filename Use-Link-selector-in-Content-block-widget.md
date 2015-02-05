@@ -24,7 +24,6 @@ To set links, you use the *Insert hyperlink* button in the _Content block_ widge
      In *Email address* input field, enter the email address, which you want to reference to, for example, john@sitefinity.com.
 5. In the *Text to display* input field, enter the name of the link as you want it to be displayed on your webpage.
 	    By default, the word or phrase that you selected appears in the field.
-	    **NOTE**: If you are putting a link to an email address, this input field is not visible.
 6. If you are inserting a link to a website or a page, if you want the linked site or page to open in a separate window once clicked, select the *Open this link in a new window* checkbox.
 7. Click the *Insert link* button.
 
