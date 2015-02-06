@@ -36,9 +36,11 @@ The image below shows a library selector:
 3.	In your DesignerView.YourView.cshtml place the following element somewhere in the html:
 
  ```html
-<sf-list-selector sf-library-selector sf-media-type="images" sf-selected-item-id="properties.SelectedLibraryId.PropertyValue" sf-selected-item="properties.SelectedLibrary.PropertyValue"></sf-list-selector>
+<sf-list-selector sf-library-selector sf-media-type="images" sf-selected-item-id="selectedLibraryId" sf-selected-item="selectedLibrary" sf-provider="provider"></sf-list-selector>
  ```
-You use the attributes **sf-selected-item** and **sf-selected-item-id**  to access the selected value. If multiple selection of items is enabled, you must use  **sf-selected-items** and **sf-selected-ids**. For more information on multiple selection of items, see [Using a multiple items selector](https://github.com/Sitefinity/feather/wiki/Use-a-multiple-content-item-selector). **sf-media-type** is optional attribute and sets the required media type (images, videos, documents). The default value is images.
+**sf-media-type** is optional attribute and sets the required media type (images, videos, documents). The default value is images.
+
+You use the attributes **sf-selected-item** and **sf-selected-item-id**  to access the selected value. If multiple selection of items is enabled, you must use  **sf-selected-items** and **sf-selected-ids**. For more information on multiple selection of items, see [Using a multiple items selector](https://github.com/Sitefinity/feather/wiki/Use-a-multiple-content-item-selector).
 
 The values of **sfSelectedItemId** and **sfSelectedItem** attributes are scope properties that you must have added in your widgets controller:
 
