@@ -68,9 +68,9 @@ The _sfCollection_ directive emits a custom selection event in order to provide 
 `$scope.$on('sf-collection-item-selected', function (event, item) {
        });
 `
-### Creating a custom SfCollection template
+### Creating a custom sfCollection template
 
-Add the following code snippet in the markup of your custom _SfCollection_ template
+Add the following code snippet in the markup of your custom _sfCollection_ template
 
    ```html
 <div id="grid">
