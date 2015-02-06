@@ -1,4 +1,4 @@
-The Feather's diective sfFlatTaxonomyField provides you with the ability to select and create tags by typing the desired name in a text box.
+The Feather's directive *sfFlatTaxonomyField* provides you with the ability to select and create tags by typing the desired name in a text box.
 
 ## Adding the field
 To add the field to your page, please follow these steps:
@@ -18,9 +18,14 @@ To add the field to your page, please follow these steps:
 **Type** *Array*  
 **Binding** *Two way*  
 You can bind an array property to this attribute in order to get or set the selected tags.  
-Each element of the array contains *Id* and *Title* for each tag.
+Each object in the array contains *Id* and *Title* of the tag.
 
 **Attribute** *sf-autocomplete*  
 **Type** *Boolean*  
 **Binding** *One way*  
 If set to *true*, when you type in the text box a dropdown with suggested tags will appear.
+
+## Field's behavior
+* If you type a tag's name, it will be added next to the other selected tags.
+* You can remove selected tags by clicking on their *X* button or with the keyboard's *backspace*.
+* If you type a name of a tag that doesn't exist, it will be created in Sitefinity
