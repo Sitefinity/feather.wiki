@@ -6,7 +6,7 @@
 1. Go to Administration -> Modules & Services  
 1. Find Feather module, click its actions link and then click Install.
 
-### 2. Install latest version (optional)
+### 2. Install the latest version (optional)
 Since Feather is released weekly, the version shipped with Sitefinity that you just activated is already out of date. To install the latest version, do the following:
 ##### Add a custom nuget feed in VisualStudio
 1. In VS open Tools -> Options -> NuGet Package Manager -> Package Sources  
