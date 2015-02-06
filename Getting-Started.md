@@ -1,22 +1,31 @@
-## Prerequisites
+### Prerequisites
 1. Sitefinity 7.3
 2. Visual Studio 2010, 2012 or 2013
 
-## Install Feather Module in Sitefinity
-Go to Administration -> Modules & Services.
-Find Feather module, click its actions link and then click Install.
+### Install Feather Module in Sitefinity
+1. Go to Administration -> Modules & Services  
+1. Find Feather module, click its actions link and then click Install.
 
-## Install latest version (optional)
+### Install latest version (optional)
 Since Feather is released weekly, the version shipped with Sitefinity that you just activated is already out of date. To install the latest version, do the following:
-### Add a custom nuget feed in VisualStudio
-1. In VS open Tools -> Options -> NuGet Package Manager -> Package Sources
+##### Add a custom nuget feed in VisualStudio
+1. In VS open Tools -> Options -> NuGet Package Manager -> Package Sources  
 2. Add new package source: Name: Sitefinity NuGet Repository | Source: http://nuget.sitefinity.com/nuget
 
-### Install Feather Nuget package
+##### Install Feather Nuget package
 1. Open your Sitefinity project in Visual Studio
 2. Right-click SitefinityWebApp -> Manage Nuget Packages.. -> Sitefinity Nuget Repository
 3. Install package **Telerik.Sitefinity.Feather**
 4. Build your project
+
+### Verify the installation
+1. Go to **Pages** in Sitefinity backend and click "Create a page".
+2. Click on **Select another template** button.
+3. If Feather was successfully installed, you should see 3 new templates in the "Custom templates" section - Bootstrap.default, SemanticUI.default and Foundation.default
+
+### What's next?
+1. [Start working with widgets and widget templates](Work-with-widget-templates) or explore other topics related to [[Frontend development]]
+2. Create a **Hello World** widget or explore other topics related to [[MVC Development]]
 
 ## For developing standalone components
 [Install Feather Standalone as a Nuget Package](Install-Feather-Standalone-as-a-Nuget-Package)
