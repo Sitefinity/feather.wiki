@@ -17,7 +17,7 @@ To add the field to your page, please follow these steps:
 **Attribute** *sf-model*  
 **Type** *Array*  
 **Binding** *Two way*  
-You can bind an array property to this attribute to get or set the selected tags.  
+You can bind an array property to this attribute in order to get or set the selected tags.  
 Each element of the array contains *Id* and *Title* for each tag.
 
 **Attribute** *sf-autocomplete*  
