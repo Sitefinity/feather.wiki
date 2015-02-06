@@ -57,7 +57,7 @@ The following article demonstrates how to use _Feather_'s _sfCollection_ directi
     * _sf-deselectable_  
     Specifies if the selected item should be removed from the array of selected items. Set this value to _true_ if you want to remove the item from collection.
     * _sf-template-url_  
-    The _sfCollection_ directive doesn’t expose any visual representation by default. You must provide a value for the _sf-template-url_ attribute in order to set the html template view. For example, if your template view is named **SfCollectionTemplate.html** and it's located in the same folder as the **DesignerView._YourView_.cshtml**, the value of the attribute should look like `sf-template-url="SfCollectionTemplate.html"`. 
+    The _sfCollection_ directive doesn’t expose any visual representation by default. You must provide a value for the _sf-template-url_ attribute in order to set the html template view. For example, if your template view is named **SfCollectionTemplate.html** and it's located in the same folder as the **DesignerView._YourView_.cshtml**, the value of the attribute should look like `sf-template-url="SfCollectionTemplate.html"`. For more information, see (Creating a custom SfCollection template)[#creating-a-custom-sfcollection-template]
     
 ### Subscribing to a selection event
 
