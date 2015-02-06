@@ -24,7 +24,7 @@ Since Feather is released weekly, the version shipped with Sitefinity that you j
 3. If Feather was successfully installed, you should see 3 new templates in the "Custom templates" section - Bootstrap.default, SemanticUI.default and Foundation.default
 
 ### 4. What's next?
-1. [Start working with widgets and widget templates](Work-with-widget-templates) or explore other topics related to [[Frontend development]]
+1. Start working with [widgets and widget templates](Work-with-widget-templates) or explore other topics related to [[Frontend development]]
 2. Create a **Hello World** widget or explore other topics related to [[MVC Development]]
 
 ## For developing standalone components
