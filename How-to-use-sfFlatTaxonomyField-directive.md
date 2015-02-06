@@ -23,4 +23,4 @@ Each element of the array contains *Id* and *Title* for each tag.
 **Attribute** *sf-autocomplete*  
 **Type** *Boolean*  
 **Binding** *One way*  
-If set to *true*, when you type in the rendered text box a dropdown with suggested tags will appear.
+If set to *true*, when you type in the text box a dropdown with suggested tags will appear.
