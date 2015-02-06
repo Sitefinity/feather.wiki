@@ -38,8 +38,9 @@ The image below shows a library selector:
  ```html
 <sf-list-selector sf-library-selector sf-media-type="images" sf-selected-item-id="properties.SelectedLibraryId.PropertyValue" sf-selected-item="properties.SelectedLibrary.PropertyValue"></sf-list-selector>
  ```
-
 You use the attributes **sf-selected-item** and **sf-selected-item-id**  to access the selected value. If multiple selection of items is enabled, you must use  **sf-selected-items** and **sf-selected-ids**. For more information on multiple selection of items, see [Using a multiple items selector](https://github.com/Sitefinity/feather/wiki/Use-a-multiple-content-item-selector). 
+
+The values of sfSelectedItemId and sfSelectedItem attributes are scope properties that you must have added in your widgets controller:
 
 <pre lang="c#"><code>
 public string SelectedLibraryId
