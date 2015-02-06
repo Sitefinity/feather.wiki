@@ -60,7 +60,7 @@ public string Link
 Add the following code in your designer's controller: 
 
 ```js
-designerModule.controller('YourView', ['$scope', 'propertyService', 'sfLinkService', function ($scope, propertyService, linkService) {
+designerModule.controller('YourViewCtrl', ['$scope', 'propertyService', 'sfLinkService', function ($scope, propertyService, linkService) {
 	$scope.feedback.showLoadingIndicator = true;
 
 	//Makes call to the controlPropertyService to get the properties for the widgets.
