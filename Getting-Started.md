@@ -1,9 +1,13 @@
-Sitefinity Feather introduces a modern, convention-based, mobile-first UI framework for Telerik Sitefinity CMS. It allows developers to build mobile-ready sites using their favorite frameworks and includes MVC stock widgets, an AngularJS widget designer framework, Boostrap, Foundation and Semantic UI support, and more. 
+## Prerequisites
+1. Sitefinity 7.3
+2. Visual Studio 2010, 2012 or 2013
 
-## For Sitefinity 7.3 projects
+## Install Feather Module in Sitefinity
+Go to Administration -> Modules & Services.
+Find Feather module, click its actions link and then click Install.
 
-1. [Activate Feather Module](Activate-Feather-Module)
-2. [Install the latest version](Install-Feather-as-a-Nuget-Package)
+## Install latest version
+Since Feather is released weekly, the version shipped with Sitefinity that you just activated is already out of date. To install the latest version, do the following:
 
 ## For developing standalone components
 [Install Feather Standalone as a Nuget Package](Install-Feather-Standalone-as-a-Nuget-Package)
