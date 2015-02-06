@@ -29,16 +29,16 @@ The following article demonstrates how to use _Feather_'s _sfInfiniteScroll_ dir
 4. Add the following code in your designer's controller:
     ```Javascript
 designerModule.controller('YourViewCtrl', ['$scope', 'propertyService', function ($scope, propertyService, $log) {
-	$scope.items = [];
-
-	$scope.loadMore = function () {
-		var count = $scope.items.length;
-		for (var i = count; i < count + 20; i++) {
-			$scope.items.push(i);
-		}
-	};
-
-	$scope.loadMore();
+    	$scope.items = [];
+    
+    	$scope.loadMore = function () {
+    		var count = $scope.items.length;
+    		for (var i = count; i < count + 20; i++) {
+    			$scope.items.push(i);
+    		}
+    	};
+    
+    	$scope.loadMore();
 }]);
     ```
     The code above generates 20 sequential numbers, that are added to the items collection, each time the element with an infinite scroll is scrolled to the bottom. In a real world scenario, this function can call a service and load data asynchronously.
