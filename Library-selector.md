@@ -59,4 +59,4 @@ public string SelectedLibrary
 }
 </code></pre>
 
-Use the sf-provider attribute to select with which provider you want to work. The attribute value must be a property in your scope that contains the name of the provider.
+Use the **sf-provider** attribute to select with which provider you want to work. The attribute value must be a property in your scope that contains the name of the provider.
