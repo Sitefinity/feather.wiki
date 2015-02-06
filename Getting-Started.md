@@ -27,8 +27,10 @@ Since Feather is released weekly, the version shipped with Sitefinity that you j
 1. Start working with [widgets and widget templates](Work-with-widget-templates) or explore other topics related to [[Frontend development]]
 2. Create a [Hello World widget](Create-a-“Hello-World”-MVC-widget-in-a-separate-assembly) or explore other topics related to [[MVC Development]]
 
-## For developing standalone components
-[Install Feather Standalone as a Nuget Package](Install-Feather-Standalone-as-a-Nuget-Package)
 
-## Troubleshooting
-If you installed Feather or Sitefinity as a nuget package, it is possible that you'll encounter some errors. For more details, please see the [Troubleshooting Guide](Troubleshooting-Guide)
+### 5. Other
+##### For developing standalone components
+If you want to develop widgets in a non-Sitefinity project you need to install **Telerik.Sitefinity.Feather.Standalone** nuget package. The difference to the regular Feather package is that the standalone has a dependency to Telerik.Sitefinity.All. 
+
+##### Troubleshooting
+If your Sitefinity version is higher than 7.3.5600 and you installed Feather as a nuget package, it is possible that you'll encounter some errors. For more details, please see the [Troubleshooting Guide](Troubleshooting-Guide)
