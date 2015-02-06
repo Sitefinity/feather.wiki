@@ -1,6 +1,6 @@
 The following article demonstrates how to use _Feather_'s _sfCollection_ directive in your custom designer. This directive can display a collection of items and provides the functionality to select single or multiple of those items.  
 
-### Adding a sfCollection
+### Adding a generic collection directive
 1. In your **DesignerView._YourView_.json** file you have to add a **scripts** array. The content of the file should be similar to:
 
     ```json
@@ -59,7 +59,7 @@ The following article demonstrates how to use _Feather_'s _sfCollection_ directi
     * _sf-template-url_  
     The _sfCollection_ directive doesn’t expose any visual representation by default. You must provide a value for the _sf-template-url_ attribute in order to set the html template view. For example, if your template view is named **SfCollectionTemplate.html** and it's located in the same folder as the **DesignerView._YourView_.cshtml**, the value of the attribute should look like:  
     `sf-template-url="SfCollectionTemplate.html"`  
-    For more information, see [Creating a custom SfCollection template](Use-of-sfCollection-directive#creating-a-custom-sfcollection-template).
+    For more information, see [Creating a custom SfCollection template](https://github.com/Sitefinity/feather-docs/wiki/Use-a-generic-collection-directive#creating-a-custom-template).
     
 ### Subscribing to a selection event
 
@@ -68,7 +68,7 @@ The _sfCollection_ directive emits a custom selection event in order to provide 
 `$scope.$on('sf-collection-item-selected', function (event, item) {
        });
 `
-### Creating a custom sfCollection template
+### Creating a custom template
 
 Add the following code snippet in the markup of your custom _sfCollection_ template
 
