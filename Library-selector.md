@@ -2,7 +2,7 @@ This tutorial demonstrates how to add a library selector in a widget designer's 
 
 The image below shows a library selector:
 
-![Image title](Documentation/Images/librarySelector.PNG)
+![Image title](Documentation/Images/librarySelector.png)
 
 ### Adding a library selector
 
