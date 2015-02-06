@@ -28,7 +28,7 @@ The following article demonstrates how to use _Feather_'s _sfInfiniteScroll_ dir
     **NOTE**: The height of the element must be limited in order for a scroll to appear.
 4. Add the following code in your designer's controller:
     ```Javascript
-designerModule.controller('YourViewCtrl', ['$scope', 'propertyService', function ($scope, propertyService, $log) {
+designerModule.controller('YourViewCtrl', ['$scope', 'propertyService', function ($scope, propertyService) {
     	$scope.items = [];
     
     	$scope.loadMore = function () {
