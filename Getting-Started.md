@@ -2,7 +2,8 @@ Sitefinity Feather introduces a modern, convention-based, mobile-first UI framew
 
 ## For Sitefinity 7.3 projects
 
-[Activate Feather Module](Activate-Feather-Module)
+1. [Activate Feather Module](Activate-Feather-Module)
+2. [Install the latest version from Nuget](Install-Feather-as-a-Nuget-Package)
 
 ## For developing standalone components
 [Install Feather Standalone as a Nuget Package](Install-Feather-Standalone-as-a-Nuget-Package)
