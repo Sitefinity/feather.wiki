@@ -111,7 +111,7 @@
 <a href="Use-a-Link-selector">Link selector</a><br>
 <a href="Use-a-single-content-item-selector">Use a single content item selector</a><br>
 <a href="Use-a-multiple-content-item-selector">Use a multiple content item selector</a><br>
-<a href="Use-a-sfCollection-directive">Use content selectors in your frontend pages</a><br>
+
 <a href="List-of-selectors-scripts">List of selectors scripts</a>  </p>
 </blockquote>
 </td>
@@ -119,12 +119,11 @@
 <td valign="top">
 <p><strong>Use Custom Directives</strong><br>
 <blockquote>
-<a href="sfInfiniteScroll-directive">Infinite scroll directive</a><br>  
-<a href="Media-filter-directives">Media filter directives</a><br>  
-<a href="Generic-items-tree-directive">Generic items tree directive</a><br>
-<a href="Sort-box-directive">Sort box directive</a><br>
-<a href="Use-a-sfCollection-directive">Collection directive</a><br>
-<a href="Search-box-directive">Search box directive</a><br>
+<a href="Use-a-generic-collection-directive">Collection directive</a><br>
+<a href="Use-a-generic-tree-directive">Tree directive</a><br>
+<a href="Use-a-sort-box-directive">Sort box directive</a><br>
+<a href="Use-a-search-box-directive">Search box directive</a><br>
+<a href="Use-an-infinite-scroll-directive">Infinite scroll directive</a><br>  
 </blockquote>
 </p>
 </td>
