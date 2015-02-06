@@ -1,0 +1,56 @@
+This tutorial demonstrates how to add a library selector in a widget designer's view. For more information on Libraries, see [Libraries](http://docs.sitefinity.com/overview-libraries). For more detailed information on selectors in Feather,  see the basic principles of [using a content selector](https://github.com/Sitefinity/feather/wiki/Use-a-single-content-item-selector).
+
+The image below shows a library selector:
+
+![Image title](Documentation/Images/librarySelector.PNG)
+
+### Adding a library selector
+
+1. In your **DesignerView.YourView.json ** file you have to add a **scripts **array. The content of the file should be similar to:
+
+    ```json
+{
+"priority": 1,
+  "scripts": [
+  "Mvc/Scripts/Angular/angular-resource.min.js",
+  "client-components/selectors/common/sf-services.js",
+  "client-components/selectors/common/sf-selectors.js",
+  "client-components/selectors/common/sf-items-tree.js",
+  "client-components/selectors/common/sf-list-selector.js",
+  "client-components/selectors/common/sf-selected-items-view.js",
+  "client-components/selectors/media/sf-media-service.js",
+  "client-components/selectors/libraries/sf-library-selector.js"
+  ]
+}
+    ```
+
+**NOTE:** For more information on the scripts that you must load, see [List of selectors scripts](https://github.com/Sitefinity/feather/wiki/List-of-selectors-scripts).
+
+2.	In your designerview-yourview.js place the following snippet right before the definition of your custom view controller:
+
+ ```js
+	var designerModule = angular.module('designer');
+	angular.module('designer').requires.push('sfSelectors');
+```
+
+3.	In your DesignerView.YourView.cshtml place the following element somewhere in the html:
+
+ ```html
+<sf-list-selector sf-library-selector sf-media-type="images" sf-selected-item-id="properties.SelectedLibraryId.PropertyValue" sf-selected-item="properties.SelectedLibrary.PropertyValue"></sf-list-selector>
+ ```
+
+You use the attributes **sf-selected-item** and **sf-selected-item-id**  to access the selected value. If multiple selection of items is enabled, you must use  **sf-selected-items** and **sf-selected-ids**. For more information on multiple selection of items, see [Using a multiple items selector](https://github.com/Sitefinity/feather/wiki/Use-a-multiple-content-item-selector). 
+
+<pre lang="c#"><code>
+public string SelectedLibraryId
+{
+    get;
+    set;
+}
+
+public string SelectedLibrary
+{
+    get;
+    set;
+}
+</code></pre>
