@@ -7,6 +7,7 @@ The following tutorial guides you through the steps of creating a new Feather MV
 When Feather is installed Details and Index controller actions have a special meaning. 
 
 **[Implement action that filters by category or tag] (How-to-implement-action-that-filters-by-category-or-tag)**  
+Learn how to implement filtering by category or tag in the URL
 
 **[Get localized data] (Helper-methods-for-getting-localized-data)**  
 The MVC widgets in Feather provide full support for localization and allows you to configure the localizable resources through resource files.
