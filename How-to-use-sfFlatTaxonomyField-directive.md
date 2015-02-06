@@ -10,5 +10,17 @@ To add the field to your page, please follow these steps:
 
 2. Drop the directive's tag in your designer
     ``` html
-<sf-flat-taxonomy-field sf-model='selectedTags' sf-autocomplete='true'></sf-flat-taxonomy-field>
+<sf-flat-taxonomy-field sf-model='selectedTags'></sf-flat-taxonomy-field>
     ```
+
+### Directive's API
+**Attribute** *sf-model*  
+**Type** *Array*  
+**Binding** *Two way*  
+You can bind an array property to this attribute to get or set the selected tags.  
+Each element of the array contains *Id* and *Title* for each tag.
+
+**Attribute** *sf-autocomplete*  
+**Type** *Boolean*  
+**Binding** *One way*  
+If set to *true*, when you type in the rendered text box a dropdown with suggested tags will appear.
