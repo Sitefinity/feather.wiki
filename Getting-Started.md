@@ -25,7 +25,7 @@ Since Feather is released weekly, the version shipped with Sitefinity that you j
 
 ### 4. What's next?
 1. Start working with [widgets and widget templates](Work-with-widget-templates) or explore other topics related to [[Frontend development]]
-2. Create a **Hello World** widget or explore other topics related to [[MVC Development]]
+2. Create a [Hello World widget](Create-a-“Hello-World”-MVC-widget-in-a-separate-assembly) or explore other topics related to [[MVC Development]]
 
 ## For developing standalone components
 [Install Feather Standalone as a Nuget Package](Install-Feather-Standalone-as-a-Nuget-Package)
