@@ -1,4 +1,4 @@
-Once you install _Feather_ and choose a frontend framework to use for your website, you can start writing CSS files in the package folder of the respective framework. Another option is to duplicate the package folder of the framework and start working there. Choosing the latter option, however, can affect the upgrade process later on, so make sure you get acquainted with this article: [Upgrade a Feather package](Using-a-framework-package#upgrading-a-feather-package).
+Once you install _Feather_ and choose a frontend framework to use for your website, you can start writing CSS files in the package folder of the respective framework. Another option is to duplicate the package folder of the framework and start working there. Choosing the latter option, however, can affect the upgrade process later on, so make sure you get acquainted with this article: [Upgrade a Feather package](Use-a-framework-package#upgrading-a-feather-package).
 
 #### Use the GruntJS infrastructure
 _Feather_ uses the _GruntJS_ infrastructure, which is a _NodeJS_-based task runner used for automating the frontend workflow. For more information, see http://gruntjs.com/.
