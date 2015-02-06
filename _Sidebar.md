@@ -2,7 +2,6 @@
 [**Getting Started**](getting-started)  
 [**Upgrade Instructions**](upgrade-instructions)  
 [**What's new**](https://github.com/Sitefinity/feather/releases/latest)  
-[**Frontend development**](Frontend-development)  
 [**FAQ**](FAQ)
 
 ***
