@@ -1,12 +1,12 @@
-### 0. Prerequisites
+### 0 Prerequisites
 1. Sitefinity 7.3
 2. Visual Studio 2010, 2012 or 2013
 
-### 1. Install Feather Module in Sitefinity
+### 1 Install Feather Module in Sitefinity
 1. Go to Administration -> Modules & Services  
 1. Find Feather module, click its actions link and then click Install.
 
-### 2. Install the latest version (optional)
+### 2 Install the latest version (optional)
 Since Feather is released weekly, the version shipped with Sitefinity that you just activated is already out of date. You can install the latest version from Sitefinity public nuget feed:
 ##### 2.1 Add a custom nuget feed in VisualStudio
 1. In VS open Tools -> Options -> NuGet Package Manager -> Package Sources  
@@ -18,17 +18,17 @@ Since Feather is released weekly, the version shipped with Sitefinity that you j
 3. Install package **Telerik.Sitefinity.Feather**
 4. Build your project
 
-### 3. Verify the installation
+### 3 Verify the installation
 1. Go to **Pages** in Sitefinity backend and click "Create a page".
 2. Click on **Select another template** button.
 3. If Feather was successfully installed, you should see 3 new templates in the "Custom templates" section - Bootstrap.default, SemanticUI.default and Foundation.default
 
-### 4. What's next?
+### 4 What's next?
 1. Start working with [widgets and widget templates](Work-with-widget-templates) or explore other topics related to [[Frontend development]]
 2. Create a [Hello World widget](Create-a-“Hello-World”-MVC-widget-in-a-separate-assembly) or explore other topics related to [[MVC Development]]
 
 
-### 5. Other
+### 5 Other
 ##### For developing standalone components
 If you want to develop widgets in a non-Sitefinity project you need to install **Telerik.Sitefinity.Feather.Standalone** nuget package. The difference to the regular Feather package is that the standalone has a dependency to Telerik.Sitefinity.All. 
 
