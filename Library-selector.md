@@ -1,4 +1,4 @@
-This tutorial demonstrates how to add a library selector in a widget designer's view. For more information on Libraries, see [Libraries](http://docs.sitefinity.com/overview-libraries). For more detailed information on selectors in Feather,  see the basic principles of [using a content selector](https://github.com/Sitefinity/feather/wiki/Use-a-single-content-item-selector). You can use the optional attribute sf-media-type to set the required media type (images, videos, documents). The default value is images.
+This tutorial demonstrates how to add a library selector in a widget designer's view. For more information on Libraries, see [Libraries](http://docs.sitefinity.com/overview-libraries). For more detailed information on selectors in Feather,  see the basic principles of [using a content selector](https://github.com/Sitefinity/feather/wiki/Use-a-single-content-item-selector).
 
 The image below shows a library selector:
 
