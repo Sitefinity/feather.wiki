@@ -1,4 +1,4 @@
-The Feather's directive *sfFlatTaxonField* provides you with the ability to select and create tags by typing the desired name in a text box.
+The Feather's directive *sfFlatTaxonField* provides you with the ability to select and create taxons by typing the desired name in a text box.
 
 ## Adding the field
 To add the field to your page, please follow these steps:
