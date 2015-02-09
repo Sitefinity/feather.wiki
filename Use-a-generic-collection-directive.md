@@ -45,18 +45,19 @@ You use the _Feather_ **sfCollection** directive when you create a custom design
        sf-deselectable="[false/true]"
        sf-template-url="[path to your template]"></sf-collection>
     ```
-  In the code above, the **sf-collection** tag exposes the following attributes:
+  The **sf-collection** tag exposes the following attributes:
     * **sf-data**  
     Represents the items loaded by the **sfCollection** directive. This is a required attribute.
     * **sf-model**  
-    Provides the selected item or items when in single or multiple selection mode, respectively.  
-    ***sf-multiselect**  
-Configures the directive in single or multiple selection mode. This attribute is optional.
+    Provides the selected item or items when in single or multiple selection mode, respectively.
+    * **sf-multiselect**  
+Configures the directive in single or multiple selection mode. This attribute is optional.  
+
     * **sf-identifier**  
-    Specifies which property value is to be exposed in the **sf-model** collection. If you do not specify this attribute, the *sfCollection* directive initializes this property to **Id**. 
+    Specifies which property value is to be exposed in the **sf-model** collection. If you do not specify this attribute, the *sfCollection* directive initializes this property to **Id**.
     * **sf-deselectable**  
     Specifies whether the selected item must be removed from the array of selected items. Set this value to **true** if you want to remove the item from the collection.
-    * **sf-template-url** 
+    * **sf-template-url**  
     By default, the **sfCollection** directive does not expose any visual representation. To set the HTML template view, you must provide value for the **sf-template-url** attribute. For example, if your template view is named **SfCollectionTemplate.html** and it is located in the same folder as the **DesignerView._YourView_.cshtml**, the value of the attribute looks similar to this:  
     `sf-template-url="SfCollectionTemplate.html"`  
     For more information, see [Create custom templates](Use-a-generic-collection-directive#creating-a-custom-template).
