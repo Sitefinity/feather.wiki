@@ -1,13 +1,12 @@
-Anchor is specific place in the page, where you can link to. 
-Anchors are generally used when you create pages with considerable amounts of text (like FAQ list).
-For example you would have a list of links at the top of the page linking to the anchors that have been inserted in the text.
+You use anchor hyperlinks to point the reader to a specific place in a text or webpage. Once the user clicks on the hyperlink, he is taken to that specific place in tyhe webpage or text.  
 
-**To link to an anchor you need to:**
+You use anchors when you create pages with considerable amounts of text. For example, you can use anchors in a FAQ list where you can put on top of the page a list with anchor links to each of the questions, to which you have inserted links.
 
-1) Insert an anchor - in html mode you should add an id attribute to the element, that  you would like to link to.
+To insert anchor links in text:
 
+1. Open the text or page in HTML mode.
+2. Add an ID attribute to the element that you want to link to. For example:
 `<h3 id="form">Contact form</h3>`
 
-2) Insert a link to anchor
-
+3. Insert a hyperlink to the anchor you just created. For example:
 `<a href="#form">Contact us</a>`
