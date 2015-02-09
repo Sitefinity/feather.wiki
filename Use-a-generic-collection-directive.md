@@ -1,7 +1,7 @@
-The following article demonstrates how to use _Feather_'s _sfCollection_ directive in your custom designer. This directive can display a collection of items and provides the functionality to select single or multiple of those items.  
+You use the _Feather_ **sfCollection** directive when you create a custom designer for  a widget. The directive enables you to display a collection of items and provides you with the functionality to select single or multiple of those items. 
 
-### Adding a generic collection directive
-1. In your **DesignerView._YourView_.json** file you have to add a **scripts** array. The content of the file should be similar to:
+### Add generic collection directive
+1. In your **DesignerView._YourView_.json** file, add a **scripts** array. As a result, the file content looks similar to the following:
 
     ```json
 {
@@ -14,13 +14,13 @@ The following article demonstrates how to use _Feather_'s _sfCollection_ directi
 }
     ```
 
-2. In your designerview-_yourview_.js place the following snippet right before the definition of your custom view controller:
+2. In your **DesignerView._YourView.js** file, right before the definition of your custom view controller, place the following code:
 
     ```js
     angular.module('designer').requires.push('sfCollection');
     ```
 
-3. Your designer controller may expose the following scope items in order to bind them to the 'sfCollection'.
+3. Your designer controller exposeс the following scope items, so that it binds them to the **sfCollection** directive.
 
   ```js
      angular.module('designer')
@@ -34,7 +34,7 @@ The following article demonstrates how to use _Feather_'s _sfCollection_ directi
                        }]);
     ```
 
-4. In your **DesignerView._YourView_.cshtml** place the following tag where you want to render the _sfCollection_:
+4. In your **DesignerView._YourView_.cshtml** file, place the following tag where you want to render the **sfCollection** directive:
 
     ```html
 <sf-collection 
@@ -45,32 +45,33 @@ The following article demonstrates how to use _Feather_'s _sfCollection_ directi
        sf-deselectable="[false/true]"
        sf-template-url="[path to your template]"></sf-collection>
     ```
-  The _sf-collection_ tag exposes the following attributes:
-    * _sf-data_  
-    Represents the items loaded by the _sfCollection_ directive. This attribute is required.
-    * _sf-model_  
-    Provides the selected item or items when in single or multi select mode, respectively.  
-    * _sf-multiselect_  
-    Used to configure the directive in single or multiple selection mode. This attribute is optional.
-    * _sf-identifier_  
-    Specifies which property value is to be exposed in the _sf-model_ collection. If this attribute is not specified the _sfCollection_ directive initialize this property to _Id_. 
-    * _sf-deselectable_  
-    Specifies if the selected item should be removed from the array of selected items. Set this value to _true_ if you want to remove the item from collection.
-    * _sf-template-url_  
-    The _sfCollection_ directive doesn’t expose any visual representation by default. You must provide a value for the _sf-template-url_ attribute in order to set the html template view. For example, if your template view is named **SfCollectionTemplate.html** and it's located in the same folder as the **DesignerView._YourView_.cshtml**, the value of the attribute should look like:  
+  In the code above, the **sf-collection** tag exposes the following attributes:
+    * **sf-data**  
+    Represents the items loaded by the **sfCollection** directive. This is a required attribute.
+    * **sf-model**  
+    Provides the selected item or items when in single or multiple selection mode, respectively.  
+    ***sf-multiselect**  
+Configures the directive in single or multiple selection mode. This attribute is optional.
+    * **sf-identifier**  
+    Specifies which property value is to be exposed in the **sf-model** collection. If you do not specify this attribute, the *sfCollection* directive initializes this property to **Id**. 
+    * **sf-deselectable**  
+    Specifies whether the selected item must be removed from the array of selected items. Set this value to **true** if you want to remove the item from the collection.
+    * **sf-template-url** 
+    By default, the **sfCollection** directive does not expose any visual representation. To set the HTML template view, you must provide value for the **sf-template-url** attribute. For example, if your template view is named **SfCollectionTemplate.html** and it is located in the same folder as the **DesignerView._YourView_.cshtml**, the value of the attribute looks similar to this:  
     `sf-template-url="SfCollectionTemplate.html"`  
-    For more information, see [Creating a custom template](Use-a-generic-collection-directive#creating-a-custom-template).
+    For more information, see [Create custom templates](Use-a-generic-collection-directive#creating-a-custom-template).
     
-### Subscribing to a selection event
+### Subscribe to selection event
 
-The _sfCollection_ directive emits a custom selection event in order to provide notification when item is selected. Use the following code in your desinger's controller in order to subscribe to the event:
+To provide notification when item is selected, the **sfCollection** directive emits a custom selection event. To subscribe to the selection event, use the following code in your desinger's controller:
 
 `$scope.$on('sf-collection-item-selected', function (event, item) {
        });
 `
-### Creating a custom template
+### Create custom template
 
-Add the following code snippet in the markup of your custom _sfCollection_ template
+In the markup of your custom **sfCollection** template, add the following code snippet:
+
 
    ```html
 <div id="grid">
@@ -101,10 +102,11 @@ Add the following code snippet in the markup of your custom _sfCollection_ templ
 </style>
 ```
 
-The _sfCollection_’s scope provides two addition methods for switching between ‘Grid’ and ‘List’ mode:
-* switchToGrid()
-* switchToList()  
+The **sfCollection** directive’s scope provides 2 additional methods for switching between the _Grid_ and _List_ modes:
 
-In order to utilize this functionality you must provide two CSS styles in the custom _sfCollection_ template:
-* _sf-collection-grid_ - the CSS apllied when _sfCollection_’s is in 'Grid' mode 
-* _sf-collection-list_ - the CSS apllied when _sfCollection_’s is in 'List' mode. 
+* **switchToGrid()**
+* **switchToList()**  
+
+To use these 2 methods, you must provide 2 CSS files in the custom **sfCollection** template:
+* **sf-collection-grid** - the CSS applied when **sfCollection** is in _Grid_ mode 
+* **sf-collection-list** - the CSS applied when **sfCollection** is in _List_ mode. 
