@@ -25,6 +25,11 @@ Each element in the array contains *Id* of the taxon.
 **Binding** *One way*  
 Contains the id of the taxonomy.
 
+**Attribute** *sf-provider*  
+**Type** *String*  
+**Binding** *One way*  
+Contains the taxonomy provider.
+
 **Attribute** *sf-enable-auto-complete*  
 **Type** *Boolean*  
 **Binding** *One way*  
