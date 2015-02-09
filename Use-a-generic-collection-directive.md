@@ -60,7 +60,7 @@ Configures the directive in single or multiple selection mode. This attribute is
     * **sf-template-url**  
     By default, the **sfCollection** directive does not expose any visual representation. To set the HTML template view, you must provide value for the **sf-template-url** attribute. For example, if your template view is named **SfCollectionTemplate.html** and it is located in the same folder as the **DesignerView._YourView_.cshtml**, the value of the attribute looks similar to this:  
     `sf-template-url="SfCollectionTemplate.html"`  
-    For more information, see [Create custom templates](Use-a-generic-collection-directive#creating-a-custom-template).
+    For more information, see [Create custom templates](Use-a-generic-collection-directive#create-custom-template).
     
 ### Subscribe to selection event
 
