@@ -1,38 +1,6 @@
-The 'sfSortBox' directive provides functionality for displaying sort options.
+You use Feather **sfSortBox** directive when you create custom designers for your widgets. This directive provides functionality for displaying sort options. 
 
-## Attributes
-
-#### sf-sort-options
-  The 'sf-sort-options' attribute accepts an array variable that contains the sort options. By default there are four sort options ("Last created first" - "DateCreated DESC"; "Last modified first" - "LastModified DESC"; "Title (A-Z)" - "Title ASC"; "Title (Z-A)" - "Title DESC")
-
-#### sf-model
-  The 'sf-model' attribute accepts the scope variable that will have reference to the selected sort option value.
-
-## Usage:
-
-The sfSortBox is a directive with an [isolated scope](https://docs.angularjs.org/guide/directive#isolating-the-scope-of-a-directive) that is defined in a module with the same name (sfSortBox).
-
-Markup:
-```HTML
-   <div sf-sort-box sf-model="sortValue" sf-sort-options="sortItems"></div>
-```
-Angular JavaScript:
-```Javascript
-   scope.sortItems= [{
-                        title: 'Top rating',
-                        value: 'rating'
-                    }, {
-                        title: 'Most views',
-                        value: 'views'
-                    }];
-   scope.sortValue = scope.sortItems[0].value;
-```
-
-This example adds two choices to the sort box, which will be rendered as two options in a select element, having values rating and views. The selected value will be bound to our sortValue variable in the scope.
-
-## Adding sfSortBox in a designer view:
-
-For AngularJs to link the sfSortBox directive in your custom designer view the script of the directive has to be loaded and a dependency to the module has to be added.
+To add the sort box directive:
 
 1. In your **DesignerView.YourView.json** file you have to add a scripts array. The content of the file should be similar to:
 
@@ -44,9 +12,38 @@ For AngularJs to link the sfSortBox directive in your custom designer view the s
         ]
    }
    ```
+2. In your **designerview-yourview.js** place the following snippet right before the definition of your custom view controller:
 
-1. In your **designerview-yourview.js** place the following snippet right before the definition of your custom view controller:
    ```Javascript
    var designerModule = angular.module('designer');
    angular.module('designer').requires.push('sfSortBox');
    ```
+3. In your **DesignerView.YourView.cshtml** place the following tag where you want to render the **sfSortBox** directive:
+    ```HTML
+   <div sf-sort-box sf-model="sortValue" sf-sort-options="sortItems"></div>
+    ```  
+    The **sfSortBox** directive exposes the following attributes:
+    * **sf-sort-options**  
+    Accepts an array with sort options. If no value is provided for this attribute the **sfSortBox** directive uses the default sort options:  
+      * _Last created first_ - _DateCreated DESC_  
+      * _Last modified first_ - _LastModified DESC_  
+      * _Title (A-Z)_ - _Title ASC_  
+      * _Title (Z-A)_ - _Title DESC_  
+    * **sf-model**  
+  Accepts a scope variable that references the selected sort option value.
+  
+4. In your designer's controller, add the following code:
+    ```Javascript
+designerModule.controller('YourViewCtrl', ['$scope', function ($scope) {
+    	$scope.sortItems = [{
+    		title: 'Top rating',
+    		value: 'rating'
+    	}, {
+    		title: 'Most views',
+    		value: 'views'
+    	}];
+    
+    	$scope.sortValue = $scope.sortItems[0].value;
+}]);
+    ```
+    The code above assigns an array of custom sort options to the scoped variable **sortItems**. This adds two choice options to the sort box with values _rating_ and _views_, respectively. When selected, the value of the choice option is bound to the scope variable **sortValue**.
