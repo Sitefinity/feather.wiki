@@ -1,8 +1,10 @@
-The following article demonstrates how to use _Feather_'s _sfInfiniteScroll_ directive in your custom designer. This directive provides functionality for infinite scrolling through the items, as an alternative to paging. The implementation invokes a delegate when more data is needed. The _sfInfiniteScroll_ is a directive with an [isolated scope](https://docs.angularjs.org/guide/directive#isolating-the-scope-of-a-directive) that is defined in a module with the same name (_sfInfiniteScroll_).
+You use _Feather_ **sfInfiniteScroll** directive when you create custom designers for your widgets. This directive provides functionality for infinite scrolling through the items as an alternative to paging. 
 
-### Adding an infinite scroll directive
+When more data is required, the implementation of the directive invokes a delegate. The **sfInfiniteScroll** is a directive with an isolated scope that is defined in a module with the same name: **sfInfiniteScroll**. For more information, see [isolated scope](https://docs.angularjs.org/guide/directive#isolating-the-scope-of-a-directive).
 
-1. In your **DesignerView.YourView.json** file you have to add a scripts array. The content of the file should be similar to:
+To add the infinite scroll directive:
+
+1. In your **DesignerView.YourView.json** file, add a scripts array. As a result, the file content looks similar to this:
 
    ```JSON
    {
@@ -13,20 +15,20 @@ The following article demonstrates how to use _Feather_'s _sfInfiniteScroll_ dir
    }
    ```
 
-2. In your **designerview-yourview.js** place the following snippet right before the definition of your custom view controller:
+2. In your **DesignerView-YourView.js** file, right before the definition of your custom view controller, place the following code snippet:
    ```Javascript
    var designerModule = angular.module('designer');
    angular.module('designer').requires.push('sfInfiniteScroll');
    ```
-3. In your **DesignerView._YourView_.cshtml** place the following tag where you want to render the _sfInfiniteScroll_:
+3. In your **DesignerView._YourView_.cshtml** file, place the following tag where you want to render the **sfInfiniteScroll** directive:
 
     ```HTML
    <ul sf-infinite-scroll="loadMore()" style="height: 100px;">
       <li ng-repeat="item in items">{{item}}</li>
    </ul>
     ```
-    **NOTE**: The height of the element must be limited in order for a scroll to appear.
-4. Add the following code in your designer's controller:
+    **NOTE**: The height of the element must be limited in order for a scroll to be displayed.
+4. in your designer's controller, add the following code:
     ```Javascript
 designerModule.controller('YourViewCtrl', ['$scope', function ($scope) {
     	$scope.items = [];
@@ -41,4 +43,5 @@ designerModule.controller('YourViewCtrl', ['$scope', function ($scope) {
     	$scope.loadMore();
 }]);
     ```
-    The code above generates 20 sequential numbers, that are added to the items collection, each time the element with an infinite scroll is scrolled to the bottom. In a real world scenario, this function can call a service and load data asynchronously.
+    The code above generates 20 sequential numbers that are added to the items collection each time the element with an infinite scroll is scrolled to the bottom. 
+    In a more realistic scenario, this function can call a service and load data asynchronously.
