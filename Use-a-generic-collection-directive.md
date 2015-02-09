@@ -20,7 +20,7 @@ You use the _Feather_ **sfCollection** directive when you create a custom design
     angular.module('designer').requires.push('sfCollection');
     ```
 
-3. Your designer controller exposeс the following scope items, so that it binds them to the **sfCollection** directive.
+3. Your designer controller exposes the following scope items, so that it binds them to the **sfCollection** directive.
 
   ```js
      angular.module('designer')
