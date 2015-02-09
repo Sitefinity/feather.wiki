@@ -28,7 +28,7 @@ To add the infinite scroll directive:
    </ul>
     ```
     **NOTE**: The height of the element must be limited in order for a scroll to be displayed.
-4. in your designer's controller, add the following code:
+4. In your designer's controller, add the following code:
     ```Javascript
 designerModule.controller('YourViewCtrl', ['$scope', function ($scope) {
     	$scope.items = [];
