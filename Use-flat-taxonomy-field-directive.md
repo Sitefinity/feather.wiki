@@ -1,3 +1,5 @@
+### Note that the library selector is still beta. In other words this component is under development and is subject to change.
+
 The Feather's directive *sfFlatTaxonField* provides you with the ability to select and create taxons by typing the desired name in a text box.
 
 ## Adding the field
