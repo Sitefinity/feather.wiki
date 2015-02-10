@@ -39,8 +39,8 @@ The image below shows a library selector:
 <sf-list-selector sf-library-selector sf-media-type="images" sf-selected-item-id="selectedLibraryId" sf-selected-item="selectedLibrary" sf-provider="provider"></sf-list-selector>
  ```
 
-**sf-media-type** is optional attribute that sets the required media type (images, videos, documents). The default value is images.
-
+**sf-media-type** is optional attribute that sets the required media type (images, videos, documents). The default value is images, which is currently supported. Using of videos and documents is still in progress and will be available in the future. 
+ 
 You use the attributes **sf-selected-item** and **sf-selected-item-id**  to access the selected value. If multiple selection of items is enabled, you must use  **sf-selected-items** and **sf-selected-ids**. For more information on multiple selection of items, see [Using a multiple items selector](https://github.com/Sitefinity/feather/wiki/Use-a-multiple-content-item-selector).
 
 The values of the attributes are scope properties that you must have added in your widgets controller:
