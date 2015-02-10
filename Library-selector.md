@@ -1,3 +1,5 @@
+### Note that the library selector is still beta. In other words this component is under development and is subject to change.
+
 This tutorial demonstrates how to add a library selector in a widget designer's view. For more information on Libraries, see [Libraries](http://docs.sitefinity.com/overview-libraries). For more detailed information on selectors in Feather,  see the basic principles of [using a content selector](https://github.com/Sitefinity/feather/wiki/Use-a-single-content-item-selector).
 
 The image below shows a library selector:
