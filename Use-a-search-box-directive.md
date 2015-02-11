@@ -17,13 +17,16 @@ If sfEnableSuggestions attribute is present then the suggestions functionality w
 #### sf-get-suggestions
 When sfEnableSuggestions is present sfGetSuggestions expects a delegate to a function with one argument defined in the current scope. This function should always return a promise that resolves into an array of strings that are the appropriate suggestions for the given query which is provided in the arguments.
 
+#### sf-clear-search-string
+If sfClearSearchString attribute value is changed, the text typed in search box will be cleared.
+
 ## Usage:
 
 The sfSearchBox is a directive with an [isolated scope](https://docs.angularjs.org/guide/directive#isolating-the-scope-of-a-directive) that is defined in a module with the same name (sfSearchBox). It can be used as an attribute or an element.
 
 Markup:
 ```HTML
-   <sf-search-box sf-placeholder="Narrow by typing" sf-action="applyQuery(query)" sf-enable-suggestions sf-get-suggestions="suggest(query)"> </sf-search-box>
+   <sf-search-box sf-placeholder="Narrow by typing" sf-action="applyQuery(query)" sf-enable-suggestions sf-get-suggestions="suggest(query)" sf-clear-search-string="clearSearch"> </sf-search-box>
 ```
 Angular JavaScript:
 ```Javascript
