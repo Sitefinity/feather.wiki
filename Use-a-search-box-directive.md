@@ -18,7 +18,7 @@ If sfEnableSuggestions attribute is present then the suggestions functionality w
 When sfEnableSuggestions is present sfGetSuggestions expects a delegate to a function with one argument defined in the current scope. This function should always return a promise that resolves into an array of strings that are the appropriate suggestions for the given query which is provided in the arguments.
 
 #### sf-clear-search-string
-If sfClearSearchString attribute value is changed, the text typed in search box will be cleared.
+Use sfClearSearchString attribute to clear the text typed in search box. The attribute value must be a property in your scope.
 
 ## Usage:
 
