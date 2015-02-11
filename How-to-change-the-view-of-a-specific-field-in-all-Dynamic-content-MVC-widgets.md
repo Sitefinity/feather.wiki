@@ -22,6 +22,6 @@ In different scenarios you may want to change the way a particular field is disp
 
 8.Build the solution.
 
-9. Regenerate the widget templates of the dynamic content MVC widget (you can do that by changing the dynamic content meta type).
+9.Regenerate the widget templates of the dynamic content MVC widget (you can do that by changing the dynamic content meta type).
 
 As a result the date format of all the Dynamic content widgets that use the DateField will be changed.
