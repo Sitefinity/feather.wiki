@@ -2,9 +2,9 @@ _Feather_'s **sfTree** directive enables you to display items hierarchically and
 
 The **sfTree** is a directive with an [isolated scope](https://docs.angularjs.org/guide/directive#isolating-the-scope-of-a-directive) that is defined in a module with the same name: **sfTree**.
 
-### Add generic tree directive
-
 The following tutorial demonstrates how to add a generic tree directive in a widget designer's view. Keep in mind that you are free to use _Feather_ selectors and directives outside of widget designers. For more information, see [Use content selectors outside of a widget designer's view](Use-content-selectors-outside-of-a-widget-designer's-view).
+
+### Add generic tree directive
 
 To enable _AngularJs_ to link the **sfTree** directive in your custom designer view, you must load the script of the directive and add a dependency to the module:
 
