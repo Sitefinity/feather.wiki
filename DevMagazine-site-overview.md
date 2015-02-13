@@ -1,6 +1,6 @@
 The *DevMagazine* demo site is the pilot Sitefinity demo project, written in pure MVC and demonstrating Feather functionality and capabilities. The demo site is primarily aimed at frontend developers, as it showcases how they can easily and quickly create any Sitefinity site using intuitive methods for developing UI components. For more information about Feather project, see the [Feather wiki] (https://github.com/Sitefinity/feather/wiki).
 
-Click *[here](http://devmagazine.cloudapp.net/)* to browse the DevMagazine web site.
+Click *[here](http://devmagazine.cloudapp.net/)* to browse the DevMagazine web site.		
 
 ### Overview
 

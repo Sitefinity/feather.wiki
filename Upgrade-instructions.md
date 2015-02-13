@@ -1,3 +1,18 @@
+### From Feather 1.1.60.2 to Feather 1.1.70.1
+There are breaking changes in the Content block widget. To upgrade to the latest feather, you need to:
+
+1. Backup the content of ResourcePackages to another location
+2. [[Install Feather as a Nuget Package]]
+3. Restore your modified files from the backup to ResourcePackages folder
+4. In case you have modified the _client-components/fields/html-field/sf-html-field.html_ template in any of the resource packages make sure the textarea is bound to **sfModel**.
+```HTML
+   ﻿<textarea id="editor" style="height: 340px;"
+    kendo-editor ng-model="sfModel"
+    k-encoded="false"
+    k-stylesheets='["/ResourcePackages/Bootstrap/assets/dist/css/styles.min.css"]',
+    k-tools='[
+```
+
 ### From Feather 1.1.50.2 to Feather 1.1.60.2
 There are breaking changes in the Navigation widget. To upgrade to the latest feather, you need to:
 

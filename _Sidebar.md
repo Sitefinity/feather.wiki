@@ -79,7 +79,7 @@
 [Collection directive](Use-a-generic-collection-directive)  
 [Tree directive](Use-a-generic-tree-directive)  
 [Sort box directive](Use-a-sort-box-directive)  
-[Search box directive](Use-a-search-box-directive)
+[Search box directive](Use-a-search-box-directive)  
 [Infinite scroll directive](Use-an-infinite-scroll-directive)  
 
 **Advanced**  

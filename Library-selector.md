@@ -1,4 +1,4 @@
-_Feather_'s _Library selector_ enables you to display the existing libraries from your website. [Sitefinity libraries](http://docs.sitefinity.com/overview-libraries) are used to manage media content such as images, videos and documents. In addition, this selector provides you with the functionality to retrieve the selected item. For more detailed information on selectors in _Feather_, see [Use a single content item selector](Use-a-single-content-item-selector).  
+This tutorial demonstrates how to add a library selector in a widget designer's view. For more information on Libraries, see [Libraries](http://docs.sitefinity.com/overview-libraries). For more detailed information on selectors in Feather,  see the basic principles of [using a content selector](https://github.com/Sitefinity/feather/wiki/Use-a-single-content-item-selector).
 
 The following image below shows a library selector:
 
