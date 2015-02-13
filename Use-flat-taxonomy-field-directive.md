@@ -7,12 +7,16 @@ To add the field to your page, please follow these steps:
 
 1. Add the path to the file in your designer view json file, in the *scripts* array:
     ``` json
-"client-components/fields/flat-taxon-field/sf-flat-taxon-field.js"
+  "Mvc/Scripts/ng-tags-input.min/ng-tags-input.min.js",
+  "client-components/selectors/common/sf-services.js",
+  "client-components/selectors/taxonomies/sf-flat-taxon-service.js",
+  "client-components/fields/sf-fields.js",
+  "client-components/fields/flat-taxon-field/sf-flat-taxon-field.js"
     ```
 
 2. Drop the directive's tag in your designer
     ``` html
-<sf-flat-taxon-field sf-model='selectedTags'></sf-flat-taxon-field>
+<sf-flat-taxon-field sf-model="model.tags" sf-taxonomy-id="CB0F3A19-A211-48a7-88EC-77495C0F5374"></sf-flat-taxon-field>
     ```
 
 ### Directive's API
