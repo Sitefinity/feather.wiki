@@ -111,6 +111,8 @@
 <a href="Use-a-Link-selector">Link selector</a><br>
 <a href="Use-a-single-content-item-selector">Use a single content item selector</a><br>
 <a href="Use-a-multiple-content-item-selector">Use a multiple content item selector</a><br>
+<a href="Use-a-library-selector">Use a library selector</a><br>
+<a href="Use-a-flat-taxon-field">Use a flat taxon field</a><br>
 
 <a href="List-of-selectors-scripts">List of selectors scripts</a>  </p>
 </blockquote>
@@ -123,7 +125,8 @@
 <a href="Use-a-generic-tree-directive">Tree directive</a><br>
 <a href="Use-a-sort-box-directive">Sort box directive</a><br>
 <a href="Use-a-search-box-directive">Search box directive</a><br>
-<a href="Use-an-infinite-scroll-directive">Infinite scroll directive</a><br>  
+<a href="Use-an-infinite-scroll-directive">Infinite scroll directive</a><br> 
+<a href="Use-a-drag-and-drop-directive">Use a drag and drop directive</a><br>   
 </blockquote>
 </p>
 </td>
