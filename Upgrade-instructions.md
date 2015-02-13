@@ -19,7 +19,7 @@ There are breaking changes in the Navigation widget. To upgrade to the latest fe
 1. Backup the content of ResourcePackages to another location
 2. [[Install Feather as a Nuget Package]]
 3. Restore your modified files from the backup to ResourcePackages folder
-4. In case you already have Navigation widget on your pages and it is configured to use “Custom selection of pages” you should re-select the pages again.
+4. In case you already have Navigation widget on your pages and it is configured to use “Custom selection of pages” you should re-select the pages again or to execute the steps described in the following [documentation article](https://github.com/Sitefinity/feather/wiki/Upgrade-the-Navigation-widget-from-Feather-1.1.50.2) .
 
 ### From Feather 1.1.40.0 to Feather 1.1.50.2
 
