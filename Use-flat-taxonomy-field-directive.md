@@ -3,7 +3,7 @@ The Feather's directive *sfFlatTaxonField* provides you with the ability to sele
 ## Adding the field
 To add the field to your page, please follow these steps:
 
-1. Add the path to the file in your designer view json file, in the *scripts* array:
+1. Add the path to the following files in your designer view json file, in the *scripts* array:
     ``` json
   "Mvc/Scripts/ng-tags-input.min/ng-tags-input.min.js",
   "client-components/selectors/common/sf-services.js",
