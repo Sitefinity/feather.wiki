@@ -1,3 +1,9 @@
+### From Feather 1.1.70.1 to Feather 1.1.80.1
+
+1. Backup the content of ResourcePackages to another location
+2. [[Install Feather as a Nuget Package]]
+3. Restore your modified files from the backup to ResourcePackages folder
+
 ### From Feather 1.1.60.2 to Feather 1.1.70.1
 There are breaking changes in the Content block widget. To upgrade to the latest feather, you need to:
 
