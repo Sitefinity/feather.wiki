@@ -2,9 +2,9 @@ _Feather_'s **sfInfiniteScroll** provides you with the functionality for infinit
 
 The **sfInfiniteScroll** is a directive with an isolated scope that is defined in a module with the same name: **sfInfiniteScroll**. For more information, see [isolated scope](https://docs.angularjs.org/guide/directive#isolating-the-scope-of-a-directive).
 
-### Add infinite scroll directive
-
 The following tutorial demonstrates how to add an infinite scroll directive in a widget designer's view. Keep in mind that you are free to use _Feather_ selectors and directives outside of widget designers. For more information, see [Use content selectors outside of a widget designer's view](Use-content-selectors-outside-of-a-widget-designer's-view).
+
+### Add infinite scroll directive
 
 To enable _AngularJs_ to link the **sfInfiniteScroll** directive in your custom designer view, you must load the script of the directive and add a dependency to the module:
 
