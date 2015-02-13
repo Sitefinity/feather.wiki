@@ -16,16 +16,16 @@ To add a _Library selector_:
 
     ```json
 {
-"priority": 1,
-  "scripts": [
-  "Mvc/Scripts/Angular/angular-resource.min.js",
-  "client-components/selectors/common/sf-services.js",
-  "client-components/selectors/common/sf-selectors.js",
-  "client-components/selectors/common/sf-items-tree.js",
-  "client-components/selectors/common/sf-list-selector.js",
-  "client-components/selectors/common/sf-selected-items-view.js",
-  "client-components/selectors/media/sf-media-service.js",
-  "client-components/selectors/media/sf-library-selector.js"]
+    "priority": 1,
+      "scripts": [
+      "Mvc/Scripts/Angular/angular-resource.min.js",
+      "client-components/selectors/common/sf-services.js",
+      "client-components/selectors/common/sf-selectors.js",
+      "client-components/selectors/common/sf-items-tree.js",
+      "client-components/selectors/common/sf-list-selector.js",
+      "client-components/selectors/common/sf-selected-items-view.js",
+      "client-components/selectors/media/sf-media-service.js",
+      "client-components/selectors/media/sf-library-selector.js"]
 }
     ```
 
@@ -42,11 +42,11 @@ angular.module('designer').requires.push('sfSelectors');
 
     ```html
 <sf-list-selector 
-    sf-library-selector 
-    sf-media-type="images" 
-    sf-selected-item-id="selectedLibraryId" 
-    sf-selected-item="selectedLibrary" 
-    sf-provider="provider"/>
+        sf-library-selector 
+        sf-media-type="images" 
+        sf-selected-item-id="selectedLibraryId" 
+        sf-selected-item="selectedLibrary" 
+        sf-provider="provider"/>
     ```
 The **sf-media-type** attribute sets the required media type to _images_, _videos_ or _documents_. This is an optional attribute and by default its value is set to _images_.  
 You use the **sf-selected-item** and **sf-selected-item-id** attributes to access the selected value. If multiple selection of items is enabled, you must use  **sf-selected-items** and **sf-selected-ids**. For more information on multiple selection of items, see [Using a multiple items selector](https://github.com/Sitefinity/feather/wiki/Use-a-multiple-content-item-selector).  
