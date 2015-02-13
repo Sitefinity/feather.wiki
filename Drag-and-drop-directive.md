@@ -1,4 +1,4 @@
-**sfDragDrop** is a directive that adds Drag & Drop functionality to an element. It is defined in a module with the same name, sfDragDrop, in the following JavaScript file: _client-components/fields/drag-drop/sf-drag-drop.js_.
+**sfDragDrop** is a directive that adds Drag & Drop functionality to an element. It is defined in a module with the same name, sfDragDrop, in the following JavaScript file: _client-components/fields/drag-drop/sf-drag-drop.js_. You also need to reference the following JavaScript file: _client-components/selectors/common/sf-selectors.js_.
 
 The following CSS classes are added to the element:
 - _sf-Drag-start_: when dragging is in progress;
