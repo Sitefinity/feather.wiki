@@ -12,7 +12,7 @@ Expected attributes:
 
 HTML:
 ```HTML
-  <div sf-drag-drop sf-data-transfer-callback="dataTransferDropped(dataTransferObject)">
+  <div sf-drag-drop sf-data-transfer-callback="dataTransferDropped(dataTransferObject)"></div>
 ```
 
 JavaScript:
