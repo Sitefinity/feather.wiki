@@ -1,8 +1,8 @@
 _Feather_'s **sfCollection** directive enables you to display a collection of items and provides you with the functionality to select single or multiple of those items. 
 
-### Add generic collection directive
-
 The following tutorial demonstrates how to add a generic collection directive in a widget designer's view. Keep in mind that you are free to use _Feather_ selectors and directives outside of widget designers. For more information, see [Use content selectors outside of a widget designer's view](Use-content-selectors-outside-of-a-widget-designer's-view).
+
+### Add generic collection directive
 
 To add the generic collection directive:
 
