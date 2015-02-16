@@ -2,7 +2,7 @@ You use Feather **sfSortBox** directive when you create custom designers for you
 
 To add the sort box directive:
 
-1. In your **DesignerView.YourView.json** file you have to add a scripts array. The content of the file should be similar to:
+1. In the **DesignerView.YourView.json** file, add a scripts array. The content of the file should be similar to:
 
    ```JSON
    {
@@ -12,13 +12,13 @@ To add the sort box directive:
         ]
    }
    ```
-2. In your **designerview-yourview.js** place the following snippet right before the definition of your custom view controller:
+2. In the **designerview-yourview.js** file, place the following snippet right before the definition of your custom view controller:
 
    ```Javascript
    var designerModule = angular.module('designer');
    angular.module('designer').requires.push('sfSortBox');
    ```
-3. In your **DesignerView.YourView.cshtml** place the following tag where you want to render the **sfSortBox** directive:
+3. In the **DesignerView.YourView.cshtml** file, place the following tag where you want to render the **sfSortBox** directive:
     ```HTML
    <div sf-sort-box sf-model="sortValue" sf-sort-options="sortItems"></div>
     ```  
