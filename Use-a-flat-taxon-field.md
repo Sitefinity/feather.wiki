@@ -1,9 +1,9 @@
-The Feather's directive *sfFlatTaxonField* provides you with the ability to select and create taxons by typing the desired name in a text box.
+*Feather's* *sfFlatTaxonField* directive enables you to select and create taxons by typing the required taxon name in a text box.
 
-## Adding the field
-To add the field to your page, please follow these steps:
+## Add the taxon field
+To add the flat taxon field to your page:
 
-1. Add the path to the following files in your designer view json file, in the *scripts* array:
+1. In the **DesignerView.YourView.json** file, add the path to the following files located in the **scripts** array:
     ``` json
   "Mvc/Scripts/ng-tags-input.min/ng-tags-input.min.js",
   "client-components/selectors/common/sf-services.js",
