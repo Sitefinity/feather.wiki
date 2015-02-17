@@ -12,8 +12,7 @@ Accepts a callback function that must provide a promise with the array of items 
 Accepts a scope variable that references the identifier field of the selected item. If there is no selected item, the value of this variable is **null**. 
    
 * **sf-identifier**  
-Specifies the property name of the selected item. If this attribute value is not explicitly specified, the 
-**sfTree** uses the **Id** property by default.
+Specifies which property value is to be exposed in the **sf-model** collection. If you do not specify this attribute, the *sfTree* directive exposes the item itself in the **sf-model** collection.
 
 * **sf-expand-on-select**  
 Specifies whether the tree should be expanded when an item is selected.
