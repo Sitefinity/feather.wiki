@@ -9,7 +9,7 @@
 ### 2 Install the latest version (optional)
 Since Feather is released weekly, the version shipped with Sitefinity that you just activated is already out of date. You can install the latest version from Sitefinity public nuget feed:  
 
-##### 2.0 Delete old Resource Packages
+##### 2.0 Delete old ResourcePackages
 1. Go to the root folder of your Sitefinity web application  
 2. Locate folder _ResourcePackages_ and delete it  
 
