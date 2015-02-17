@@ -59,7 +59,7 @@ To add the generic collection directive:
 Configures the directive in single or multiple selection mode. This attribute is optional.  
 
     * **sf-identifier**  
-    Specifies which property value is to be exposed in the **sf-model** collection. If you do not specify this attribute, the *sfCollection* directive initializes this property to **Id**.
+    Specifies which property value is to be exposed in the **sf-model** collection. If you do not specify this attribute, the *sfCollection* directive exposes the item itself in the **sf-model** collection.
     * **sf-deselectable**  
     Specifies whether the selected item must be removed from the array of selected items. Set this value to **true** if you want to remove the item from the collection.
     * **sf-template-url**  
