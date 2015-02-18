@@ -7,7 +7,7 @@
 <!--- first column -->
 <td valign="top" width=33%>
 
-<p><strong>Use Stock Widgets</strong><br>
+<p><strong>Use stock widgets</strong><br>
 <blockquote>
 <a href="wiki/Content-Block-Widget">Content Block</a><br>
 <a href="wiki/Navigation-Widget">Navigation</a><br>
@@ -23,7 +23,7 @@
 </td>
 
 <td valign="top" width=33%>
-<p><strong>Customize Stock Widgets</strong><br>
+<p><strong>Customize stock widgets</strong><br>
 <blockquote>
 <a href="Change-MVC-widget-templates">Change widget templates</a><br>
 <a href="Add-related-data-to-News-widget">Add related data to News widget</a><br>
@@ -36,7 +36,7 @@
 
 <tr>
 <td valign="top">
-<p><strong>Dynamic Widget</strong><br>
+<p><strong>Use dynamic widgets</strong><br>
 <blockquote>
 <a href="How-to-change-the-view-of-a-specific-field-in-a-single-Dynamic-content-MVC-widget">Change the view of a specific field</a><br>
 <a href="How-to-customize-an-existing-field-in-Dynamic-content-MVC-widget">Customize an existing field</a><br>
@@ -53,7 +53,7 @@
 </td>
 
 <td valign="top">
-<p><strong>Utilize Frontend Packages</strong><br>
+<p><strong>Utilize frontend packages</strong><br>
 <blockquote>
 <a href="Page-templates-based-on-layout-files-with-Feather">Page templates based on layouts</a><br>
 <a href="Feather-resource-packages">Resource packages</a><br>
@@ -67,7 +67,7 @@
 
 <tr>
 <td valign="top">
-<p><strong>Create Custom widgets</strong><br>
+<p><strong>Create custom widgets</strong><br>
 <blockquote>
 <a href="Create-a-%E2%80%9CHello-World%E2%80%9D-MVC-widget-in-a-separate-assembly">Create a widget in separate assembly</a><br>
 <a href="How-to-implement-a-Master-Detail-content-controller">Implement a Master Detail content controller</a><br>
@@ -78,7 +78,7 @@
 </td>
 
 <td valign="top">
-<p><strong>Modify Widget Designers</strong><br>
+<p><strong>Modify widget designers</strong><br>
 <blockquote>
 <a href="Create-a-custom-designer-view">Create a custom designer view</a><br>
 <a href="Overriding-the-default-widget-designer-buttons">Override the default WD buttons</a><br>
@@ -96,7 +96,7 @@
 <!--- forth row -->
 <tr>
 <td valign="top">
-<p><strong>Use Content Selectors</strong><br>
+<p><strong>Use content selectors</strong><br>
 <blockquote>
 <a href="Use-a-news-selector">News selector</a><br>
 <a href="Use-a-page-selector">Page selector</a><br>
@@ -119,7 +119,7 @@
 </td>
 
 <td valign="top">
-<p><strong>Use Custom Directives</strong><br>
+<p><strong>Use custom directives</strong><br>
 <blockquote>
 <a href="Use-a-generic-collection-directive">Collection directive</a><br>
 <a href="Use-a-generic-tree-directive">Tree directive</a><br>
