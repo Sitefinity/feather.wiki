@@ -1,6 +1,10 @@
 _Feather_'s **sfTree** directive enables you to display items hierarchically and provides you with the functionality to retrieve the selected item. You can use the directive to display hierarchical tree in the frontend, as well as in the backend. For example, on a page, as well as in a widget designer.
 For more information, see [Use content selectors outside of a widget designer's view](Use-content-selectors-outside-of-a-widget-designer's-view).
 
+The **sfTree** is a directive with an [isolated scope](https://docs.angularjs.org/guide/directive#isolating-the-scope-of-a-directive) that is defined in a module with the same name: **sfTree**.
+
+##### Attributes
+
 The **sfTree** directive exposes the following attributes:
 
 | Attribute  | Description  |
@@ -16,7 +20,6 @@ The **sfTree** directive exposes the following attributes:
 | **sf-item-template-assembly**  | Specifies the assembly where the item template of the tree is located. |
 | **sf-has-children-field**  | Accepts the name of the scope variable that determines whether a node has children. If this attribute value is not explicitly specified, the **sfTree**  assumes that a node has children. When requesting the children of a node that has no children, an empty array is received as a response. |
 
-The **sfTree** is a directive with an [isolated scope](https://docs.angularjs.org/guide/directive#isolating-the-scope-of-a-directive) that is defined in a module with the same name: **sfTree**.
 
 ### Add the generic tree directive
 
