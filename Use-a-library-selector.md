@@ -1,26 +1,40 @@
-The library selector enables you to display a list of all existing libraries in your website. You can use the selector in the frontend or backend of your site, for example, on a page or in a widget designer.
-
-The following example demonstrates how to add a library selector in a widget designer's view. 
-
-For information about how to use a selector on frontend pages, see [Use content selectors outside of a widget designer's view](Use-content-selectors-outside-of-a-widget-designer's-view). 
+The library selector enables you to display a list of all existing libraries in your website. You can use the selector in the frontend or backend of your site. For example, you can use the selector on a page or in a widget designer.
 
 For more information about libraries, see [Libraries](http://docs.sitefinity.com/overview-libraries). 
 
-For more detailed information about selectors in Feather,  see the basic principles of [using a content selector](Use-a-single-content-item-selector).
+For more detailed information about selectors in _Feather_,  see the basic principles of [using a content selector](Use-a-single-content-item-selector).
 
 The following image is an example of a library selector:
 
 ![Image title](Documentation/Images/librarySelector.png)
 
 **NOTE**: Currently the _Library selector_ supports only _images_. 
-For information about development and availability of new features in Feather, check the [Project progress](http://projectfeather.sitefinity.com/#/progress) page.
+For information about development and availability of new features in _Feather_, check the [Project progress](http://projectfeather.sitefinity.com/#/progress) page.
+
+
+##### Attributes
+
+The *Library* selector exposes the following attributes:
+
+| Attribute  | Description  |
+|---|---|
+| **sf-media-type**  |  Sets the required media type to _images_, _videos_ or _documents_. This is an optional attribute and by default its value is set to _images_.   |
+| **sf-selected-item** | Used to access the selected value. If multiple selection of items is enabled, you must use  **sf-selected-items**. For more information about multiple selection of items, see [Using a multiple items selector](https://github.com/Sitefinity/feather/wiki/Use-a-multiple-content-item-selector).  
+ |
+| **sf-selected-item-id**  | Used to access the selected value's ID. If multiple selection of items is enabled, you must use  **sf-selected-ids**. For more information about multiple selection of items, see [Using a multiple items selector](https://github.com/Sitefinity/feather/wiki/Use-a-multiple-content-item-selector).   |
+| **sf-provider**   | Specifies the provider with which you want to work. The attribute value must be a property in your scope that contains the name of the provider.  |
+
+The example in the following section demonstrates how to add a library selector in a widget designer's view. 
+
+For information about how to use a selector on frontend pages, see [Use content selectors outside of a widget designer's view](Use-content-selectors-outside-of-a-widget-designer's-view). 
+
 
 #### Add a library selector
 
 In this example, you add a _Library selector_ in a widget designer's view. 
 To add the _Library selector_:
 
-1. In the **DesignerView.YourView.json** file, add a **scripts **array. Thus, the file content should look similar to the following:
+1. In the **DesignerView.YourView.json** file, add a **scripts ** array. As a result, the file content should look similar to the following:
 
     ```json
 {
@@ -56,21 +70,17 @@ angular.module('designer').requires.push('sfSelectors');
         sf-selected-item="selectedLibrary" 
         sf-provider="provider"/>
     ```
-In the code above, the **sf-media-type** attribute sets the required media type to _images_, _videos_ or _documents_. This is an optional attribute and by default its value is set to _images_.  
-You use the **sf-selected-item** and **sf-selected-item-id** attributes to access the selected value. If multiple selection of items is enabled, you must use  **sf-selected-items** and **sf-selected-ids**. For more information about multiple selection of items, see [Using a multiple items selector](https://github.com/Sitefinity/feather/wiki/Use-a-multiple-content-item-selector).  
-Use the **sf-provider** attribute to specify the provider with which you want to work. The attribute value must be a property in your scope that contains the name of the provider.
 
 #### Get and set the selected item
 
-The values of the attributes are scope properties that you must add in your widgets controller:
+1. The values of the attributes are scope properties that you must add in your widget's controller:
 
-<pre lang="c#"><code>
+	<pre lang="c#"><code>
 public string SelectedLibraryId
 {
     get;
     set;
 }
-
 public string SelectedLibrary
 {
     get;
@@ -78,9 +88,9 @@ public string SelectedLibrary
 }
 </code></pre>
 
-Add the following code in your designer's controller:
+2. Add the following code in your designer's controller:
 
-```js
+	```js
 designerModule.controller('YourViewCtrl', ['$scope', 'propertyService', function ($scope, propertyService) {
 	propertyService.get()
 		.then(function (data) {
@@ -111,5 +121,5 @@ designerModule.controller('YourViewCtrl', ['$scope', 'propertyService', function
 }]);
 ```
 
-In the code above, you use the **propertyService** to load the properties from the widget. Next, you create a scope property to hold the value of the **selectedLibraryId** and **selectedLibrary**. Finally, you subscribe for any changes in the scope.
+	In the code above, you use the **propertyService** to load the properties from the widget. Next, you create a scope property to hold the value of the **selectedLibraryId** and **selectedLibrary**. Finally, you subscribe for any changes in the scope.
     
