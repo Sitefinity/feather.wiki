@@ -1,6 +1,10 @@
 You use the **sfSearchBox** to enable the visitors to search your website. The directive provides interface for user input used by the searching functionality. 
 
-Following is a list of the directive attributes and descriptions:
+The **sfSearchBox** is a directive with an [isolated scope](https://docs.angularjs.org/guide/directive#isolating-the-scope-of-a-directive) that is defined in a module with the same name *sfSearchBox*. You can use the directive as an attribute or as an element.
+
+##### Attributes
+
+The search box directive exposes the following attributes:
 
 | Attribute  | Description  |
 |---|---|
@@ -11,9 +15,8 @@ Following is a list of the directive attributes and descriptions:
 |  **sf-get-suggestions** |  When you use the **sfEnableSuggestions** attribute, the **sfGetSuggestions** attribute accepts a delegate to a function with one argument defined in the current scope. This function must always return a promise that resolves into an array of strings that present the appropriate suggestions for the query provided in the arguments. |
 | **sf-clear-search-string**  |  This attribute clears the text typed in search box. The value of the attribute must be a property in your scope. |
 
-The **sfSearchBox** is a directive with an [isolated scope](https://docs.angularjs.org/guide/directive#isolating-the-scope-of-a-directive) that is defined in a module with the same name *sfSearchBox*. You can use the directive as an attribute or as an element.
 
-#### Add a sfSearchBox directive
+#### Add a search box directive
 
 The following example demonstrates how to add a search box directive in a widget designer's view.
 
@@ -39,7 +42,7 @@ To enable *AngularJavaScript* to link the **sfSearchBox** directive in your cust
     ```HTML
    <sf-search-box sf-placeholder="Narrow by typing" sf-action="applyQuery(query)" sf-enable-suggestions sf-get-suggestions="suggest(query)" sf-clear-search-string="clearSearch"> </sf-search-box>
     ```
-        The following example passes a delegate to the search box to let the directive choose when the query needs to be applied, based on the attributes. In addition, you enable the suggestions functionality and define a *suggest* function. The function calls a service that gets items based on the current query. The resulting promise is returned after extracting the titles of the items.
+    The following example passes a delegate to the search box to let the directive choose when the query needs to be applied, based on the attributes. In addition, you enable the suggestions functionality and define a *suggest* function. The function calls a service that gets items based on the current query. The resulting promise is returned after extracting the titles of the items.
         
 4. In your designer's controller, add the following code:
 
