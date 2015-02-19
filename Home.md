@@ -127,6 +127,7 @@
 <a href="Use-a-search-box-directive">Search box directive</a><br>
 <a href="Use-an-infinite-scroll-directive">Infinite scroll directive</a><br> 
 <a href="Use-a-drag-and-drop-directive">Drag and drop directive</a><br>   
+<a href="Use-a-flat-taxon-field">Flat taxon field directive</a><br>   
 </blockquote>
 </p>
 </td>
