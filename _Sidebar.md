@@ -81,6 +81,8 @@
 [Sort box directive](Use-a-sort-box-directive)  
 [Search box directive](Use-a-search-box-directive)  
 [Infinite scroll directive](Use-an-infinite-scroll-directive)  
+[Drag and drop directive](Use-a-drag-and-drop-directive)  
+[Flat taxon field directive](Use-a-flat-taxon-field)  
 
 **Advanced**  
 [Display error message when exception occurs](Display-error-message-when-exception-occurs)  
