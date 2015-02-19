@@ -78,13 +78,13 @@ angular.module('designer').requires.push('sfSelectors');
 	<pre lang="c#"><code>
 public string SelectedLibraryId
 {
-    get;
-    set;
+        get;
+        set;
 }
 public string SelectedLibrary
 {
-    get;
-    set;
+        get;
+        set;
 }
 </code></pre>
 
