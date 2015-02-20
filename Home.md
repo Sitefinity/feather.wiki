@@ -128,7 +128,7 @@
 <a href="Use-an-infinite-scroll-directive">Infinite scroll directive</a><br> 
 <a href="Use-a-drag-and-drop-directive">Drag and drop directive</a><br>   
 <a href="Use-a-flat-taxon-field">Flat taxon field directive</a><br>
-<a href="Use-a-image-selector-directive">Image selector directive</a><br>   
+<a href="Use-an-image-selector-directive">Image selector directive</a><br>   
 <a href="Use-a-image-field-directive">Image field directive</a><br>
 </blockquote>
 </p>
