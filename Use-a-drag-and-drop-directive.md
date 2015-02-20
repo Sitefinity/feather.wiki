@@ -1,4 +1,4 @@
-_Feather_'s **sfDragDrop** is a directive that adds Drag & Drop functionality to an element. It is defined in a module with the same name: **sfDragDrop**. 
+_Feather_'s **sfDragDrop** is a directive that adds _Drag & Drop_ functionality to an _HTML_ element. Using this directive you can drag one or several files over a specified _HTML_ element. When a drop event occurs a delegate is called. The **sfDragDrop** directive is defined in a module with the same name: **sfDragDrop**. 
 
 #### Arttibutes
 
@@ -11,7 +11,7 @@ The **sfDragDrop** directive exposes the following attributes:
 
 #### CSS classes
 
-The **sfDragDrop** directive adds the following _CSS_ classes to the html element:
+The **sfDragDrop** directive adds the following _CSS_ classes to the _HTML_ host element:
 
 | CSS class | Action |
 |---|---|
@@ -50,7 +50,7 @@ To enable _AngularJs_ to link the **sfDragDrop** directive in your custom design
 
 4. In your designer's controller, add the following code:
     ```JavaScript
-      designerModule.controller('SettingsCtrl', ['$scope', function ($scope) {
+      designerModule.controller('YourViewCtrl', ['$scope', function ($scope) {
         $scope.dataTransferDropped = function (dataTransferObject) {
             if (dataTransferObject.files && dataTransferObject.files[0]) {
                 alert(dataTransferObject.files[0].name);
@@ -58,3 +58,4 @@ To enable _AngularJs_ to link the **sfDragDrop** directive in your custom design
         };
     }]);
     ```
+    The code above is called when a drop event occurs. As a result, an alert displays the name of the first file that was dropped in the _HTML_ element hosting the **sfDragDrop** directive.
