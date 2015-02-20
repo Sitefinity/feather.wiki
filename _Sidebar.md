@@ -72,6 +72,8 @@
 [Site selector](Use-a-Site-selector)  
 [Use a single content item selector](Use-a-single-content-item-selector)  
 [Use a multiple content item selector](Use-a-multiple-content-item-selector)  
+[Use a library selector](Use-a-library-selector)
+[Use an image selector](Use-an-image-selector)
 [Use content selectors in your frontend pages](Use-content-selectors-outside-of-a-widget-designer's-view)  
 [List of selectors scripts](List-of-selectors-scripts)  
 
@@ -83,7 +85,6 @@
 [Infinite scroll directive](Use-an-infinite-scroll-directive)  
 [Drag and drop directive](Use-a-drag-and-drop-directive)  
 [Flat taxon field directive](Use-a-flat-taxon-field)  
-[Image selector directive](Use-an-image-selector-directive)
 [Image field directive](Use-an-image-field-directive)
 
 **Advanced**  
