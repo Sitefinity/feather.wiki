@@ -14,7 +14,6 @@
 [Social Share](Social-Share-Widget)  
 [Search Box](Search-Box-Widget)  
 [Search Results](Search-Results-Widget)  
-[Use Images in Content Block](Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget)  
 [Use Link selector in Content Block](Use-Link-selector-in-Content-block-widget)
 
 **Customize Stock Widgets**  
