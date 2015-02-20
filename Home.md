@@ -16,7 +16,6 @@
 <a href="wiki/Social-Share-Widget">Social Share</a><br>
 <a href="wiki/Search-Box-Widget">Search Box</a><br>
 <a href="wiki/Search-Results-Widget">Search Results</a><br>
-<a href="wiki/Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget">Use Images in Content Block</a><br>
 <a href="wiki/Use-Link-selector-in-Content-block-widget">Use Link selector in Content Block</a><br>
 </p>
 </blockquote>
