@@ -1,8 +1,25 @@
-_Feather_'s **sfImageSelector** directive enables you to display and retrieve the selected image (or images). The default template visualizes images using the [sfCollection directive] (https://github.com/Sitefinity/feather-docs/wiki/Use-a-generic-collection-directive), allows you to upload (both by selecting or drag and dropping) images, enables you to select provider from which to retrieve the shown images, enables you to filter them by different properties (library, category, tag, date created), to sort them by title, date created or date modified, to search for images (both in all libraries and the current opened one - depending on your advanced settings) and to select (and deselect if enabled) one (or multiple if enabled) images, holding them in a scope **array** variable. 
+The image selector enables you to display and retrieve one or several selected images. 
 
-You can use the directive in the frontend, as well as in the backend. For example, on a page, as well as in a widget designer. For more information, see [Use content selectors outside of a widget designer's view](Use-content-selectors-outside-of-a-widget-designer's-view).
+Using the image selector, you can:
+* Select and deselect images
+* Select one or multiple images
+* Upload images by either selecting them from a list, or using drag and drop
+* Search for images in the currently opened library or in all libraries
+* Select the provider from which to retrieve images
+* Filter images by _Libraries_, _Categories_, _Tags_, or _Dates_
+* Sort images by _Title_, _Date created_, or _Date modified_
+
+**NOTE**: You can change the image selector's behavior by editing the _Advanced_ settings. 
+
+The images you select are kept in a scope **array** variable. The default template visualizes images using the **sfCollection** directive. For more information, see [Use a generic collection directive] (Use-a-generic-collection-directive). 
+
+You can use the image selector in the frontend, as well as in the backend. For example, on a page, as well as in a widget designer. For more information, see [Use content selectors outside of a widget designer's view](Use-content-selectors-outside-of-a-widget-designer's-view).
 
 The **sfImageSelector** is a directive with an [isolated scope](https://docs.angularjs.org/guide/directive#isolating-the-scope-of-a-directive) that is defined in a module with the same name: **sfImageSelector**.
+
+The following image is an example of an image selector:
+
+![Image title](Documentation/Images/sfImageSelector.png)
 
 ##### Attributes
 
@@ -78,11 +95,11 @@ To enable _AngularJs_ to link the **sfImageSelector** directive in your custom d
 4. In your designer's controller, add the following code:
 
     ```Javascript
-designerModule.controller('YourViewCtrl', ['$scope', function ($scope) {
-    $scope.selectedItems = [];
-}]);
+    designerModule.controller('YourViewCtrl', ['$scope', function ($scope) {
+            $scope.selectedItems = [];
+    }]);
     ```
-    The code above shows all images and enables you to select (and deselect) many of them - both the **sf-deselectable** and **sf-multiselect** are present. The selected images will be in the selectedItems array.
+    The code above shows all images and enables you to select and deselect any of them since both the **sf-deselectable** and **sf-multiselect** attributes are present. The values of the selected images are kept in the _selectedItems_ array.
 
 ### Subscribe to image uploaded event
 
