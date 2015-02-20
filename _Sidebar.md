@@ -83,6 +83,8 @@
 [Infinite scroll directive](Use-an-infinite-scroll-directive)  
 [Drag and drop directive](Use-a-drag-and-drop-directive)  
 [Flat taxon field directive](Use-a-flat-taxon-field)  
+[Image selector directive](Use-an-image-selector-directive)
+[Image field directive](Use-an-image-field-directive)
 
 **Advanced**  
 [Display error message when exception occurs](Display-error-message-when-exception-occurs)  
