@@ -1,25 +1,60 @@
-**sfDragDrop** is a directive that adds Drag & Drop functionality to an element. It is defined in a module with the same name, sfDragDrop, in the following JavaScript file: _client-components/fields/drag-drop/sf-drag-drop.js_. You also need to reference the following JavaScript file: _client-components/selectors/common/sf-selectors.js_.
+_Feather_'s **sfDragDrop** is a directive that adds Drag & Drop functionality to an element. It is defined in a module with the same name: **sfDragDrop**. 
 
-The following CSS classes are added to the element:
-- _sf-Drag-start_: when dragging is in progress;
-- _sf-Drag-over_: when dragging is in progress over the element;
+#### Arttibutes
 
-Expected attributes:
-- _sf-template-html_: the markup that is passed here will be included at the beginning of the host element;
-- _sf-data-transfer-callback_: delegate that sfDragDrop will call when drop occurs. _dataTransferObject_ will be resolved as an argument when calling the delegate ([DataTransfer API](https://msdn.microsoft.com/en-us/library/ie/ms535861(v=vs.85).aspx));
+The **sfDragDrop** directive exposes the following attributes:
 
-## Sample
+| Attribute  | Description  |
+|---|---|
+| **sf-template-html** | Passes the markup that is included at the beginning of the directive's host element |
+| **sf-data-transfer-callback** | Passes a delegate that is called when a drop occurs. The _dataTransferObject_ is resolved as an argument when calling the delegate. For more information, see ([DataTransfer API](https://msdn.microsoft.com/en-us/library/ie/ms535861(v=vs.85).aspx)); |
 
-HTML:
-```HTML
+#### CSS classes
+
+The **sfDragDrop** directive adds the following _CSS_ classes to the html element:
+
+| CSS class | Action |
+|---|---|
+| **sf-Drag-start** | Added when dragging is in progress |
+| **sf-Drag-over** | Added when dragging is in progress over the element |
+
+### Add the drag and drop directive
+
+The following example demonstrates how to add a drag and drop directive in a widget designer's view.
+
+To enable _AngularJs_ to link the **sfDragDrop** directive in your custom designer view, you must load the script of the directive and add a dependency to the module:
+
+1. In your **DesignerView.YourView.json** file, add a scripts array. As a result, the file content should be similar to the following:
+    
+    ```json
+ {
+        "priority": 1,
+        "scripts": [
+			"client-components/selectors/common/sf-selectors.js",
+            "client-components/fields/drag-drop/sf-drag-drop.js"
+            ]
+}
+    ```
+
+2. In your **designerview-yourview.js** file, right before the definition of your custom view controller, place the following code snippet:
+
+    ```JavaScript
+    var designerModule = angular.module('designer');
+    designerModule.requires.push('sfDragDrop');
+    ```
+3. In your **DesignerView.YourView.cshtml** file, place the following tag where you want to render the **sfDragDrop** directive:
+
+    ```HTML
   <div sf-drag-drop sf-data-transfer-callback="dataTransferDropped(dataTransferObject)"></div>
-```
+    ```
 
-JavaScript:
-```JavaScript
-   $scope.dataTransferDropped = function (dataTransferObject) {
-      if (dataTransferObject.files && dataTransferObject.files[0]) {
-         alert(dataTransferObject.files[0].name);
-      }
-   };
-```
+4. In your designer's controller, add the following code:
+    ```JavaScript
+      designerModule.controller('SettingsCtrl', ['$scope', function ($scope) {
+        $scope.dataTransferDropped = function (dataTransferObject) {
+            if (dataTransferObject.files && dataTransferObject.files[0]) {
+                alert(dataTransferObject.files[0].name);
+            }
+        };
+    }]);
+    ```
