@@ -1,4 +1,4 @@
-Use this widget to display a single image on your page. You can choose an image from the already uploaded or upload a new image.
+Use this widget to display a single image on your page. You can choose an image from the already uploaded images or upload a new image.
 
 After you have dragged the Image widget on your page you must configure it to display an image.
 
