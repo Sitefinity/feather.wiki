@@ -59,4 +59,5 @@ To create a new widget template for the Image widget in the backend:
   1. Navigate to Design -> Widget Templates -> Create a template. 
   2. From the dropdown menu, choose Image (MVC).  
 **Note:** The name of your template must start with *Image*.  
+
 Once you create the new Image template, you can use it when you open the Image widget for editing.
