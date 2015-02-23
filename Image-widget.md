@@ -21,7 +21,7 @@ For more information, see [Administration: Enable multilingual search results in
   * _Upload image_
         1. In the right side of the window, select Upload image.
         2. To upload an image, drag and drop it in the window or click _Select image from your computer_, browse your computer to find the image you want to upload and click Open. You can select and display only one image.
-        3. Select the library where you want to put the image, by clicking _Change_. The tree with all created libraries appears. Select the library and click _Done selecting_.
+        3. Select the library where you want to put the image, by clicking _Change_ button of _Where to store the uploaded image?_. The tree with all created libraries appears. Select the library and click _Done selecting_.
         4. You can change the _Title_ of the image.
         5. In _Alternative text_ input field, enter text that is used for accessibility reasons and by search engines.
         6. Change the categories and the tags which the image is assigned to, by expanding Categories and tags. For more information, see [Add categories and tags to content items.](http://docs.sitefinity.com/add-categories-and-tags-to-content-items)
