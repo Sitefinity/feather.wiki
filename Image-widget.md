@@ -27,7 +27,7 @@ For more information, see [Administration: Enable multilingual search results in
         6. Change the categories and the tags which the image is assigned to, by expanding Categories and tags. Select categories and add tags to the image. For more information, see [Add categories and tags to content items.](http://docs.sitefinity.com/add-categories-and-tags-to-content-items)
         7. Click _Upload_.
 
-If you are using multiple site management and the _Libraries_ module uses data sources from more than one site, you must first choose the source from which you want to display images or where an image, uploaded from your computer, will be saved. To do this, use the dropdown button in the upper-right corner of the window.  
+If you are using multiple site management and the _Libraries_ module uses data sources from more than one site, you must first choose the source from which you want to display images or where an image, uploaded from your computer, will be saved. To do this, use the dropdown button in the upper-right corner of the window and select a provider.  
 For more information, see [Multisite: Manage multiple sites.](http://docs.sitefinity.com/multisite-manage-multiple-sites)  
 
 After you select an image or upload new one, Image Properties window appear. Type, file size and upload date are displayed for the image.
@@ -45,7 +45,7 @@ In the dropdown box, all predefined image sizes appear.
   If you select _Custom size…_ you can create a custom thumbnail. Select _Resize to area_ or _Crop the area_ from _Resize image_ dropdown in Custom thumbnail size window. _What’s this?_ tooltip displays the difference between the original and resized image. Set _Max width_ and _Max height_ for _Resize to area_ option or _Width_ and _Height_ for _Crop to area_ option. You may check _Resize smaller images to bigger dimensions_ and select High, Medium or Low from _Quality_ dropdown.  
 Once a custom thumbnail is created, you can edit custom size by selecting _Edit custom size..._  from _Image size_ dropdown.  
   7. Select Image widget template from _Template_ dropdown. You 
-  8. To apply CSS classes to Image widget you need to expand _More option_ and enter your css classes in _CSS classes_ field.
+  8. To apply CSS classes to Image widget you need to expand _More option_ and type your css classes in _CSS classes_ field.
   9. When you are finished, click _Save_.
 The _Image_ window closes and the _Image_ widget is configured to display the image you have selected. 
 
