@@ -30,13 +30,14 @@ For more information, see [Administration: Enable multilingual search results in
 If you are using multiple site management and the _Libraries_ module uses data sources from more than one site, you must first choose the source from which you want to display images or where an image, uploaded from your computer, will be saved. To do this, use the dropdown button in the upper-right corner of the window and select a provider.  
 For more information, see [Multisite: Manage multiple sites.](http://docs.sitefinity.com/multisite-manage-multiple-sites)  
 
+3. Set up image properties  
 After you select an image or upload new one, Image Properties window appear. Type, file size and upload date are displayed for the image.
   1. To change the selected image, click _Change_ image button and select or upload new image.
   2. To edit the image, click _Edit all properties_.
 The _Edit image_ window opens. Perform procedure [Edit images.](http://docs.sitefinity.com/edit-images)
-  3. Edit Title. 
+  3. Title.  
 Less than 35 characters are recommended for Title. A counter for characters is available next to the Title textbox.
-  4. Edit Alternative text. 
+  4. Alternative text.  
 Less than 35 characters are recommended for Alternative text. A counter for characters is available next to the Alternative text textbox.
   5. If you want the user to be able to view the image in its original size by clicking it, select the _This image is a link…_ checkbox and then select _To the image in its original size_. Or you can make your image a link to a selected page. Then select _To selected page…_ option and select a page from your site.
   6. Youn can display the image in size different than its original size. In _Image size_ dropdown select the width to which you want to resize the image.  
