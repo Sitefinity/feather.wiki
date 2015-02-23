@@ -39,11 +39,12 @@ Less than 35 characters are recommended for Title. A counter for characters is a
   4. Edit Alternative text. 
 Less than 35 characters are recommended for Alternative text. A counter for characters is available next to the Alternative text textbox.
   5. If you want the user to be able to view the image in its original size by clicking it, select the _This image is a link…_ checkbox and then select _To the image in its original size_. Or you can make your image a link to a selected page. Then select _To selected page…_ option and select a page from your site.
-  6. If you want to display the image in size different than its original size, in _Image size_, select the width to which you want to resize the image.
+  6. Youn can display the image in size different than its original size. In _Image size_ dropdown select the width to which you want to resize the image.
 In the dropdown box, all predefined image sizes appear. 
-If you select _Custom size…_ you can create a custom thumbnail. Select _Resize image_ option – _Resize to area_ or _Crop the area_. _What’s this?_ tooltip displays the difference between the original and resized image. Set _Max width_ and _Max height_ for _Resize to area_ option or _Width_ and _Height_ for _Crop to area_ option of _Resize image_ dropdown. Check _Resize smaller images to bigger dimensions_ and select High, Medium or Low from _Quality_ dropdown. 
-  7. Select Image widget template from _Template_ dropdown.
-  8. To apply CSS classes to Image widget you need to expand _More option_ and fill _CSS classes_.
+
+  If you select _Custom size…_ you can create a custom thumbnail. Custom thumbnail size appears. Select _Resize to area_ or _Crop the area_ from _Resize image_ dropdown. _What’s this?_ tooltip displays the difference between the original and resized image. Set _Max width_ and _Max height_ for _Resize to area_ option or _Width_ and _Height_ for _Crop to area_ option. You may check _Resize smaller images to bigger dimensions_ and select High, Medium or Low from _Quality_ dropdown. 
+  7. Select Image widget template from _Template_ dropdown. You 
+  8. To apply CSS classes to Image widget you need to expand _More option_ and enter your css classes in _CSS classes_ field.
   9. When you are finished, click _Save_.
 The _Image_ window closes and the _Image_ widget is configured to display the image you have selected. 
 
