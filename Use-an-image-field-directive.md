@@ -1,6 +1,6 @@
 _Feather_'s **sfImageField** directive enables you to select and display an image from the existing libraries in your website. In addition you can also use this directive to upload an image to a library.
 
-After you select an image, the default template list information about its base properties such as _type_, _size_ and _upload date_. To change the selected image press the _Change image_ button which fires an image selector. For more information see, [Use an image selector](Use-an-image-selector). To edit the image press the _Edit all properties_ button, which opens the _Edit image_ dialog.
+After you select an image, the default template lists information about its base properties such as _type_, _size_ and _upload date_. To change the selected image press the _Change image_ button which fires an image selector. For more information see, [Use an image selector](Use-an-image-selector). To edit the selected image press the _Edit all properties_ button, which opens the _Edit image_ dialog.
 
 You can use the directive in the frontend, as well as in the backend. For example, on a page, as well as in a widget designer. For more information, see [Use content selectors outside of a widget designer's view](Use-content-selectors-outside-of-a-widget-designer's-view).
 
