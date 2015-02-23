@@ -55,9 +55,18 @@ If your site is multilingual and the page you are editing is synchronized with a
 
 ### From the backend
 
-To create a new widget template for the Image widget in the backend: 
+To create a new Image widget template for the Image widget in the backend: 
   1. Navigate to Design -> Widget Templates -> Create a template. 
   2. From the dropdown menu, choose Image (MVC).  
 **Note:** The name of your template must start with *Image*.  
+
+Once you create the new Image template, you can use it when you open the Image widget for editing.
+
+### In the file system
+
+You can also create a new Image widget template by adding it directly into the file system: 
+  1. Navigate to the project folder -> ~\MVC\Views. 
+  2. Create an Image folder. 
+  3. Add a new view as a .cshtml file with "Image" in its name. 
 
 Once you create the new Image template, you can use it when you open the Image widget for editing.
