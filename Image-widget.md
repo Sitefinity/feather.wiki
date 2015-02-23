@@ -9,7 +9,7 @@ After you have dragged the Image widget on your page you must configure it to di
 
     _Other filter options_ dropdown in the right side of the window enabled you to filter by Library, Categories, Tags or Dates. Filter by Library is default option.  
 
-    In the bottom part of the window, select _Sorting and view_. Dropdown with sorting options is enabled and grid and list view of images.  
+    In the bottom part of the window, select _Sorting and view_. Dropdown with sorting options and grid and list view of images are enabled.  
 
     You can search for an image by its name. If you are searching for an image that has language versions, you can enable the option to get search results that include the image, even though it may be in a language different than the one currently selected.  
 For more information, see [Administration: Enable multilingual search results in media libraries.](http://docs.sitefinity.com/administration-enable-multilingual-search-results-in-media-libraries)
