@@ -42,7 +42,8 @@ Less than 35 characters are recommended for Alternative text. A counter for char
   6. Youn can display the image in size different than its original size. In _Image size_ dropdown select the width to which you want to resize the image.  
 In the dropdown box, all predefined image sizes appear. 
 
-  If you select _Custom size…_ you can create a custom thumbnail. Select _Resize to area_ or _Crop the area_ from _Resize image_ dropdown in Custom thumbnail size window. _What’s this?_ tooltip displays the difference between the original and resized image. Set _Max width_ and _Max height_ for _Resize to area_ option or _Width_ and _Height_ for _Crop to area_ option. You may check _Resize smaller images to bigger dimensions_ and select High, Medium or Low from _Quality_ dropdown. 
+  If you select _Custom size…_ you can create a custom thumbnail. Select _Resize to area_ or _Crop the area_ from _Resize image_ dropdown in Custom thumbnail size window. _What’s this?_ tooltip displays the difference between the original and resized image. Set _Max width_ and _Max height_ for _Resize to area_ option or _Width_ and _Height_ for _Crop to area_ option. You may check _Resize smaller images to bigger dimensions_ and select High, Medium or Low from _Quality_ dropdown.  
+Once a custom thumbnail is created, you can edit custom size by selecting _Edit custom size..._  from _Image size_ dropdown.  
   7. Select Image widget template from _Template_ dropdown. You 
   8. To apply CSS classes to Image widget you need to expand _More option_ and enter your css classes in _CSS classes_ field.
   9. When you are finished, click _Save_.
