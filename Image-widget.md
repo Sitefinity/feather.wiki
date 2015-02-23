@@ -33,7 +33,7 @@ For more information, see [Multisite: Manage multiple sites.](http://docs.sitefi
 After you select an image or upload new one, Image Properties window appear. Type, file size and upload date are displayed for the image.
   1. To change the selected image, click _Change_ image button and select or upload new image.
   2. To edit the image, click _Edit all properties_.
-The _Edit image_ window opens. Perform procedure [Edit images.](http://docs.sitefinity.com/edit-images).
+The _Edit image_ window opens. Perform procedure [Edit images.](http://docs.sitefinity.com/edit-images)
   3. Edit Title. 
 Less than 35 characters are recommended for Title. A counter for characters is available next to the Title textbox.
   4. Edit Alternative text. 
