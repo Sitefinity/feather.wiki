@@ -6,6 +6,10 @@ You can use the directive in the frontend, as well as in the backend. For exampl
 
 The **sfImageField** is a directive with an [isolated scope](https://docs.angularjs.org/guide/directive#isolating-the-scope-of-a-directive) that is defined in a module with the same name: **sfImageField**.
 
+The following image is an example of an image field:
+
+![Image field](Documentation/Images/sfImageField.png)
+
 ##### Attributes
 
 The **sfImageField** directive exposes the following attributes:
