@@ -1,4 +1,6 @@
-_Feather_'s **sfImageField** directive enables you to bind to an imageId, to the image itself and to pass a provider. The default template enables you to display an image (and its base properties - type, size and upload date), change this image (via the [sfImageSelector directive](https://github.com/Sitefinity/feather-docs/wiki/Use-a-image-selector-directive) and edit it's properties. 
+_Feather_'s **sfImageField** directive enables you to select and display an image from the existing libraries in your website. In addition you can also use this directive to upload an image to a library.
+
+After you select an image, the default template list information about its base properties such as _type_, _size_ and _upload date_. To change the selected image press the _Change image_ button which fires an image selector. For more information see, [Use an image selector](Use-an-image-selector). To edit the selected image press the _Edit all properties_ button, which opens the _Edit image_ dialog.
 
 You can use the directive in the frontend, as well as in the backend. For example, on a page, as well as in a widget designer. For more information, see [Use content selectors outside of a widget designer's view](Use-content-selectors-outside-of-a-widget-designer's-view).
 
@@ -72,8 +74,6 @@ To enable _AngularJs_ to link the **sfImageField** directive in your custom desi
 		"client-components/selectors/common/sf-provider-selector.js"
 	    ]
     }
-
-
    ```
 2. In your **designerview-yourview.js** file, right before the definition of your custom view controller, place the following code snippet:
 
@@ -92,10 +92,11 @@ To enable _AngularJs_ to link the **sfImageField** directive in your custom desi
 4. In your designer's controller, add the following code:
 
     ```Javascript
-designerModule.controller('YourViewCtrl', ['$scope', function ($scope) {
-    $scope.selectedImageId = null;
-    $scope.selectedImage = null;
-    $scope.imageProvider = null;
-}]);
+    designerModule.controller('YourViewCtrl', ['$scope', function ($scope) {
+        $scope.selectedImageId = null;
+        $scope.selectedImage = null;
+        $scope.imageProvider = null;
+    }]);
     ```
-    The code above will initially open the image selector (since there is no selected image) and will hold the selected image and it's id in the respective scope variables. Note that the imageProvider variable will hold the name of the provider of the selected image (since the image selector can show images from different providers).
+   When first initialized, the code above opens an image selector, since there is no selected image. The selected image and its _Id_ are kept in their respective scope variables: **selectedImage** and **selectedImageId**. The **imageProvider** variable holds the name of the provider from which to load the image libraries.  
+   **NOTE**: The image selector can load images from different providers.
