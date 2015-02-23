@@ -1,10 +1,10 @@
 Use this widget to display a single image on your page. You can choose an image from the already uploaded images or upload a new image.
 
-After you have dragged the Image widget on your page you must configure it to display an image.
+# Configure the Image widget
 
 1. To do this, click _Edit_ button in the upper-right corner of the widget.The _Image_ window appears.
 2. Choose between the following:
-  * _Select image_  
+  * **_Select image_**  
     The system displays Recent Images. You can filter by My Images or All Libraries.
 
     _Other filter options_ dropdown in the right side of the window enabled you to filter by Library, Categories, Tags or Dates. Filter by Library is default option.  
@@ -18,7 +18,7 @@ For more information, see [Administration: Enable multilingual search results in
         2. Click the image you want to display.
         3. Click _Done_. 
 
-  * _Upload image_
+  * **_Upload image_**
         1. In the right side of the window, select Upload image.
         2. To upload an image, drag and drop it in the window or click _Select image from your computer_, browse your computer to find the image you want to upload and click Open. You can select and display only one image.
         3. Select the library where you want to put the image, by clicking _Change_ button of _Where to store the uploaded image?_. The tree with all created libraries appears. Select the library and click _Done selecting_.
