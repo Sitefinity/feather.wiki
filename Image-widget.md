@@ -24,7 +24,7 @@ For more information, see [Administration: Enable multilingual search results in
         3. Select the library where you want to put the image, by clicking _Change_ button of _Where to store the uploaded image?_. The tree with all created libraries appears. Select the library and click _Done selecting_.
         4. You can change the _Title_ of the image.
         5. In _Alternative text_ input field, enter text that is used for accessibility reasons and by search engines.
-        6. Change the categories and the tags which the image is assigned to, by expanding Categories and tags. For more information, see [Add categories and tags to content items.](http://docs.sitefinity.com/add-categories-and-tags-to-content-items)
+        6. Change the categories and the tags which the image is assigned to, by expanding Categories and tags. Select categories and add tags to the image. For more information, see [Add categories and tags to content items.](http://docs.sitefinity.com/add-categories-and-tags-to-content-items)
         7. Click _Upload_.
 
 If you are using multiple site management and the _Libraries_ module uses data sources from more than one site, you must first choose the source from which you want to display images or where an image, uploaded from your computer, will be saved. To do this, use the dropdown button in the upper-right corner of the window.  
