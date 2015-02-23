@@ -31,7 +31,7 @@ If you are using multiple site management and the _Libraries_ module uses data s
 For more information, see [Multisite: Manage multiple sites.](http://docs.sitefinity.com/multisite-manage-multiple-sites)  
 
 1. Set up image properties  
-After you select an image or upload new one, Image Properties window appear. Type, file size and upload date are displayed for the image.
+  After you select an image or upload new one, Image Properties window appear. Type, file size and upload date are displayed for the image.
   1. To change the selected image, click _Change_ image button and select or upload new image.
   2. To edit the image, click _Edit all properties_.
 The _Edit image_ window opens. Perform procedure [Edit images.](http://docs.sitefinity.com/edit-images)
