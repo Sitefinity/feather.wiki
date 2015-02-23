@@ -5,9 +5,12 @@ After you have dragged the Image widget on your page you must configure it to di
 1. To do this, click _Edit_ button in the upper-right corner of the widget.The _Image_ window appears.
 2. Choose between the following:
   * _Select image_  
-The system displays Recent Images. You can filter by My Images or All Libraries.  
+The system displays Recent Images. You can filter by My Images or All Libraries.
+
 _Other filter options_ dropdown in the right side of the window enabled you to filter by Library, Categories, Tags or Dates. Filter by Library is default option.  
+
 In the bottom part of the window, select _Sorting and view_. Dropdown with sorting options is enabled and grid and list view of images.  
+
 You can search for an image by its name. If you are searching for an image that has language versions, you can enable the option to get search results that include the image, even though it may be in a language different than the one currently selected.  
 For more information, see [Administration: Enable multilingual search results in media libraries.](http://docs.sitefinity.com/administration-enable-multilingual-search-results-in-media-libraries)
 
