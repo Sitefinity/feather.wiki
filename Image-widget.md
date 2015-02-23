@@ -50,3 +50,13 @@ Once a custom thumbnail is created, you can edit custom size by selecting _Edit 
 The _Image_ window closes and the _Image_ widget is configured to display the image you have selected. 
 
 If your site is multilingual and the page you are editing is synchronized with another translation, when you edit the widget, the _Save to all translations_ button appears. If you click it, the current widget configuration will be saved to all translations, else, if you click _Save_, the widget configuration is saves only to the current translation, but the pages are still synchronized. If your pages are synchronized, you can have different widget configurations, but you cannot have different widgets.
+
+# Create new widget templates
+
+## From the backend
+
+To create a new widget template for the Image widget in the backend: 
+  1. Navigate to Design -> Widget Templates -> Create a template. 
+  2. From the dropdown menu, choose Image (MVC).
+**Note:** The name of your template must start with *Image*.
+Once you create the new Image template, you can use it when you open the Image widget for editing.
