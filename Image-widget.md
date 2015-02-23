@@ -67,6 +67,6 @@ Once you create the new Image template, you can use it when you open the Image w
 You can also create a new Image widget template by adding it directly into the file system: 
   1. Navigate to the project folder -> ~\MVC\Views. 
   2. Create an Image folder. 
-  3. Add a new view as a .cshtml file with "Image" in its name. 
+  3. Add a new view as a .cshtml file with "_Image_" in its name. 
 
 Once you create the new Image template, you can use it when you open the Image widget for editing.
