@@ -12,7 +12,8 @@ Use this widget to display a single image on your page. You can choose an image 
     In the bottom part of the window, select _Sorting and view_. Dropdown with sorting options and grid and list view of images are enabled.  
 
     You can search for an image by its name. If you are searching for an image that has language versions, you can enable the option to get search results that include the image, even though it may be in a language different than the one currently selected.  
-For more information, see [Administration: Enable multilingual search results in media libraries.](http://docs.sitefinity.com/administration-enable-multilingual-search-results-in-media-libraries)
+For more information, see [Administration: Enable multilingual search results in media libraries.](http://docs.sitefinity.com/administration-enable-multilingual-search-results-in-media-libraries)  
+    Search results depend on _Enable search results only in selected folder and its subfolders_ setting in _Administration > Settings > Advanced setting > Libraries_. 
 
         1. In the right side of the window, select the library where the image you want to display is located. The system displays all images and libraries in this library.
         2. Click the image you want to display.
