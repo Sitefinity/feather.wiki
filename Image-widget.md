@@ -44,7 +44,7 @@ Less than 35 characters are recommended for Alternative text. A counter for char
 In the dropdown box, all predefined image sizes appear. 
 
   If you select _Custom size…_ you can create a custom thumbnail. Select _Resize to area_ or _Crop the area_ from _Resize image_ dropdown in Custom thumbnail size window. _What’s this?_ tooltip displays the difference between the original and resized image. Set _Max width_ and _Max height_ for _Resize to area_ option or _Width_ and _Height_ for _Crop to area_ option. You may check _Resize smaller images to bigger dimensions_ and select High, Medium or Low from _Quality_ dropdown.  
-Once a custom thumbnail is created, you can edit custom size by selecting _Edit custom size..._  from _Image size_ dropdown.  
+Once a custom thumbnail is created, you can edit custom size by selecting _Edit custom size..._  from _Image size_ dropdown.
   7. Select Image widget template from _Template_ dropdown. You 
   8. To apply CSS classes to Image widget you need to expand _More option_ and type your css classes in _CSS classes_ field.
   9. In case you created predefined styles, you can use the Style dropdown menu, which lists your predefined styles. For more information about predefined styles, see [Adding predefined styles to widget](https://github.com/Sitefinity/feather/wiki/Adding-predefined-styles-to-widget). 
