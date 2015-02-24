@@ -47,7 +47,8 @@ In the dropdown box, all predefined image sizes appear.
 Once a custom thumbnail is created, you can edit custom size by selecting _Edit custom size..._  from _Image size_ dropdown.  
   7. Select Image widget template from _Template_ dropdown. You 
   8. To apply CSS classes to Image widget you need to expand _More option_ and type your css classes in _CSS classes_ field.
-  9. When you are finished, click _Save_.
+  9. In case you created predefined styles, you can use the Style dropdown menu, which lists your predefined styles. For more information about predefined styles, see [Adding predefined styles to widget](https://github.com/Sitefinity/feather/wiki/Adding-predefined-styles-to-widget). 
+  10. When you are finished, click _Save_.
 The _Image_ window closes and the _Image_ widget is configured to display the image you have selected. 
 
 If your site is multilingual and the page you are editing is synchronized with another translation, when you edit the widget, the _Save to all translations_ button appears. If you click it, the current widget configuration will be saved to all translations, else, if you click _Save_, the widget configuration is saves only to the current translation, but the pages are still synchronized. If your pages are synchronized, you can have different widget configurations, but you cannot have different widgets.
