@@ -1,6 +1,6 @@
 Use this widget to display a single image on your page. You can choose an image from the already uploaded images or upload a new image.
 
-# Configure the Image widget
+## Configure the Image widget
 
 1. To do this, click _Edit_ button in the upper-right corner of the widget.The _Image_ window appears.
 2. Choose between the following:
