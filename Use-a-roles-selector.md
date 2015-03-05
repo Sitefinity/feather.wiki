@@ -1,6 +1,6 @@
 This tutorial demonstrates how to add a roles selector in a designer's view. For more information on roles in Sitefinity, see [Roles](http://docs.sitefinity.com/overview-roles). For more information on selectors in MVC, see principles of [using a content selector](https://github.com/Sitefinity/feather/wiki/Use-a-single-content-item-selector).
 
-![Image title](Documentation/Images/newsSelector.JPG)
+![Image title](Documentation/Images/roleSelector.PNG)
 
 ### Adding a roles selector
 
