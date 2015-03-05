@@ -54,8 +54,7 @@ If multiple selection of items is enabled, you must use  **sf-selected-items** a
 
 You can prevent roles from showing in the selector by using the **sf-hide-roles** attribute.
 
-    ```html
-<sf-list-selector sf-role-selector sf-hide-roles="Owner, Anonymous, Authenticated, Everyone"></sf-list-selector>
-    ```
+    
+    <sf-list-selector sf-role-selector sf-hide-roles="Owner, Anonymous, Authenticated, Everyone"></sf-list-selector>
 
 The selector declared with the above code will not list the roles specified in the attribute.
