@@ -52,10 +52,8 @@ public string SelectedId
 
 If multiple selection of items is enabled, you must use  **sf-selected-items** and **sf-selected-ids**. For more information on multiple selection of items, see [Using a multiple items selector](https://github.com/Sitefinity/feather/wiki/Use-a-multiple-content-item-selector).
 
-You can prevent roles from showing in the selector by using the **sf-hide-roles**.
+You can prevent roles from showing in the selector by using the **sf-hide-roles** attribute.
 
-    ```html
 <sf-list-selector sf-role-selector sf-hide-roles='Owner, Anonymous, Authenticated, Everyone'></sf-list-selector>
-    ```
 
 The selector declared with the above code will not list the roles specified in the attribute.
