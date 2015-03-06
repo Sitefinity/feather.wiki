@@ -1,8 +1,11 @@
-This tutorial demonstrates how to add a roles selector in a designer's view. For more information on roles in Sitefinity, see [Roles](http://docs.sitefinity.com/overview-roles). For more information on selectors in MVC, see principles of [using a content selector](https://github.com/Sitefinity/feather/wiki/Use-a-single-content-item-selector).
+The role selector enables you to display a list of all existing roles defined in your website. You can use the selector in the frontend or backend of your site. For example, you can use the selector on a page or in a widget designer.
+For more information on roles in Sitefinity, see [Roles](http://docs.sitefinity.com/overview-roles). For more information on selectors in MVC, see principles of [using a content selector](https://github.com/Sitefinity/feather/wiki/Use-a-single-content-item-selector).
 
 ![Image title](Documentation/Images/roleSelector.PNG)
 
-### Adding a roles selector
+### Add a roles selector
+
+In this example, you add a role selector in a widget designer's view. To add the role selector:
 
 1. In your **DesignerView._YourView_.json** file you have to add a **scripts** array. The content of the file should be similar to:
 
@@ -20,7 +23,7 @@ This tutorial demonstrates how to add a roles selector in a designer's view. For
 }
     ```
 
-**NOTE**: For more information on the scripts that you must load, see [List of selectors scripts](https://github.com/Sitefinity/feather/wiki/List-of-selectors-scripts).
+    **NOTE**: For more information on the scripts that you must load, see [List of selectors scripts](https://github.com/Sitefinity/feather/wiki/List-of-selectors-scripts).
 
 2. In your designerview-_yourview_.js place the following snippet right before the definition of your custom view controller:
 
@@ -28,33 +31,32 @@ This tutorial demonstrates how to add a roles selector in a designer's view. For
 var designerModule = angular.module('designer');
 angular.module('designer').requires.push('sfSelectors');
     ```
-3. In your **DesignerView._YourView_.cshtml** place the following tag somewhere in the html:
+3. In your **DesignerView._YourView_.cshtml** place the following tag where you want to render the role selector:
 
     ```html
 <sf-list-selector sf-role-selector sf-selected-item="selectedItem" sf-selected-item-id="selectedId"></sf-list-selector>
     ```
+    **NOTE:** To prevent the selector from displaying specific roles you can use the **sf-hide-roles** attribute.
+    ```html
+<sf-list-selector sf-role-selector sf-hide-roles="Owner, Anonymous, Authenticated, Everyone"></sf-list-selector>
+    ```
 
-You can use the attributes **sf-selected-item** and **sf-selected-item-id** to access the selected value. The values of the attributes are scope properties that you must have added in your widgets controller:
+#### Get and set the selected item
+
+The values of the attributes are scope properties that you must add in your widgets controller:
 
  <pre lang="c#"><code>
 public object SelectedItem
-        {
-            get;
-            set;
-        }
+{
+    get;
+    set;
+}  
 
 public string SelectedId
-        {
-            get;
-            set;
-        }
+{
+    get;
+    set;
+}
 </code></pre>
-
-If multiple selection of items is enabled, you must use  **sf-selected-items** and **sf-selected-ids**. For more information on multiple selection of items, see [Using a multiple items selector](https://github.com/Sitefinity/feather/wiki/Use-a-multiple-content-item-selector).
-
-You can prevent roles from showing in the selector by using the **sf-hide-roles** attribute.
-
-    
-    <sf-list-selector sf-role-selector sf-hide-roles="Owner, Anonymous, Authenticated, Everyone"></sf-list-selector>
-
-The selector declared with the above code will not list the roles specified in the attribute.
+You can use the attributes **sf-selected-item** and **sf-selected-item-id** to access the selected value. 
+If multiple selection of items is enabled, you must use  **sf-selected-items** and **sf-selected-ids**. For more information on multiple selection of items, see [Using a multiple items selector](https://github.com/Sitefinity/feather/wiki/Use-a-multiple-content-item-selector).  
