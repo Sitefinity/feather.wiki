@@ -82,7 +82,7 @@ To enable _AngularJs_ to link the **sfImageSelector** directive in your custom d
 
    ```Javascript
    var designerModule = angular.module('designer');
-   angular.module('designer').requires.push('sfImageSelector');
+   angular.module('designer').requires.push('sfImageSelector', 'sfSelectors');
    ```
 3. In your **DesignerView.YourView.cshtml** file, place the following tag where you want to render the **sfImageSelector** directive:
 
