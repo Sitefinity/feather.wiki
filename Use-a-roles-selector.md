@@ -1,6 +1,7 @@
 The role selector enables you to display a list of all existing roles defined in your website. You can use the selector in the frontend or backend of your site. For example, you can use the selector on a page or in a widget designer.
-For more information on roles in Sitefinity, see [Roles](http://docs.sitefinity.com/overview-roles). For more information on selectors in MVC, see principles of [using a content selector](https://github.com/Sitefinity/feather/wiki/Use-a-single-content-item-selector).
+For more information on roles in Sitefinity, see [Roles](http://docs.sitefinity.com/overview-roles). For more information on selectors in _Feather_, see [Using a content selector](Use-a-single-content-item-selector).
 
+The following image is an example of a role selector:
 ![Image title](Documentation/Images/roleSelector.PNG)
 
 ### Add a roles selector
