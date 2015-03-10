@@ -44,20 +44,56 @@ angular.module('designer').requires.push('sfSelectors');
 
 #### Get and set the selected item
 
-The values of the attributes are scope properties that you must add in your widgets controller:
+1. The values of the attributes are scope properties that you must add in your widgets controller:
+    <pre lang="c#"><code>
+    public object SelectedItem
+    {
+        get;
+        set;
+    }  
+    
+    public string SelectedId
+    {
+        get;
+        set;
+    }
+    </code></pre>
 
- <pre lang="c#"><code>
-public object SelectedItem
-{
-    get;
-    set;
-}  
+2. Add the following code in your designer's controller:
+    ```js
+     designerModule.controller('YourViewCtrl', ['$scope', 'propertyService', function ($scope, propertyService) {
+        propertyService.get()
+        .then(function (data) {
+            if (data) {
+                $scope.properties = propertyService.toAssociativeArray(data.Items);
+                $scope.selectedId = $.parseJSON($scope.properties.SelectedId.PropertyValue);
+                $scope.selectedItem = $.parseJSON($scope.properties.SelectedItem.PropertyValue);
+            }
+        },
+        function (data) {
+            $scope.feedback.showError = true;
+            if (data)
+                $scope.feedback.errorMessage = data.Detail;
+        })
+        .finally(function () {
+            $scope.feedback.showLoadingIndicator = false;
+        });
 
-public string SelectedId
-{
-    get;
-    set;
-}
-</code></pre>
-You can use the attributes **sf-selected-item** and **sf-selected-item-id** to access the selected value. 
-If multiple selection of items is enabled, you must use  **sf-selected-items** and **sf-selected-ids**. For more information on multiple selection of items, see [Using a multiple items selector](https://github.com/Sitefinity/feather/wiki/Use-a-multiple-content-item-selector).  
+        $scope.$watch('selectedId', function (newValue, oldValue) {
+            if (newValue) {
+                $scope.properties.SelectedId.PropertyValue = JSON.stringify(newValue);
+            }
+        });
+
+        $scope.$watch('selectedItem', function (newValue, oldValue) {
+            if (newValue) {
+                $scope.properties.SelectedItem.PropertyValue = JSON.stringify(newValue);
+            }
+        });
+    }]);
+    ```
+    
+    In the code above, you use the **propertyService** to load the properties from the widget. Next, you create a scope property to hold the value of the **selectedItemId** and **selectedItem**. Finally, you subscribe for any changes in the scope.
+    
+    **NOTE**: You can use the attributes **sf-selected-item** and **sf-selected-item-id** to access the selected value. 
+If multiple selection of items is enabled, you must use  **sf-selected-items** and **sf-selected-ids**. For more information on multiple selection of items, see [Using a multiple items selector](Use-a-multiple-content-item-selector).  
