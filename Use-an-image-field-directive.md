@@ -58,7 +58,6 @@ To enable _AngularJs_ to link the **sfImageField** directive in your custom desi
 		"client-components/selectors/media/sf-media-service.js",
 		"client-components/selectors/media/sf-media-markup-service.js",
 		"client-components/selectors/media/sf-image-selector.js",
-		"client-components/selectors/media/sf-image-selector-modal.js",
 		"client-components/selectors/media/sf-media-filter.js",
 		"client-components/selectors/media/sf-library-selector.js",
 		"client-components/selectors/media/sf-thumbnail-size-selection.js",
