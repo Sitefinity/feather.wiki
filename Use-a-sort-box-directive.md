@@ -8,6 +8,8 @@ To add the sort box directive:
    {
       "priority": 1,
       "scripts": [
+	"Mvc/Scripts/Angular/angular-resource.min.js",
+	"client-components/selectors/common/sf-services.js",
         "client-components/sorting/sf-sort-box.js"
         ]
    }
