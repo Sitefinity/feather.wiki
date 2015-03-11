@@ -39,7 +39,6 @@ To enable _AngularJs_ to link the **sfImageField** directive in your custom desi
 		"Mvc/Scripts/expander.js",
 		"Mvc/Scripts/ng-tags-input.min/ng-tags-input.min.js",
 		"client-components/fields/sf-fields.js",
-		"client-components/fields/html-field/sf-html-field.js",
 		"client-components/fields/flat-taxon-field/sf-flat-taxon-field.js",
 		"client-components/collections/sf-infinite-scroll.js",
 		"client-components/collections/sf-collection.js",
