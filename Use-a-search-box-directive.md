@@ -27,6 +27,8 @@ To enable *AngularJavaScript* to link the **sfSearchBox** directive in your cust
    ```JSON
    {
       "scripts": [
+	"Mvc/Scripts/Angular/angular-resource.min.js",
+	"client-components/selectors/common/sf-services.js",
         "client-components/search/sf-search-box.js"
         ]
    }
