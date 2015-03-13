@@ -113,7 +113,8 @@
 <a href="Use-a-single-content-item-selector">Use a single content item selector</a><br>
 <a href="Use-a-multiple-content-item-selector">Use a multiple content item selector</a><br>
 <a href="Use-a-library-selector">Use a library selector</a><br>
-<a href="Use-an-image-selector">Use an image selector</a><br>   
+<a href="Use-an-image-selector">Use an image selector</a><br>  
+<a href="Use-a-roles-selector">Use a roles selector</a><br>    
 <a href="Use-a-flat-taxon-field">Use a flat taxon field</a><br>
 
 <a href="List-of-selectors-scripts">List of selectors scripts</a>  </p>
