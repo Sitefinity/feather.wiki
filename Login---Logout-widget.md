@@ -21,5 +21,23 @@ you must a page, where the Login widget is dropped. This way, when an unlogged u
 -	CSS classes – Specifies a css class that will be applied to the Login/Logout button widget.
 
 ![Image title](Documentation/Images/LoginLogout.png)
-
  When you are finished, click Save. The Edit window closes.
+
+You can create new widget templates for the *Login / Logout button* widget either in Sitefinity backend, or in the file system. 
+
+Create templates in the backend:
+
+  1. Navigate to *Design* -> *Widget Templates* -> *Create a template*. 
+  2. From the dropdown menu, choose *LoginStatus(MVC)*.  
+**NOTE:** The name of your template must start with *LoginStatus*.  
+
+Once you create the new *LoginStatus* widget template, you can use it when you open the widget for editing.
+
+Create templates in the file system:
+
+  1. Open the project folder and navigate to **~\MVC\Views**. 
+  2. Create a folder, named **LoginStatus**. 
+  3. Add a new view, as a **.cshtml** file. The view must start with *LoginStatus* in its file name.
+
+Once you create the new *LoginStatus* widget template, you can use it when you open the widget for editing.
+
