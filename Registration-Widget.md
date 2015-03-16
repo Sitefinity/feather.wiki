@@ -35,3 +35,22 @@ The page must have the [Account activation widget](http://docs.sitefinity.com/ac
 When you are finished with all the settings, click Save.
 The Registration window closes and the Registration widget is configured to display the users you have selected.
 For more information about advanced configuration options, see [Advanced configuration of widgets](http://docs.sitefinity.com/advanced-configuration-of-widgets).
+
+You can create a custom template for  Registration form 
+## Create new widget templates
+### From the backend
+To create a new widget template for the _Registration_ widget in the backend:
+1. Navigate to  
+_Design -> Widget Templates -> Create a template_. 
+2. From the dropdown menu, choose *Registration (MVC)*. 
+
+    **NOTE:** The name of your template must start with *Registration.*. 
+
+Once you create the new template, you can use it when you open the _Registration_ widget for editing.
+
+### In the file system
+You can also create a new widget template by adding it directly into the file system:
+1. Navigate to the project folder -> *~\MVC\Views*. 
+2. Create a *Registration* folder.
+3. Add a new view as a **.cshtml** file with "Registration" in its name. 
+Once you create the new template, you can use it when you open the _Registration_ widget for editing.
