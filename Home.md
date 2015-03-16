@@ -19,6 +19,7 @@
 <a href="wiki/Image-widget">Image</a><br>
 <a href="wiki/Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget">Use Images in Content Block</a><br>
 <a href="wiki/Use-Link-selector-in-Content-block-widget">Use Link selector in Content Block</a><br>
+<a href="wiki/Login---Logout-widget">Use Login status</a><br>
 </p>
 </blockquote>
 </td>
@@ -89,7 +90,8 @@
 <a href="Use-the-old-WebForms-widget-designer-with-Feather-widgets">Use the old designer</a><br>
 <a href="Use-a-custom-widget-designer-window">Use a custom window</a><br>
 <a href="Customize-properties-displayed-inside-the-property-editor">Customize the property editor </a>
-<a href="How-to-create-custom-designer-view-for-Dynamic-content-MVC-widgets">Create a custom designer view for Dynamic Content widgets</a></p>
+<a href="How-to-create-custom-designer-view-for-Dynamic-content-MVC-widgets">Create a custom designer view for Dynamic Content widgets</a><br>
+<a href="Use-components">Use components</a></p>
 </blockquote>
 </td>
 </tr>
