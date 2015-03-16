@@ -32,8 +32,8 @@ For more information, see [Create and edit widget templates](http://docs.sitefin
   * **_After a confirmation_**
     1.  Under Confirmation page, select the page that opens when the user clicks the confirmation link in the email.
 The page must have the [Account activation widget](http://docs.sitefinity.com/account-activation-widget) added to it.
-    2.  Click Select a page… button, select the page from the tree, and click Done selecting.
-    3.  Select a template for the email that the system sends to the user for account confirmation.
+     2.  Click Select a page… button, select the page from the tree, and click Done selecting.
+     3.  Select a template for the email that the system sends to the user for account confirmation.
 You can create a custom template by clicking Create New Template. You can edit existing templates by selecting them and clicking Edit template.
 For more information, see [Create and edit widget templates](http://docs.sitefinity.com/create-and-edit-widget-templates).
 
