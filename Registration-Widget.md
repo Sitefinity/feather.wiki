@@ -13,7 +13,7 @@ After you place the *Registration* widget on your page, perform the following:
     4. In When the form is successfully submitted... choose what to display after the registration form have  been completed by the user.
 Select one of the following radio buttons:
        * **_Show a message_**
-         1. In the text box, enter the message that is displayed when form is submitted.
+         1. The message that will displayed when form is submitted is "Thank you! You are successfully registered." 
        * **_Open a specially prepared page..._**
          1. Click Select a page button, from the tree select the page that opens when registration is complete, and click Done selecting.
     5. In Login page, select the page where you have dropped Login form widget
