@@ -8,7 +8,7 @@ After you place the *Registration* widget on your page, perform the following:
 2. On this tab, perform the following:
     1. In Providers dropdown, select provider, where the user will be registered 
     2. In Roles, which the user will be assigned to… choose whether the user is assigned to any roles.
-    3. Click Select button, select the roles to which you want to assign the user and click Done selecting.
+       1. Click Select button, select the roles to which you want to assign the user and click Done selecting.
        For more information about roles, see [Overview: Roles](http://docs.sitefinity.com/overview-roles).
     4. In When the form is successfully submitted... choose what to display after the registration form have  been completed by the user.
 Select one of the following radio buttons:
