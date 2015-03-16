@@ -31,8 +31,6 @@ In 'Success' email template, select the template for the email that the system s
 The page must have the [Account activation widget](http://docs.sitefinity.com/account-activation-widget) added to it.
      2.  Click Select a page… button, select the page from the tree, and click Done selecting.
      3.  Select a template for the email that the system sends to the user for account confirmation.
-You can create a custom template by clicking Create New Template. You can edit existing templates by selecting them and clicking Edit template.
-For more information, see [Create and edit widget templates](http://docs.sitefinity.com/create-and-edit-widget-templates).
 
 When you are finished with all the settings, click Save.
 The Registration window closes and the Registration widget is configured to display the users you have selected.
