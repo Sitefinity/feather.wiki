@@ -16,7 +16,8 @@ Select one of the following radio buttons:
          1. The message that will displayed when form is submitted is "Thank you! You are successfully registered." 
        * **_Open a specially prepared page..._**
          1. Click Select a page button, from the tree select the page that opens when registration is complete, and click Done selecting.
-    5. In Login page section, select the page where you have dropped Login form widget
+    5. Under Login page, select the page that opens when the user clicks "Back to Login" link.
+The page must have Login form widget (http://docs.sitefinity.com/login-widget) added to it.
     6. In Registration form template dropdown, choose the template for the registration form.
 You can create a custom template by clicking Create New Template. You can edit existing templates by selecting them and clicking Edit template.
 For more information, see [Create and edit widget templates](http://docs.sitefinity.com/create-and-edit-widget-templates).
