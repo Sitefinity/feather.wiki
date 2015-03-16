@@ -42,3 +42,31 @@ _Users will see the profile in preview with the option to edit it._
 1. Choose an edit template.
 
     - There is one edit template out of the box - _ProfileEdit_. Any view template that exists in _~/Mvc/Views/Profile_ and starts with _Edit._ will be available in the drop down.
+
+###Advanced configuration
+
+1. Set up _Profile_ widget to display the profile of a specific user:
+
+    - Fill out the _UserName_ field with the user name of the user;
+    - Modify _MembershipProvider_ if the user is from a non-default membership provider;
+
+1. The _ProfileBindings_ property:
+
+```json
+   [
+      {
+         ProfileType: "Telerik.Sitefinity.Security.Model.SitefinityProfile",
+         Properties: [
+            { Name: "FirstName", FieldName: "FirstName", Required: true },
+            { Name: "LastName", FieldName: "LastName", Required: true }, 
+            { Name: "About", FieldName: "About" } 
+         ]
+      }
+   ]
+```
+
+   This property specifies how profile properties are bound to the form. If you have a custom field for profiles that you want to be editable you can add it in the Properties collection just like the default fields. The model of the profile widget will have a _Profile_ dictionary containing the properties that were mapped in the _ProfileBindings_.
+
+```cshtml
+   @Html.TextBoxFor(u => u.Profile["FirstName"])
+```
