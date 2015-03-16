@@ -6,7 +6,7 @@ To setup login on your website, perform the following:
 
 1. Drag the *Login widget* on the page and click the *Edit* button in the upper-right corner of the widget.
     * Select a page where the user will be redirected after login.
-    * Select a page with *Registration widget* on it.
+    * Select a page with *Registration widget* on it. The user will be redirected there after clicking the *Register now* link.
     * Select whether you want the user to see the *Remember me* checkbox.
     * Select whether the user will be able to reset his password.
 
