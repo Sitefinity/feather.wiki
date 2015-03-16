@@ -1,11 +1,11 @@
 Use this widget to display information of the currently logged user. The widget provides also ability to logout and login as well.
 Perform the following procedure:
- 1.	Drag the Login / Logout button widget on the page and click the Edit button in the upper-right corner of the widget.
+ -	Drag the Login / Logout button widget on the page and click the Edit button in the upper-right corner of the widget.
 The widget configuration opens in advanced mode.
- 2.	By default the Login / Logout button  widget displays the first, the last name, user avatar image and a logout button who is currently logged in. 
+ -	By default the Login / Logout button  widget displays the first, the last name, user avatar image and a logout button who is currently logged in. 
 
 ![Image title](Documentation/Images/loginwidget.png)
- 3.	Login button and “Register now” link will be displayed if user is not login.
+ -	Login button and “Register now” link will be displayed if user is not login.
 
 The Login/Logout button widget provides the following configurations:
 -	Login page selector –  If you have the Login form and the Login/Logout button widgets on different pages, you must a page, where the Login widget is dropped. This way, when an unlogged user, clicks the Log in link, the Login page is displayed.
