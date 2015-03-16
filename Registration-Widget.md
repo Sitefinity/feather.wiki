@@ -12,7 +12,7 @@ After you place the *Registration* widget on your page, perform the following:
        For more information about roles, see [Overview: Roles](http://docs.sitefinity.com/overview-roles).
     4. In When the form is successfully submitted... choose what to display after the registration form have  been completed by the user.
 Select one of the following radio buttons:
-* **_Show a message_**
+       * **_Show a message_**
 In the text box, enter the message that is displayed when form is submitted.
 * Open a specially prepared page...
 Click Select a page button, from the tree select the page that opens when registration is complete, and click Done selecting.
