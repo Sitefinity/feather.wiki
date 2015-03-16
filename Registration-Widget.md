@@ -13,9 +13,9 @@ After you place the *Registration* widget on your page, perform the following:
     4. In When the form is successfully submitted... choose what to display after the registration form have  been completed by the user.
 Select one of the following radio buttons:
 * Show a message
-* In the text box, enter the message that is displayed when form is submitted.
+In the text box, enter the message that is displayed when form is submitted.
 * Open a specially prepared page...
-* Click Select a page button, from the tree select the page that opens when registration is complete, and click Done selecting.
+Click Select a page button, from the tree select the page that opens when registration is complete, and click Done selecting.
     5. Click the image you want to display.  
     6. Click the _Done_ button.  
 
