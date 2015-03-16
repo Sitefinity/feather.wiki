@@ -17,7 +17,7 @@ Select one of the following radio buttons:
        * **_Open a specially prepared page..._**
          1. Click Select a page button, from the tree select the page that opens when registration is complete, and click Done selecting.
     5. Under Login page, select the page that opens when the user clicks "Back to Login" link.
-The page must have Login form widget (http://docs.sitefinity.com/login-widget) added to it.
+The page must have Login form widget (https://github.com/Sitefinity/feather-docs/wiki/Login-Form-Widget) added to it.
     6. In Registration form template dropdown, choose the template for the registration form.
     7. In More options section, for CSS class input field, you can choose a class name for the Registration widget if later you want to set a CSS style for this particular widget.
 
@@ -28,7 +28,7 @@ If, after the user account has been activated, you want to send a confirmation e
 In 'Success' email template, select the template for the email that the system sends to the user when the account has been successfully activated.
   * **_After a confirmation_**
     1.  Under Confirmation page, select the page that opens when the user clicks the confirmation link in the email.
-The page must have the [Account activation widget](http://docs.sitefinity.com/account-activation-widget) added to it.
+The page must have the [Account activation widget](https://github.com/Sitefinity/feather-docs/wiki/Account-Activation-Widget) added to it.
      2.  Click Select a page… button, select the page from the tree, and click Done selecting.
      3.  Select a template for the email that the system sends to the user for account confirmation.
 
