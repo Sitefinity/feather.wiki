@@ -26,8 +26,6 @@ The page must have Login form widget (http://docs.sitefinity.com/login-widget) a
      1. The account is activated when the user clicks Register button in the registration form.
 If, after the user account has been activated, you want to send a confirmation email, select Send an email for successful registration checkbox.
 In 'Success' email template, select the template for the email that the system sends to the user when the account has been successfully activated.
-     2. You can create a custom template by clicking Create New Template. You can edit existing templates by selecting them and clicking Edit template.
-For more information, see [Create and edit widget templates](http://docs.sitefinity.com/create-and-edit-widget-templates).
   * **_After a confirmation_**
     1.  Under Confirmation page, select the page that opens when the user clicks the confirmation link in the email.
 The page must have the [Account activation widget](http://docs.sitefinity.com/account-activation-widget) added to it.
