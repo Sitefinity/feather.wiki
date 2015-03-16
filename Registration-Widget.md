@@ -36,8 +36,8 @@ When you are finished with all the settings, click Save.
 The Registration window closes and the Registration widget is configured to display the users you have selected.
 For more information about advanced configuration options, see [Advanced configuration of widgets](http://docs.sitefinity.com/advanced-configuration-of-widgets).
 
-You can create a custom template for  Registration form 
 ## Create new widget templates
+You can create a custom template for  Registration form.
 ### From the backend
 To create a new widget template for the _Registration_ widget in the backend:
 1. Navigate to  
