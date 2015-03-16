@@ -19,6 +19,7 @@
 <a href="wiki/Image-widget">Image</a><br>
 <a href="wiki/Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget">Use Images in Content Block</a><br>
 <a href="wiki/Use-Link-selector-in-Content-block-widget">Use Link selector in Content Block</a><br>
+<a href="wiki/Login---Logout-widget">Use Login status</a><br>
 </p>
 </blockquote>
 </td>
