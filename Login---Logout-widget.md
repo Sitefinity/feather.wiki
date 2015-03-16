@@ -3,6 +3,9 @@ Perform the following procedure:
  1.	Drag the Login / Logout button widget on the page and click the Edit button in the upper-right corner of the widget.
 The widget configuration opens in advanced mode.
  2.	By default the Login / Logout button  widget displays the first, the last name, user avatar image and a logout button who is currently logged in. 
+
+![Image title](Documentation/Images/loginwidget.png)
+
  3.	Login button and “Register now” link will be displayed if user is not login.
 
 The Login/Logout button widget provides the following configurations:
