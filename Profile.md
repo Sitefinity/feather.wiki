@@ -50,7 +50,7 @@ _Users will see the profile in preview with the option to edit it._
     - Fill out the _UserName_ field with the user name of the user;
     - Modify _MembershipProvider_ if the user is from a non-default membership provider;
 
-1. Profile bindings:
+1. The _ProfileBindings_ property:
 
 ```json
    [
@@ -63,4 +63,10 @@ _Users will see the profile in preview with the option to edit it._
          ]
       }
    ]
+```
+
+   This property specifies how profile properties are bound to the form. If you have a custom field for profiles that you want to be editable you can add it in the Properties collection just like the default fields. The model of the profile widget will have a _Profile_ dictionary containing the properties that were mapped in the _ProfileBindings_.
+
+```cshtml
+   @Html.TextBoxFor(u => u.Profile["FirstName"])
 ```
