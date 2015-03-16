@@ -41,3 +41,7 @@ Create templates in the file system:
 
 Once you create the new *LoginStatus* widget template, you can use it when you open the widget for editing.
 
+Here is a links to the default *Login / Logout button* templates, that Feather ships with:
+ - https://github.com/Sitefinity/feather-widgets/blob/master/Telerik.Sitefinity.Frontend.Identity/Mvc/Views/LoginStatus/LoginStatus.LoginButton.cshtml
+ - https://github.com/Sitefinity/feather-widgets/blob/master/Telerik.Sitefinity.Frontend.Identity/Mvc/Views/LoginStatus/LoginStatus.LoginName.cshtml
+
