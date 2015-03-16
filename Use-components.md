@@ -1,4 +1,4 @@
-_Feather_'s components are a powerful way of describing dependencies. Every component in _Feather_ requires a list of scripts to run. For example if you want to use the *sf-image-selector* in your designer-view, you have to describe the 26 scripts it depends on (see [Use-an-image-selector](Use-an-image-selector)). With components, you only need to add one dependency - in this case "sf-image-selector", making your DesignerView.YourView.json look like this:
+_Feather_'s components are a powerful way of describing dependencies. Every component in _Feather_ requires a list of scripts to run. For example if you want to use the *sf-image-selector* in your designer-view, you have to describe the 26 scripts it depends on (see [Use-an-image-selector](Use-an-image-selector)). With components, you only need to add **one** dependency - in this case "sf-image-selector", making your DesignerView.YourView.json look like this:
 
 ```JSON
    {
