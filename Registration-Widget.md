@@ -19,8 +19,6 @@ Select one of the following radio buttons:
     5. Under Login page, select the page that opens when the user clicks "Back to Login" link.
 The page must have Login form widget (http://docs.sitefinity.com/login-widget) added to it.
     6. In Registration form template dropdown, choose the template for the registration form.
-You can create a custom template by clicking Create New Template. You can edit existing templates by selecting them and clicking Edit template.
-For more information, see [Create and edit widget templates](http://docs.sitefinity.com/create-and-edit-widget-templates).
     7. In More options section, for CSS class input field, you can choose a class name for the Registration widget if later you want to set a CSS style for this particular widget.
 
 3. In the Account activation tab page, you choose when to activate the account of the user who completed the registration form. Select one of the following radio buttons:
