@@ -19,15 +19,15 @@ You can create new widget templates for the _Change password_ widget either in S
 
 ### From the backend  
 To create a new widget template for the _Change password_ widget in the backend:  
-1. Navigate to Design -> Widget Templates -> Create a template.  
-2. From the dropdown menu, choose Change password (MVC).  
+ 1. Navigate to Design -> Widget Templates -> Create a template.  
+ 2. From the dropdown menu, choose Change password (MVC).  
 **Note:** The name of your template must match the pattern **ChangePassword.YourTitle**  
 Once you create the new template, you can use it when you open the _Change password_ widget for editing.  
 
 ### In the file system  
 You can also create a new widget template by adding it directly into the file system:  
-1. Navigate to the project folder -> ~\MVC\Views.  
-2. Create a _ChangePassword_ folder.  
-3. Add a new view as a .cshtml file.  
+ 1. Navigate to the project folder -> ~\MVC\Views.  
+ 2. Create a _ChangePassword_ folder.  
+ 3. Add a new view as a .cshtml file.  
 **Note:** The filename must match the pattern **ChangePassword.YourTitle**  
 Once you create the new template, you can use it when you open the _Change password_ widget for editing.
