@@ -21,6 +21,7 @@ The **sfImageField** directive exposes the following attributes:
 | **sf-provider** | Accepts a provider name to use when retrieving the items to display. |
 | **sf-template-url**  | Allows you to override the template of the image field. |
 | **sf-template-assembly**  | Specifies the assembly where the template of the image field is located. |
+| **sf-auto-open-selector**  | Specifies if the image selector will open initially if no image is bound. |
 
 
 ### Add the image field directive
@@ -78,6 +79,7 @@ To enable _AngularJs_ to link the **sfImageField** directive in your custom desi
 
   ```HTML
     <sf-image-field 
+        sf-auto-open-selector
         sf-model="selectedImageId"
         sf-image="selectedImage"
         sf-provider="imageProvider"/>
@@ -91,5 +93,5 @@ To enable _AngularJs_ to link the **sfImageField** directive in your custom desi
         $scope.imageProvider = null;
     }]);
     ```
-   Since there is no selected image when first initialized, the code above opens an image selector. After you perform a selection the image and its _Id_ are kept in their respective scope variables: **selectedImage** and **selectedImageId**. The **imageProvider** variable holds the name of the provider from which to load the image libraries.  
+   Since there is no selected image when first initialized and the **sf-auto-open-selector** attribute is present, the code above opens an image selector. After you perform a selection the image and its _Id_ are kept in their respective scope variables: **selectedImage** and **selectedImageId**. The **imageProvider** variable holds the name of the provider from which to load the image libraries.  
    **NOTE**: The image selector can load images from different providers.
