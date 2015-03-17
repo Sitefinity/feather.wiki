@@ -20,7 +20,7 @@
 <a href="wiki/Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget">Use Images in Content Block</a><br>
 <a href="wiki/Use-Link-selector-in-Content-block-widget">Use Link selector in Content Block</a><br>
 <a href="wiki/LoginLogout-button-widget">Login\Logout button</a><br>
-<a href="wiki/Profile">Profile</a><br>
+<a href="wiki/Profile-widget">Profile</a><br>
 
 </p>
 </blockquote>
