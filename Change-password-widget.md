@@ -9,7 +9,7 @@ _Show message_ is selected option by default. If you would like to open another 
 All _Change password_ widget templates created from the backend and in file system are listed in _Template_ dropdown.
 1. To apply styling to the _Change password_ widget, expand _More options_ and set CSS classes.  
 CSS classes are applied to the div element that contains the _Change password_ widget.  
-1. In case you created predefined styles, you can use the Style dropdown menu, which lists your predefined styles. For more information about predefined styles, see [Adding predefined styles to widget](https://github.com/Sitefinity/feather/wiki/Adding-predefined-styles-to-widget).  
+1. In case you have created predefined styles, you can use the Style dropdown menu, which lists your predefined styles. For more information about predefined styles, see [Adding predefined styles to widget](https://github.com/Sitefinity/feather/wiki/Adding-predefined-styles-to-widget).  
 1. Click _Save_.  
 1. Publish the page.  
 When a user is logged into your website and navigate to the page with _Change password_ widget, he or she can change his/her password by typing the old password and the new password.
