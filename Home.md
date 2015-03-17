@@ -92,7 +92,7 @@
 <a href="Use-a-custom-widget-designer-window">Use a custom window</a><br>
 <a href="Customize-properties-displayed-inside-the-property-editor">Customize the property editor </a>
 <a href="How-to-create-custom-designer-view-for-Dynamic-content-MVC-widgets">Create a custom designer view for Dynamic Content widgets</a><br>
-<a href="Use-components">Use components</a></p>
+<a href="Use-components-for-resolving-script-dependencies">Use components for resolving script dependencies</a></p>
 </blockquote>
 </td>
 </tr>
