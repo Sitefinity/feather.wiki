@@ -1,4 +1,4 @@
-The following article lists all available scripts according to the selectors structure (for a complete list of available client components check [Use components](Use-components)):
+The following article lists all available scripts according to the selectors structure (for a complete list of available client components check [Use-components-for-resolving-script-dependencies](Use-components-for-resolving-script-dependencies)):
 
 * client-components/selectors
  * common
