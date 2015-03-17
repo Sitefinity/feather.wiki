@@ -17,7 +17,7 @@
 [Image](Image-widget)  
 [Use Images in Content Block](Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget)  
 [Use Link selector in Content Block](Use-Link-selector-in-Content-block-widget)
-[Use Login status](Login---Logout-widget)
+[Use Login status](LoginLogout-button-widget)
 
 **Customize Stock Widgets**  
 [Change widget templates](Change-MVC-widget-templates)  
