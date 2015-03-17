@@ -18,6 +18,7 @@
 [Use Images in Content Block](Use-images-from-Sitefinity-libraries-in-Feather-Content-block-widget)  
 [Use Link selector in Content Block](Use-Link-selector-in-Content-block-widget)
 [Login\Logout button](LoginLogout-button-widget)
+[Profile](Profile-widget)
 
 **Customize Stock Widgets**  
 [Change widget templates](Change-MVC-widget-templates)  
