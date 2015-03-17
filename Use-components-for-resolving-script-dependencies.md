@@ -1,4 +1,4 @@
-Each _Feather_ component requires you to describe all scripts that it depends on, so you can use it. For example, if you want to use the *sf-image-selector* in your designer view, you need to describe the 26 scripts the selector depends on. For more information, see [Use-an-image-selector](Use-an-image-selector). 
+Each _Feather_ client-side component requires you to describe all scripts that it depends on, so you can use it. For example, if you want to use the *sf-image-selector* in your designer view, you need to describe the 26 scripts the selector depends on. For more information, see [Use-an-image-selector](Use-an-image-selector). 
 
 _Feather_ enables you specify the component you rely on as a single alias, instead of having to describe all component's script dependencies. What you do is add just **one** dependency to the component. For example, you add a dependency to the **sf-image-selector** and as a result, your **DesignerView.YourView.json** has the following content:
 
