@@ -10,18 +10,10 @@ This tutorial demonstrates how to add a page selector in a MVC widget designer's
 {
   "priority": 1,
   "scripts": [
-	"Mvc/Scripts/Angular/angular-resource.min.js",
-	"Mvc/Scripts/sf-loading.js",
-	"client-components/selectors/common/sf-services.js",
-	"client-components/selectors/common/sf-selectors.js",
-	"client-components/selectors/common/sf-items-tree.js",
-	"client-components/selectors/common/sf-list-selector.js",
-	"client-components/selectors/pages/sf-external-urls-view.js",
-	"client-components/selectors/pages/sf-selected-pages-view.js",
-	"client-components/selectors/common/sf-selected-items-view.js",
-	"client-components/selectors/pages/sf-page-service.js",
-	"client-components/selectors/pages/sf-page-selector.js"
-    ]
+    "client-components/selectors/pages/sf-page-service.js",
+    "client-components/selectors/pages/sf-page-selector.js"
+  ],
+  "components" : ["sf-services", "sf-items-filter", "sf-shrinked-breadcrumb", "sf-items-tree", "sf-list-selector", "sf-loading", "sf-external-urls-view", "sf-selected-items-view", "sf-selected-pages-view"]
 }
     ```
 2. In your designerview-_yourview_.js place the following snippet right before the definition of your custom view controller:
