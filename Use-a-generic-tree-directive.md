@@ -33,10 +33,9 @@ To enable _AngularJs_ to link the **sfTree** directive in your custom designer v
    {
       "priority": 1,
       "scripts": [
-        "Mvc/Scripts/Angular/angular-resource.min.js",
-        "client-components/selectors/common/sf-services.js",
         "client-components/collections/sf-tree.js"
-        ]
+      ],
+      "components" : ["sf-services"]
    }
    ```
 2. In your **designerview-yourview.js** file, right before the definition of your custom view controller, place the following code snippet:
