@@ -39,15 +39,11 @@ To add the _Library selector_:
     ```json
 {
     "priority": 1,
-      "scripts": [
-      "Mvc/Scripts/Angular/angular-resource.min.js",
-      "client-components/selectors/common/sf-services.js",
-      "client-components/selectors/common/sf-selectors.js",
-      "client-components/selectors/common/sf-items-tree.js",
-      "client-components/selectors/common/sf-list-selector.js",
-      "client-components/selectors/common/sf-selected-items-view.js",
-      "client-components/selectors/media/sf-media-service.js",
-      "client-components/selectors/media/sf-library-selector.js"]
+    "scripts" : [
+        "client-components/selectors/media/sf-library-selector.js",
+        "client-components/selectors/media/sf-media-service.js"
+    ],
+    "components" : ["sf-services", "sf-shrinked-breadcrumb", "sf-items-filter", "sf-items-tree", "sf-selected-items-view", "sf-list-selector"]
 }
     ```
 
