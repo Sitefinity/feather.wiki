@@ -23,7 +23,7 @@ The following example demonstrates how to add a generic tree directive in a widg
         "client-components/fields/flat-taxon-field/sf-flat-taxon-field.js"
   ],
   "components" : ["sf-services", "sf-fields"]
-    }
+  }
     ```
 2. In your **designerview-yourview.js** file, right before the definition of your custom view controller, place the following code snippet:
 
