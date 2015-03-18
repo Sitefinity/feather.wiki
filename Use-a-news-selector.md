@@ -13,15 +13,10 @@ You must have at least one News item created in order to use the selector. For m
 {
   "priority": 1,
   "scripts": [
-	"Mvc/Scripts/Angular/angular-resource.min.js",
-	"Mvc/Scripts/sf-loading.js",
-	"client-components/selectors/common/sf-services.js",
-	"client-components/selectors/common/sf-selectors.js",
-	"client-components/selectors/common/sf-list-selector.js",
-	"client-components/selectors/common/sf-selected-items-view.js",
 	"client-components/selectors/news/sf-news-item-service.js",
 	"client-components/selectors/news/sf-news-selector.js"
-    ]
+  ],
+  "components" : ["sf-services", "sf-items-filter", "sf-endless-scroll", "sf-list-selector", "sf-loading", "sf-selected-items-view"]
 }
     ```
 
