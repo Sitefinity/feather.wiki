@@ -24,7 +24,7 @@ The following list describes all components you can use:
 | **[sf-drag-drop](https://github.com/Sitefinity/feather/wiki/Use-a-drag-and-drop-directive)** | Add drag and drop functionality to an HTML element. |
 | **[sf-flat-taxon-field](https://github.com/Sitefinity/feather/wiki/Use-a-flat-taxon-field)** | Select and create taxons by typing their name in a text box. |
 | **[sf-image-field](https://github.com/Sitefinity/feather/wiki/Use-an-image-field-directive)** | Select and display an image from the existing libraries in your website. |
-| **sf-media-field** | Select and display an document from the existing libraries in your website. |
+| **[sf-media-field](https://github.com/Sitefinity/feather/wiki/Use-a-media-field-directive)** | Select and display an document from the existing libraries in your website. |
 | **[sf-news-selector](https://github.com/Sitefinity/feather/wiki/Use-a-news-selector)** | Select news from your Sitefinity application. |
 | **[sf-page-selector](https://github.com/Sitefinity/feather/wiki/Use-a-page-selector)** | Select pages from your Sitefinity application. |
 | **[sf-multisite-page-selector](https://github.com/Sitefinity/feather/wiki/Use-a-multisite-page-selector)** | Select pages, based on the sites and available languages in your Sitefinity application. |
