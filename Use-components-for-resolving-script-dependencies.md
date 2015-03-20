@@ -38,5 +38,5 @@ The following list describes all components you can use:
 | **[sf-link-selector](https://github.com/Sitefinity/feather/wiki/Use-a-Link-selector)** | Generate hyperlinks to a website, a page from this site, an anchor in the text or an email. |
 | **[sf-library-selector](https://github.com/Sitefinity/feather/wiki/Use-a-library-selector)** | Select from a list of all existing libraries in your website. |
 | **[sf-image-selector](https://github.com/Sitefinity/feather/wiki/Use-an-image-selector)** | Display and retrieve one or several selected images. |
-| **sf-document-selector** | Display and retrieve one or several selected documents. |
+| **[sf-document-selector](https://github.com/Sitefinity/feather/wiki/Use-a-document-selector)** | Display and retrieve one or several selected documents. |
 | **[sf-role-selector](https://github.com/Sitefinity/feather/wiki/Use-a-role-selector)** | Display and select from a list of all existing roles defined in your website. |
