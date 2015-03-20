@@ -11,14 +11,11 @@ The image below shows a flat taxon selector for the News widget:
     ```json
 {
   "priority": 1,
-  "scripts": [
-	"Mvc/Scripts/Angular/angular-resource.min.js",
-	"client-components/selectors/common/sf-services.js",
-	"client-components/selectors/common/sf-selectors.js",
-	"client-components/selectors/common/sf-list-selector.js",
-	"client-components/selectors/taxonomies/sf-flat-taxon-service.js",
-	"client-components/selectors/taxonomies/sf-taxon-selector.js"
-    ]
+  "scripts" : [
+    "client-components/selectors/taxonomies/sf-flat-taxon-service.js",
+    "client-components/selectors/taxonomies/sf-taxon-selector.js"
+  ],
+  "components" : ["sf-services", "sf-selectors", "sf-items-filter", "sf-endless-scroll", "sf-loading", "sf-selected-items-view", "sf-list-selector"]
 }
     ```
 2. In your designerview-_yourview_.js place the following snippet right before the definition of your custom view controller:

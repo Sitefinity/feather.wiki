@@ -18,14 +18,12 @@ The following example demonstrates how to add a generic tree directive in a widg
   {
   "priority": 1,
   "scripts": [
-        "Mvc/Scripts/Angular/angular-resource.min.js",
         "Mvc/Scripts/ng-tags-input.min/ng-tags-input.min.js",
-        "client-components/selectors/common/sf-services.js",
         "client-components/selectors/taxonomies/sf-flat-taxon-service.js",
-        "client-components/fields/sf-fields.js",
         "client-components/fields/flat-taxon-field/sf-flat-taxon-field.js"
-        ]
-    }
+  ],
+  "components" : ["sf-services", "sf-fields"]
+  }
     ```
 2. In your **designerview-yourview.js** file, right before the definition of your custom view controller, place the following code snippet:
 

@@ -47,34 +47,14 @@ To enable _AngularJs_ to link the **sfImageSelector** directive in your custom d
    ```JSON
    {
 	"priority": 1,
-	"scripts": [
-		"Mvc/Scripts/Angular/angular-resource.min.js",
-		"Mvc/Scripts/expander.js",
-		"Mvc/Scripts/ng-tags-input.min/ng-tags-input.min.js",
-		"client-components/fields/sf-fields.js",
-		"client-components/fields/flat-taxon-field/sf-flat-taxon-field.js",
-		"client-components/collections/sf-infinite-scroll.js",
-		"client-components/collections/sf-collection.js",
-		"client-components/collections/sf-tree.js",
-		"client-components/sorting/sf-sort-box.js",
-		"client-components/search/sf-search-box.js",
-		"client-components/selectors/common/sf-services.js",
-		"client-components/selectors/common/sf-selectors.js",
-		"client-components/selectors/common/sf-list-selector.js",
-		"client-components/selectors/common/sf-items-tree.js",
-		"client-components/selectors/common/sf-selected-items-view.js",
-		"client-components/selectors/taxonomies/sf-flat-taxon-service.js",
-		"client-components/selectors/taxonomies/sf-hierarchical-taxon-service.js",	
-		"client-components/selectors/taxonomies/sf-taxonomy-service.js",
-		"client-components/selectors/taxonomies/sf-hierarchical-taxon-selector.js",
+	"scripts" : [
+		"client-components/selectors/media/sf-image-selector.js",
 		"client-components/selectors/media/sf-media-service.js",
-		"client-components/selectors/media/sf-media-filter.js",
-		"client-components/selectors/media/sf-library-selector.js",
-		"client-components/fields/drag-drop/sf-drag-drop.js",
-		"client-components/selectors/common/sf-provider-service.js",
-		"client-components/selectors/common/sf-provider-selector.js",
-		"client-components/selectors/media/sf-image-selector.js"
-	    ]
+  		"client-components/selectors/media/sf-media-filter.js",
+		"client-components/selectors/taxonomies/sf-flat-taxon-service.js",
+		"client-components/selectors/taxonomies/sf-hierarchical-taxon-service.js"
+	],
+	"components" : ["sf-services", "sf-selectors", "sf-infinite-scroll", "sf-collection", "sf-tree", "sf-search-box", "sf-sort-box", "sf-drag-drop", "sf-list-selector", "sf-library-selector", "sf-flat-taxon-field", "sf-provider-selector", "sf-loading", "sf-expander", "sf-hierarchical-taxon-selector"]
     }
 
    ```

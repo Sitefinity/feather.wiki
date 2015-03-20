@@ -11,19 +11,10 @@ The _Multisite page selector_ is used to select different pages, based on the si
 {
     "priority": 1,
     "scripts": [
-        "Mvc/Scripts/Angular/angular-resource.min.js",
-        "client-components/selectors/common/sf-services.js",
-        "client-components/selectors/common/sf-selectors.js",
         "client-components/selectors/multi-site/sf-multi-site-service.js",
-        "client-components/selectors/multi-site/sf-multisite-page-selector.js",
-        "client-components/selectors/multi-site/sf-site-selector.js",
-        "client-components/selectors/localization/sf-language-selector.js",
-        "client-components/selectors/localization/sf-language-service.js",
-        "client-components/selectors/common/sf-list-selector.js",
-        "client-components/selectors/common/sf-items-tree.js",
-        "client-components/selectors/pages/sf-page-service.js",
-        "client-components/selectors/pages/sf-page-selector.js"
-    ]
+        "client-components/selectors/multi-site/sf-multisite-page-selector.js"
+    ],
+    "components" : ["sf-services", "sf-selectors", "sf-list-selector", "sf-items-tree", "sf-site-selector", "sf-language-selector", "sf-page-selector"]
 }
 
     ```

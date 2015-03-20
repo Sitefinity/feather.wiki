@@ -8,10 +8,9 @@ To add the sort box directive:
    {
       "priority": 1,
       "scripts": [
-        "Mvc/Scripts/Angular/angular-resource.min.js",
-        "client-components/selectors/common/sf-services.js",
-        "client-components/sorting/sf-sort-box.js"
-        ]
+            "client-components/sorting/sf-sort-box.js"
+      ],
+      "components" : ["sf-services"]
    }
    ```
 2. In the **designerview-yourview.js** file, place the following snippet right before the definition of your custom view controller:
