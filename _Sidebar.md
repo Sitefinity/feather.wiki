@@ -89,6 +89,7 @@
 [Drag and drop directive](Use-a-drag-and-drop-directive)  
 [Flat taxon field directive](Use-a-flat-taxon-field)  
 [Image field directive](Use-an-image-field-directive)
+[Media field directive](Use-a-media-field-directive)
 
 **Advanced**  
 [Display error message when exception occurs](Display-error-message-when-exception-occurs)  
