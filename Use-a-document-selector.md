@@ -19,7 +19,7 @@ The **sfDocumentSelector** is a directive with an [isolated scope](https://docs.
 
 The following image is an example of an document selector:
 
-![Image title](Documentation/Images/sfImageSelector.png)
+![Image title](Documentation/Images/docSelector.PNG)
 
 ##### Attributes
 
