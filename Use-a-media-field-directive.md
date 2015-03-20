@@ -45,6 +45,7 @@ To enable _AngularJs_ to link the **sfMediaField** directive in your custom desi
 
    ```Javascript
    var designerModule = angular.module('designer');
+   angular.module('designer').requires.push('sfSelectors');
    angular.module('designer').requires.push('sfMediaField');
    ```
 3. In your **DesignerView.YourView.cshtml** file, place the following tag where you want to render the **sfMediaField** directive:
