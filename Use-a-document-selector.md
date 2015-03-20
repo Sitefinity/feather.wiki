@@ -1,46 +1,46 @@
-The image selector enables you to display and retrieve one or several selected images. 
+The document selector enables you to display and retrieve one or several selected documents. 
 
-Using the image selector, you can:
-* Select and deselect images
-* Select one or multiple images
-* Upload images by either selecting them from a list, or using drag and drop
-* Search for images in the currently opened library or in all libraries
-* Select the provider from which to retrieve images
-* Filter images by _Libraries_, _Categories_, _Tags_, or _Dates_
-* Sort images by _Title_, _Date created_, or _Date modified_
+Using the document selector, you can:
+* Select and deselect documents
+* Select one or multiple documents
+* Upload documents by either selecting them from a list, or using drag and drop
+* Search fror documents in the currently opened library or in all libraries
+* Select the provider from which to retrieve documents
+* Filter documents by _Libraries_, _Categories_, _Tags_, or _Dates_
+* Sort documents by _Title_, _Date created_, or _Date modified_
 
-**NOTE**: You can change the image selector's behavior by editing the _Advanced_ settings. 
+**NOTE**: You can change the document selector's behavior by editing the _Advanced_ settings. 
 
-The images you select are kept in a scope **array** variable. The default template visualizes images using the **sfCollection** directive. For more information, see [Use a generic collection directive] (Use-a-generic-collection-directive). 
+The documents you select are kept in a scope **array** variable. The default template visualizes documents using the **sfCollection** directive. For more information, see [Use a generic collection directive] (Use-a-generic-collection-directive). 
 
-You can use the image selector in the frontend, as well as in the backend. For example, on a page, as well as in a widget designer. For more information, see [Use content selectors outside of a widget designer's view](Use-content-selectors-outside-of-a-widget-designer's-view).
+You can use the document selector in the frontend, as well as in the backend. For example, on a page, as well as in a widget designer. For more information, see [Use content selectors outside of a widget designer's view](Use-content-selectors-outside-of-a-widget-designer's-view).
 
-The **sfImageSelector** is a directive with an [isolated scope](https://docs.angularjs.org/guide/directive#isolating-the-scope-of-a-directive) that is defined in a module with the same name: **sfImageSelector**.
+The **sfDocumentSelector** is a directive with an [isolated scope](https://docs.angularjs.org/guide/directive#isolating-the-scope-of-a-directive) that is defined in a module with the same name: **sfDocumentSelector**.
 
-The following image is an example of an image selector:
+The following image is an example of an document selector:
 
 ![Image title](Documentation/Images/sfImageSelector.png)
 
 ##### Attributes
 
-The **sfImageSelector** directive exposes the following attributes:
+The **sfDocumentSelector** directive exposes the following attributes:
 
 | Attribute  | Description  |
 |---|---|
 | **sf-model** | Accepts a scope variable that holds the selected items. |
 | **sf-filter** | Accepts a filter object to use when filtering displayed items. |
 | **sf-provider** | Accepts a provider name to use when retrieving the items to display. |
-| **sf-multiselect**  | Specifies whether the image selector allows multiple items to be selected. If not present or set to **false**, every time you click the array of selected items will hold only one item - the clicked one.|
-| **sf-deselectable**  | Specifies whether the image selector allows selected items to be deselected when they are clicked again. If an item is deselected, it is removed from the array of selected items. |
-| **sf-template-url**  | Allows you to override the template of the image selector. |
-| **sf-template-assembly**  | Specifies the assembly where the template of the image selector is located. |
+| **sf-multiselect**  | Specifies whether the document selector allows multiple items to be selected. If not present or set to **false**, every time you click the array of selected items will hold only one item - the clicked one.|
+| **sf-deselectable**  | Specifies whether the document selector allows selected items to be deselected when they are clicked again. If an item is deselected, it is removed from the array of selected items. |
+| **sf-template-url**  | Allows you to override the template of the document selector. |
+| **sf-template-assembly**  | Specifies the assembly where the template of the document selector is located. |
 
 
-### Add the image selector directive
+### Add the document selector directive
 
-The following example demonstrates how to add a image selector directive in a widget designer's view.
+The following example demonstrates how to add a document selector directive in a widget designer's view.
 
-To enable _AngularJs_ to link the **sfImageSelector** directive in your custom designer view, you must load the script of the directive and add a dependency to the module:
+To enable _AngularJs_ to link the **sfDocumentSelector** directive in your custom designer view, you must load the script of the directive and add a dependency to the module:
 
 1. In your **DesignerView.YourView.json** file, add a scripts array. As a result, the file content should be similar to the following:
 
@@ -73,7 +73,7 @@ To enable _AngularJs_ to link the **sfImageSelector** directive in your custom d
 		"client-components/fields/drag-drop/sf-drag-drop.js",
 		"client-components/selectors/common/sf-provider-service.js",
 		"client-components/selectors/common/sf-provider-selector.js",
-		"client-components/selectors/media/sf-image-selector.js"
+		"client-components/selectors/media/sf-document-selector.js"
 	    ]
     }
 
@@ -82,12 +82,12 @@ To enable _AngularJs_ to link the **sfImageSelector** directive in your custom d
 
    ```Javascript
    var designerModule = angular.module('designer');
-   angular.module('designer').requires.push('sfImageSelector', 'sfSelectors');
+   angular.module('designer').requires.push('sfDocumentSelector', 'sfSelectors');
    ```
-3. In your **DesignerView.YourView.cshtml** file, place the following tag where you want to render the **sfImageSelector** directive:
+3. In your **DesignerView.YourView.cshtml** file, place the following tag where you want to render the **sfDocumentSelector** directive:
 
   ```HTML
-    <sf-image-selector 
+    <sf-document-selector 
         sf-model="selectedItems"
         sf-deselectable
         sf-multiselect/>
@@ -99,10 +99,10 @@ To enable _AngularJs_ to link the **sfImageSelector** directive in your custom d
             $scope.selectedItems = [];
     }]);
     ```
-    The code above shows all images and enables you to select and deselect any of them since both the **sf-deselectable** and **sf-multiselect** attributes are present. The values of the selected images are kept in the _selectedItems_ array.
+    The code above shows all documents and enables you to select and deselect any of them since both the **sf-deselectable** and **sf-multiselect** attributes are present. The values of the selected documents are kept in the _selectedItems_ array.
 
-### Subscribe to image uploaded event
+### Subscribe to document uploaded event
 
-To provide notification when an image is uploaded the **sfImageSelector** directive emits a custom selection event. To subscribe to the selection event, use the following code in your desinger's controller:
+To provide notification when an document is uploaded the **sfDocumentSelector** directive emits a custom selection event. To subscribe to the selection event, use the following code in your desinger's controller:
 
-`$scope.$on('sf-image-selector-image-uploaded', function (event, uploadedImageInfo) { }); `
+`$scope.$on('sf-document-selector-document-uploaded', function (event, uploadedDocumentInfo) { }); `
