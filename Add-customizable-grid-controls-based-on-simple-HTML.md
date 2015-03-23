@@ -16,3 +16,11 @@ _SitefinityWebApp\ResourcePackages\ **[My package name]**\GridSystem\Templates_
 
 Then Feather will automatically add this new grid widget in the toolbox in section named **[My package name]**
 
+
+### How to rename grid widget:
+
+You can rename grid widget by simply renaming the corresponding file. Feather will automatically take care to rename it in the toolbox and over the pages where you already use it.
+
+### Behavior when delete grid widget file:
+
+In case grid widget file is deleted from the file system, error message will be rendered on the frontend to inform that the template cannot be found. The widgets that you have placed inside will not be displayed.
