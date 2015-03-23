@@ -6,7 +6,7 @@ You can use the directive in the frontend, as well as in the backend. For exampl
 
 The **sfMediaField** is a directive with an [isolated scope](https://docs.angularjs.org/guide/directive#isolating-the-scope-of-a-directive) that is defined in a module with the same name: **sfMediaField**.
 
-The following document is an example of an document field:
+The following image is an example of an document field:
 
 ![Document field](Documentation/Images/MediaField.png)
 
@@ -32,15 +32,16 @@ To enable _AngularJs_ to link the **sfMediaField** directive in your custom desi
 
 1. In your **DesignerView.YourView.json** file, add a scripts array. As a result, the file content should be similar to the following:
 
-   ```JSON
-   {
+    ```JSON
+{
 	"priority": 1,
 	"scripts": [
-               "client-components/selectors/taxonomies/sf-taxonomy-service.js"
-	    ]
-    "components": ["sf-media-field"]
-    }
-   ```
+			"client-components/selectors/taxonomies/sf-taxonomy-service.js"
+		],
+	"components": ["sf-media-field"]
+}
+    ```  
+
 2. In your **designerview-yourview.js** file, right before the definition of your custom view controller, place the following code snippet:
 
    ```Javascript
