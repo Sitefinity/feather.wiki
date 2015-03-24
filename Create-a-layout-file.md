@@ -34,7 +34,7 @@ In the markup above, you specify the following layout file content:
 * Document type tag: <!DOCTYPE html>
 * Head tag
 * Body tag
-* One content placeholder inside the Body tag which you create by using a helper method @Html.SfPlaceHolder(). The helper method accepts the name of the placeholder as an optional parameter.
+* Couple of content placeholders inside the Body tag which you create by using a helper method @Html.SfPlaceHolder(). The helper method accepts the name of the placeholder as an optional parameter.
 
 Save the file. 
 
