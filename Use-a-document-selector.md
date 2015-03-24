@@ -4,7 +4,7 @@ Using the document selector, you can:
 * Select and deselect documents
 * Select one or multiple documents
 * Upload documents by either selecting them from a list, or using drag and drop
-* Search fror documents in the currently opened library or in all libraries
+* Search for documents in the currently opened library or in all libraries
 * Select the provider from which to retrieve documents
 * Filter documents by _Libraries_, _Categories_, _Tags_, or _Dates_
 * Sort documents by _Title_, _Date created_, or _Date modified_
@@ -34,7 +34,6 @@ The **sfDocumentSelector** directive exposes the following attributes:
 | **sf-deselectable**  | Specifies whether the document selector allows selected items to be deselected when they are clicked again. If an item is deselected, it is removed from the array of selected items. |
 | **sf-template-url**  | Allows you to override the template of the document selector. |
 | **sf-template-assembly**  | Specifies the assembly where the template of the document selector is located. |
-
 
 ### Add the document selector directive
 
