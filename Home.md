@@ -119,8 +119,6 @@
 <a href="Use-an-image-selector">Use an image selector</a><br>  
 <a href="Use-a-document-selector">Use a document selector</a><br>
 <a href="Use-a-role-selector">Use a role selector</a><br>    
-<a href="Use-a-flat-taxon-field">Use a flat taxon field</a><br>
-
 <a href="List-of-selectors-scripts">List of selectors scripts</a>  </p>
 </blockquote>
 </td>
