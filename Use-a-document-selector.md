@@ -47,7 +47,7 @@ To enable _AngularJs_ to link the **sfDocumentSelector** directive in your custo
    {
 	"priority": 1,
 	"scripts" : [
-		"client-components/selectors/media/sf-document-selector.js",
+		"client-components/selectors/media/documents/sf-document-selector.js",
 		"client-components/selectors/media/sf-media-service.js",
   		"client-components/selectors/media/sf-media-filter.js",
 		"client-components/selectors/taxonomies/sf-flat-taxon-service.js",
