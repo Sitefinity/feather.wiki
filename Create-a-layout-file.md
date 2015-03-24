@@ -22,7 +22,7 @@ Open the layout file you just created and paste the following markup:
 <body>
     <h1>Template based on Layout file by convention</h1>
     <div class="sfPublicWrapper" id="PublicWrapper">
-	@Html.SfPlaceHolder("Contentplaceholder1")
+        @Html.SfPlaceHolder("Contentplaceholder1")
         @Html.SfPlaceHolder("Contentplaceholder2")
         @Html.SfPlaceHolder("Contentplaceholder3")
     </div>
