@@ -37,7 +37,7 @@ To enable _AngularJs_ to link the **sfMediaField** directive in your custom desi
 	"priority": 1,
 	"scripts": [
                "client-components/selectors/taxonomies/sf-taxonomy-service.js"
-	    ]
+	    ],
     "components": ["sf-media-field"]
     }
    ```
