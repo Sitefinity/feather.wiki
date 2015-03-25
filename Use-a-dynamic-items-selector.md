@@ -11,11 +11,7 @@ The following image shows a dynamic items selector for Parent dynamic types **Co
     ```json
 {
   "priority": 1,
-  "scripts" : [
-    "client-components/selectors/dynamic-modules/sf-data-service.js",
-    "client-components/selectors/dynamic-modules/sf-dynamic-items-selector.js"
-  ],
-  "components" : ["sf-services", "sf-endless-scroll", "sf-list-selector", "sf-selected-items-view", "sf-items-filter"]
+  "components" : ["sf-dynamic-items-selector"]
 }
     ```
 
