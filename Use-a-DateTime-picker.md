@@ -9,10 +9,7 @@ By default DateTime picker is used by the timespan selector. For more informatio
     ```json
 {
   "priority": 1,
-  "scripts" : [
-    "client-components/selectors/date-time/sf-date-time-picker.js"
-  ],
-  "components" : ["sf-services", "sf-selectors"]
+  "components" : ["sf-date-time-picker"]
 }
     ```
 
