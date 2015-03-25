@@ -11,10 +11,7 @@ To add the generic collection directive:
     ```json
 {
   "priority": 1,
-  "scripts": [
-      "client-components/collections/sf-collection.js"
-  ],
-  "components" : ["sf-services"]
+  "components" : ["sf-collection"]
 }
     ```
 
