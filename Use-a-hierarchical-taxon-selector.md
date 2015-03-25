@@ -11,11 +11,7 @@ The image below shows a hierarchical selector for the News widget:
     ```json
 { 
     "priority": 1,
-    "scripts" : [
-        "client-components/selectors/taxonomies/sf-hierarchical-taxon-service.js",
-        "client-components/selectors/taxonomies/sf-hierarchical-taxon-selector.js"
-    ],
-    "components" : ["sf-services", "sf-items-filter", "sf-shrinked-breadcrumb", "sf-items-tree", "sf-selected-items-view", "sf-list-selector"]
+    "components" : ["sf-hierarchical-taxon-selector"]
 }
     ```
 
