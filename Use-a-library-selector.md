@@ -39,11 +39,7 @@ To add the _Library selector_:
     ```json
 {
     "priority": 1,
-    "scripts" : [
-        "client-components/selectors/media/sf-library-selector.js",
-        "client-components/selectors/media/sf-media-service.js"
-    ],
-    "components" : ["sf-services", "sf-shrinked-breadcrumb", "sf-items-filter", "sf-items-tree", "sf-selected-items-view", "sf-list-selector"]
+    "components" : ["sf-library-selector"]
 }
     ```
 
