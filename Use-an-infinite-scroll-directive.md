@@ -13,9 +13,7 @@ To enable _AngularJs_ to link the **sfInfiniteScroll** directive in your custom 
    ```JSON
    {
       "priority": 1,
-      "scripts": [
-        "client-components/collections/sf-infinite-scroll.js"
-        ]
+      "components": ["sf-infinite-scroll"]
    }
    ```
 
