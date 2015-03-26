@@ -76,7 +76,7 @@ If you placed your script in another assembly, you can register it in the MVC vi
 
  ```
 @Html.Script("type", "embeddedScriptPath")
-@Html.StyleSheet("type", "embeddedStyleSheetPath")
+
  ```
 
-The type here should be the full namespace to the class and embeddedScriptPath / embeddedStyleSheetPath is the full assembly name of the resource.
+The type here should be the full namespace to the class and embeddedScriptPath is the full assembly name of the resource.
