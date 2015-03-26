@@ -1,6 +1,6 @@
 Using CSS styling, JavaScript logic, and jQuery support is a part of the process of developing your MVC views. Thus, your custom functionality is styled and presented according to your requirements. You can add JavaScript, CSS, and Sitefinity’s built-in jQuery resources. All resources will be moved (style sheets in the **head** tag and scripts in the end of the **body** tag), unless you specify that you don't want them moved.
 
-You must use the **@Html.Script** or **@Html.StyleSheet** method to register resources in MVC views.  **@Html** is an ASP.NET MVC helper method. For more information, see [HTMLHelper methods](http://msdn.microsoft.com/en-us/library/system.web.mvc.htmlhelper_methods%28v=vs.118%29.aspx).
+You should use the **@Html.Script** or **@Html.StyleSheet** method to register resources in MVC views.  **@Html** is an ASP.NET MVC helper method. For more information, see [HTMLHelper methods](http://msdn.microsoft.com/en-us/library/system.web.mvc.htmlhelper_methods%28v=vs.118%29.aspx).
 **Script** and **StyleSheet** methods are part of the Feather helper methods inside the Telerik.Sitefinity.Frontend assembly. 
 
 ###Use Sitefinity's built-in jQuery
