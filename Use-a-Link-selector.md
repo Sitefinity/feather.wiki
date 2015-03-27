@@ -10,13 +10,7 @@ For more information on how to use the _Link selector_, see [Use Link selector i
     ```json
 {
     "priority": 1,
-    "scripts" : [
-        "client-components/selectors/multi-site/sf-multi-site-service.js",
-        "client-components/selectors/pages/sf-page-service.js",
-        "client-components/selectors/tools/sf-link-service.js",
-        "client-components/selectors/tools/sf-link-selector.js"
-    ],
-    "components" : ["sf-services", "sf-selectors", "sf-multisite-page-selector" ]
+    "components" : ["sf-link-selector" ]
 }
     ```
 

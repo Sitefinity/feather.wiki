@@ -12,11 +12,7 @@ You must have at least one News item created in order to use the selector. For m
     ```json
 {
   "priority": 1,
-  "scripts": [
-	"client-components/selectors/news/sf-news-item-service.js",
-	"client-components/selectors/news/sf-news-selector.js"
-  ],
-  "components" : ["sf-services", "sf-items-filter", "sf-endless-scroll", "sf-list-selector", "sf-loading", "sf-selected-items-view"]
+  "components" : ["sf-news-selector"]
 }
     ```
 

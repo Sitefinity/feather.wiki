@@ -9,11 +9,7 @@ The following sample demonstrates how to add a _Language selector_ in your widge
     ```json
 {
   "priority": 1,
-  "scripts" : [
-    "client-components/selectors/localization/sf-language-selector.js",
-    "client-components/selectors/localization/sf-language-service.js"
-  ],
-  "components" : ["sf-services", "sf-selectors"]
+  "components" : ["sf-language-selector"]
 }
     ```
 

@@ -36,12 +36,11 @@ To enable _AngularJs_ to link the **sfMediaField** directive in your custom desi
 {
 	"priority": 1,
 	"scripts": [
-			"client-components/selectors/taxonomies/sf-taxonomy-service.js"
-		],
-	"components": ["sf-media-field"]
-}
-    ```  
-
+               "client-components/selectors/taxonomies/sf-taxonomy-service.js"
+	    ],
+    "components": ["sf-media-field"]
+    }
+   ```
 2. In your **designerview-yourview.js** file, right before the definition of your custom view controller, place the following code snippet:
 
    ```Javascript

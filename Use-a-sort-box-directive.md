@@ -7,10 +7,7 @@ To add the sort box directive:
    ```JSON
    {
       "priority": 1,
-      "scripts": [
-            "client-components/sorting/sf-sort-box.js"
-      ],
-      "components" : ["sf-services"]
+      "components" : ["sf-sort-box"]
    }
    ```
 2. In the **designerview-yourview.js** file, place the following snippet right before the definition of your custom view controller:

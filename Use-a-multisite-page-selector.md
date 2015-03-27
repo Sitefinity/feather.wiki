@@ -10,11 +10,7 @@ The _Multisite page selector_ is used to select different pages, based on the si
     ```json
 {
     "priority": 1,
-    "scripts": [
-        "client-components/selectors/multi-site/sf-multi-site-service.js",
-        "client-components/selectors/multi-site/sf-multisite-page-selector.js"
-    ],
-    "components" : ["sf-services", "sf-selectors", "sf-list-selector", "sf-items-tree", "sf-site-selector", "sf-language-selector", "sf-page-selector"]
+    "components" : ["sf-multisite-page-selector"]
 }
 
     ```

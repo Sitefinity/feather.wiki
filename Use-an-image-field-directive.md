@@ -35,12 +35,7 @@ To enable _AngularJs_ to link the **sfImageField** directive in your custom desi
    ```JSON
    {
 	"priority": 1,
-	"scripts": [
-		"client-components/selectors/media/sf-media-service.js",
-		"client-components/selectors/media/sf-media-filter.js",
-		"client-components/fields/image-field/sf-image-field.js"
-	],
-	"components" : ["sf-services", "sf-fields", "sf-image-selector"]
+	"components" : ["sf-image-field"]
     }
    ```
 2. In your **designerview-yourview.js** file, right before the definition of your custom view controller, place the following code snippet:

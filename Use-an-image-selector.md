@@ -47,14 +47,7 @@ To enable _AngularJs_ to link the **sfImageSelector** directive in your custom d
    ```JSON
    {
 	"priority": 1,
-	"scripts" : [
-		"client-components/selectors/media/sf-image-selector.js",
-		"client-components/selectors/media/sf-media-service.js",
-  		"client-components/selectors/media/sf-media-filter.js",
-		"client-components/selectors/taxonomies/sf-flat-taxon-service.js",
-		"client-components/selectors/taxonomies/sf-hierarchical-taxon-service.js"
-	],
-	"components" : ["sf-services", "sf-selectors", "sf-infinite-scroll", "sf-collection", "sf-tree", "sf-search-box", "sf-sort-box", "sf-drag-drop", "sf-list-selector", "sf-library-selector", "sf-flat-taxon-field", "sf-provider-selector", "sf-loading", "sf-expander", "sf-hierarchical-taxon-selector"]
+	"components" : ["sf-image-selector"]
     }
 
    ```
