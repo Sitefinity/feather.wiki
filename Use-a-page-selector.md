@@ -12,7 +12,7 @@ This tutorial demonstrates how to add a page selector in a MVC widget designer's
   "components" : ["sf-page-selector"]
 }
     ```
-2. In your designerview-_yourview_.js place the following snippet right before the definition of your custom view controller:
+2. In your designerview-_yourview_.js place the following snippet right before the definition of your custom view controller (note that the designerview-_yourview_.js should be place inside the _~/Mvc/Scripts/[WidgetName]_ folder):
 
     ```js
 var designerModule = angular.module('designer');
