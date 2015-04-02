@@ -5,47 +5,46 @@ The *Document link* widget uses the **sfMediaField** directive and **sfDocumentS
 
 After you place the *Document link* widget on your page, you must configure it to display a document: 
 
-1. Click _Edit_ button in the upper-right corner of the widget. The _Image_ window appears.
+1. Click _Edit_ button in the upper-right corner of the widget. The _Document_ window appears.
 2. Choose between the following options:
-  * **_Select image_**  
-    The system displays the images uploaded most recently. You can filter by *My Images* or *All Libraries*.
+  * **_Select document_**  
+    The system displays the documents uploaded most recently. You can filter by *My Documents* or *All Libraries*.
 
     1. To filter by library, categories, tags, or dates, expand the *Other filters option* dropdown.  
     2. To choose sorting options and change the layout of the view, click on _Sorting and view_.  
-    3. To search for an image, start typing its name.  
+    3. To search for a document, start typing its name.  
     Search results depend on _Enable search results only in selected folder and its subfolders_ setting in _Administration > Settings > Advanced setting > Libraries_.  
-    **NOTE:** If you are searching for an image that has language versions, you can enable the option to get search results that include the image, even though it may be in a language different than the one currently selected.  
+    **NOTE:** If you are searching for a document that has language versions, you can enable the option to get search results that include the document, even though it may be in a language different than the one currently selected.  
     For more information, see [Administration: Enable multilingual search results in media libraries.](http://docs.sitefinity.com/administration-enable-multilingual-search-results-in-media-libraries).  
 
-    4. To display a specific image, select the library where the image you want to display is located.  
-    5. Click the image you want to display.  
+    4. To display a specific document, select the library where the document you want to display is located.  
+    5. Click the document you want to display.  
     6. Click the _Done_ button.  
 
-  * **_Upload image_**
-    1. In the right side of the window, select *Upload image*.
-    2. To upload an image, do one of the following:
+  * **_Upload document_**
+    1. In the right side of the window, select *Upload document*.
+    2. To upload a document, do one of the following:
         
-        * Drag and drop the image in the window
-        * Click _Select image from your computer_, browse your computer to find the image you want to upload. Click *Open*.  
-    **NOTE:** You can select and display only one image.
-    3. To change the default library where images are uploaded, click the *Change* button. Select the library and click _Done selecting_.
-    4. Optionally, change the _Title_ of the image.
-    5. In the _Alternative text_ input field, you can enter text that is used for accessibility reasons and by search engines.
-    6. To change the categories and the tags of the image, expand the *Categories and tags* section. For more information, see [Add categories and tags to content items.](http://docs.sitefinity.com/add-categories-and-tags-to-content-items)
+        * Drag and drop the document in the window
+        * Click _Select document from your computer_, browse your computer to find the document you want to upload. Click *Open*.  
+    **NOTE:** You can select and display only one document.
+    3. To change the default library where documents are uploaded, click the *Change* button. Select the library and click _Done selecting_.
+    4. Optionally, change the _Title_ of the document.
+    5. To change the categories and the tags of the document, expand the *Categories and tags* section. For more information, see [Add categories and tags to content items.](http://docs.sitefinity.com/add-categories-and-tags-to-content-items)
     7. Click _Upload_.
 
-If you are using multiple site management and the _Libraries_ module uses data sources from more than one site, you must first choose the source from which you want to display images or where an image, uploaded from your computer, is saved. To do this, use the dropdown menu in the upper-right corner of the window and select a provider.  
+If you are using multiple site management and the _Libraries_ module uses data sources from more than one site, you must first choose the source from which you want to display documents or where a document, uploaded from your computer, is saved. To do this, use the dropdown menu in the upper-right corner of the window and select a provider.  
 For more information, see [Multisite: Manage multiple sites.](http://docs.sitefinity.com/multisite-manage-multiple-sites)  
 
-**Set up image properties**  
-After you select an image or upload a new one, you can see the image properties such as type, file size, and upload date. 
+**Set up document properties**  
+After you select a document or upload a new one, you can see the document properties such as type, file size, and upload date. 
 
-To change the selected image, click _Change_ image button and select or upload new image.
+To change the selected document, click _Change_ document button and select or upload new document.
 
-To edit image properties:
+To edit document properties:
 
-1. To edit general image properties, click _Edit all properties_.
-You can edit categories, tags, URL, and so forth. For more information, see [Edit images.](http://docs.sitefinity.com/edit-images)
+1. To edit general document properties, click _Edit all properties_.
+You can edit categories, tags, URL, and so forth. For more information, see [Edit the properties of documents and files.](http://docs.sitefinity.com/edit-the-properties-of-documents-and-files)
 2. You can edit the following properties:  
     * _Title_ 
     * _Alternative text_ 
