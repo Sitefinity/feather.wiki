@@ -45,25 +45,13 @@ To edit document properties:
 
 1. To edit general document properties, click _Edit all properties_.
 You can edit categories, tags, URL, and so forth. For more information, see [Edit the properties of documents and files.](http://docs.sitefinity.com/edit-the-properties-of-documents-and-files)
-2. You can edit the following properties:  
-    * _Title_ 
-    * _Alternative text_ 
-3. To enable users to view the image in its original size by clicking on it, select the _This image is a link…_ checkbox and then select _To the image in its original size_. 
-4. To make your image link to a selected page, click the _To selected page…_ option and specify a page from your site.
-
-5. To display the image in size different than its original size, in _Image size_ dropdown menu, do one of the following:
-	* Select one of the predefined image sizes
-	For more information, see [Thumbnails](http://docs.sitefinity.com/thumbnails).
-	* To create a custom thumbnail, select *Custom size* and specify image width and height 
-For more information, see [Thumbnails](http://docs.sitefinity.com/thumbnails) » Step 4 to Step 10.
-
-6. From the _Template_ dropdown menu, select a widget template to use for this *Image* widget. 
+2. From the _Template_ dropdown menu, select a widget template to use for this *Document link* widget. 
 7. To apply additional CSS classes to the widget, expand *More options* section and specify CSS file names.
 8. In case you created predefined styles, you can use the *Style* dropdown menu, which lists your predefined styles. For more information, see [Adding predefined styles to widget](https://github.com/Sitefinity/feather/wiki/Adding-predefined-styles-to-widget). 
   
 9. Click _Save_.
 
-**Configure the Image widget in multilingual enviroment**
+**Configure the Document link widget in multilingual enviroment**
 
 If your site is multilingual and the page you are editing is synchronized with another translation, when editing the widget, you can see a _Save to all translations_ button. Once you click the button, the current widget configuration is saved to all translations. Otherwise, the widget configuration is saved just for the current translation. Pages are still synchronized. Thus, you can synchronize pages and have different widget configurations, but you cannot have different widgets.
 
