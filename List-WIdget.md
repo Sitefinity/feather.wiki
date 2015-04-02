@@ -1,6 +1,6 @@
 Use this widget to display already created lists with list items.
 
-**PREREQUISITES**: You have created at least one list with at least one list item in it. For more information, see [Lists].(http://http://docs.sitefinity.com/lists).
+**PREREQUISITES**: You have created at least one list with at least one list item in it. For more information, see [Lists](http://http://docs.sitefinity.com/lists).
 
 ![Image title](Documentation/Images/ListWidget.png)
 
