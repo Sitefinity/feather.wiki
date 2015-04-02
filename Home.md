@@ -22,6 +22,7 @@
 <a href="wiki/Profile-widget">Profile</a><br>
 <a href="wiki/List-Widget">List</a><br>
 <a href="wiki/Document-link">Document link</a>
+<a href="wiki/Documents-list-widget">Documents list</a>
 </p>
 </blockquote>
 </td>
