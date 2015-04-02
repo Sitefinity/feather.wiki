@@ -19,7 +19,7 @@
 [Login\Logout button](LoginLogout-button-widget)
 [Profile](Profile-widget)
 [List](List-Widget)
-[Document link](Document-link)
+[Document link](Document-link)<br>
 [Documents list](Documents-list-widget)
 
 **Customize Stock Widgets**  
