@@ -134,15 +134,23 @@ Defines the number of documents per page when paging is enabled. The default val
 * *ListCssClass*  
 Gets and sets an additional CSS class to the list view.
 
+* *ParentFilterMode*  
+Gets the option that you chose for libraries in the *Content* tab page. The possible values you can chose from are:
+
+ * *All*  
+    This is the default option.
+ * *Selected*
+ * *CurrentlyOpen*
+
 * *ProviderName*  
 If you have more than one providers added, you can use a document provider different than the default one. To do this, specify the name of this provider.  
   **NOTE**: If you leave this property value empty, the default document provider is used.
 
 * *SelectionMode*  
-Gets the option that you chose in the *Content* tab page. The possible values you can chose from are:
+Gets the option that you chose for documents under *Narrow selection by...* in the *Content* tab page. The possible values you can chose from are:
 
-	* *AllItems*
-	* *SelectedItems*
+	* *AllItems*  
+    This is the default option.
 	* *FilteredItems*
 
 * *SerializedAdditionalFilters*  
@@ -150,6 +158,10 @@ In case documents are filtered based on a date, tags, or categories, the IDs of 
 
 * *SerializedSelectedItemsIds*  
 In case documents are specifically selected, the IDs of the selected documents are serialized and populated in that field. For example:
+**["3f47d0b8-2d22-6e58-888c-ff0000bfc4e0"]**
+
+* *SerializedSelectedParentsIds*  
+In case documents libraries are specifically selected, the IDs of the selected libraries are serialized and populated in that field. For example:
 **["3f47d0b8-2d22-6e58-888c-ff0000bfc4e0"]**
 
 * *SortExpression*  
