@@ -20,6 +20,7 @@
 [Profile](Profile-widget)
 [List](List-Widget)
 [Document link](Document-link)
+[Documents list](Documents-list-widget)
 
 **Customize Stock Widgets**  
 [Change widget templates](Change-MVC-widget-templates)  
