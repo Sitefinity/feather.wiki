@@ -20,7 +20,8 @@
 <a href="wiki/Use-Link-selector-in-Content-block-widget">Use Link selector in Content Block</a><br>
 <a href="wiki/LoginLogout-button-widget">Login\Logout button</a><br>
 <a href="wiki/Profile-widget">Profile</a><br>
-<a href="wiki/List-WIdget">List</a><br>
+<a href="wiki/List-Widget">List</a><br>
+<a href="wiki/Document-link">Document link</a>
 </p>
 </blockquote>
 </td>
