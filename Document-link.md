@@ -57,20 +57,20 @@ If your site is multilingual and the page you are editing is synchronized with a
 
 ## Create new widget templates
 
-You can create new widget templates for the *Image* widget either in Sitefinity backend, or in the file system. 
+You can create new widget templates for the *Document link* widget either in Sitefinity backend, or in the file system. 
 
 Create templates in the backend:
 
   1. Navigate to *Design* -> *Widget Templates* -> *Create a template*. 
-  2. From the dropdown menu, choose *Image (MVC)*.  
-**NOTE:** The name of your template must start with *Image*.  
+  2. From the dropdown menu, choose *Document (MVC)*.  
+**NOTE:** The name of your template must start with *Document*.  
 
-Once you create the new *Image* widget template, you can use it when you open the widget for editing.
+Once you create the new *Document* widget template, you can use it when you open the widget for editing.
 
 Create templates in the file system:
 
   1. Open the project folder and navigate to **~\MVC\Views**. 
-  2. Create a folder, named **Image**. 
-  3. Add a new view, as a **.cshtml** file. The view must contain *Image* in its file name.
+  2. Create a folder, named **Document**. 
+  3. Add a new view, as a **.cshtml** file. The view must contain *Document* in its file name.
 
-Once you create the new *Image* widget template, you can use it when you open the widget for editing.
+Once you create the new *Document* widget template, you can use it when you open the widget for editing.
