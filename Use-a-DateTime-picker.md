@@ -9,12 +9,7 @@ By default DateTime picker is used by the timespan selector. For more informatio
     ```json
 {
   "priority": 1,
-  "scripts": [
-	"Mvc/Scripts/Angular/angular-resource.min.js",
-	"client-components/selectors/common/sf-services.js",
-	"client-components/selectors/common/sf-selectors.js",
-	"client-components/selectors/date-time/sf-date-time-picker.js"
-    ]
+  "components" : ["sf-date-time-picker"]
 }
     ```
 

@@ -10,22 +10,8 @@ For more information on how to use the _Link selector_, see [Use Link selector i
     ```json
 {
     "priority": 1,
-    "scripts": [
-        "Mvc/Scripts/Angular/angular-resource.min.js",
-        "client-components/selectors/common/sf-services.js",
-        "client-components/selectors/common/sf-selectors.js",
-        "client-components/selectors/common/sf-list-selector.js",
-        "client-components/selectors/common/sf-items-tree.js",
-        "client-components/selectors/multi-site/sf-multi-site-service.js",
-        "client-components/selectors/multi-site/sf-multisite-page-selector.js",
-        "client-components/selectors/multi-site/sf-site-selector.js",
-        "client-components/selectors/localization/sf-language-selector.js",
-        "client-components/selectors/localization/sf-language-service.js",
-        "client-components/selectors/pages/sf-page-service.js",
-        "client-components/selectors/pages/sf-page-selector.js",
-        "client-components/selectors/tools/sf-link-service.js",
-        "client-components/selectors/tools/sf-link-selector.js"
-  ]}
+    "components" : ["sf-link-selector" ]
+}
     ```
 
     **NOTE**: For more information on the scripts that you must load, see [List of selectors scripts](List-of-selectors-scripts).

@@ -10,13 +10,7 @@ The image below shows a timespan selector in the designer of the News widget:
     ```json
 {
   "priority": 1,
-  "scripts": [
-	"Mvc/Scripts/Angular/angular-resource.min.js",
-	"client-components/selectors/common/sf-services.js",
-	"client-components/selectors/common/sf-selectors.js",
-	"client-components/selectors/date-time/sf-date-time-picker.js",
-        "client-components/selectors/date-time/sf-timespan-selector.js
-    ]
+  "components" : ["sf-timespan-selector"]
 }
     ```
 2. In your designerview-_yourview_.js place the following snippet right before the definition of your custom view controller:

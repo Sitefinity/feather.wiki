@@ -9,13 +9,9 @@ The image below shows a hierarchical selector for the News widget:
 1. In your **DesignerView.YourView.json ** file you have to add a **scripts **array. The content of the file should be similar to:
 
     ```json
-{ "Mvc/Scripts/Angular/angular-resource.min.js",
-		"client-components/selectors/common/sf-services.js",
-		"client-components/selectors/common/sf-selectors.js",
-		"client-components/selectors/common/sf-list-selector.js",
-		"client-components/selectors/common/sf-items-tree.js",
-		"client-components/selectors/taxonomies/sf-hierarchical-taxon-service.js",
-		"client-components/selectors/taxonomies/sf-hierarchical-taxon-selector.js",
+{ 
+    "priority": 1,
+    "components" : ["sf-hierarchical-taxon-selector"]
 }
     ```
 

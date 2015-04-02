@@ -9,13 +9,7 @@ The following sample demonstrates how to add a _Site selector_ in your widget de
     ```json
 {
   "priority": 1,
-  "scripts": [
-	"Mvc/Scripts/Angular/angular-resource.min.js",
-	"client-components/selectors/common/sf-services.js",
-	"client-components/selectors/common/sf-selectors.js",
-	"client-components/selectors/multi-site/sf-multi-site-service.js",
-    "client-components/selectors/multi-site/sf-site-selector.js"
-    ]
+  "components" : ["sf-site-selector"]
 }
     ```
 

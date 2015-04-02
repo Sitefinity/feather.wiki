@@ -4,7 +4,7 @@ Using the document selector, you can:
 * Select and deselect documents
 * Select one or multiple documents
 * Upload documents by either selecting them from a list, or using drag and drop
-* Search fror documents in the currently opened library or in all libraries
+* Search for documents in the currently opened library or in all libraries
 * Select the provider from which to retrieve documents
 * Filter documents by _Libraries_, _Categories_, _Tags_, or _Dates_
 * Sort documents by _Title_, _Date created_, or _Date modified_
@@ -35,7 +35,6 @@ The **sfDocumentSelector** directive exposes the following attributes:
 | **sf-template-url**  | Allows you to override the template of the document selector. |
 | **sf-template-assembly**  | Specifies the assembly where the template of the document selector is located. |
 
-
 ### Add the document selector directive
 
 The following example demonstrates how to add a document selector directive in a widget designer's view.
@@ -47,14 +46,7 @@ To enable _AngularJs_ to link the **sfDocumentSelector** directive in your custo
    ```JSON
    {
 	"priority": 1,
-	"scripts" : [
-		"client-components/selectors/media/sf-document-selector.js",
-		"client-components/selectors/media/sf-media-service.js",
-  		"client-components/selectors/media/sf-media-filter.js",
-		"client-components/selectors/taxonomies/sf-flat-taxon-service.js",
-		"client-components/selectors/taxonomies/sf-hierarchical-taxon-service.js"
-	],
-	"components" : ["sf-services", "sf-selectors", "sf-infinite-scroll", "sf-collection", "sf-tree", "sf-search-box", "sf-sort-box", "sf-drag-drop", "sf-list-selector", "sf-library-selector", "sf-flat-taxon-field", "sf-provider-selector", "sf-loading", "sf-expander", "sf-hierarchical-taxon-selector"]
+	"components" : ["sf-document-selector"]
     }
 
    ```

@@ -29,10 +29,7 @@ To enable _AngularJs_ to link the **sfDragDrop** directive in your custom design
     ```json
  {
         "priority": 1,
-        "scripts": [
-			"client-components/selectors/common/sf-selectors.js",
-            "client-components/fields/drag-drop/sf-drag-drop.js"
-            ]
+        "components" : ["sf-drag-drop"]
 }
     ```
 

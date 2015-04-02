@@ -16,27 +16,27 @@ The following list describes all components you can use:
 
 | Component | Description  |
 |---|---|
-| **[sf-collection](https://github.com/Sitefinity/feather/wiki/Use-a-generic-collection-directive)** | Displays a collection of selectable items. |
-| **[sf-tree](https://github.com/Sitefinity/feather/wiki/Use-a-generic-tree-directive)** | Displays a hierarchical collection of selectable items. |
-| **[sf-infinite-scroll](https://github.com/Sitefinity/feather/wiki/Use-an-infinite-scroll-directive)** | Infinite scrolling through items. |
-| **[sf-search-box](https://github.com/Sitefinity/feather/wiki/Use-a-search-box-directive)** | Interface for user input used by the searching functionality. |
-| **[sf-sort-box](https://github.com/Sitefinity/feather/wiki/Use-a-sort-box-directive)** |  Functionality for displaying sort options. |
-| **[sf-drag-drop](https://github.com/Sitefinity/feather/wiki/Use-a-drag-and-drop-directive)** | Add drag and drop functionality to an HTML element. |
-| **[sf-flat-taxon-field](https://github.com/Sitefinity/feather/wiki/Use-a-flat-taxon-field)** | Select and create taxons by typing their name in a text box. |
-| **[sf-image-field](https://github.com/Sitefinity/feather/wiki/Use-an-image-field-directive)** | Select and display an image from the existing libraries in your website. |
-| **sf-media-field** | Select and display an document from the existing libraries in your website. |
-| **[sf-news-selector](https://github.com/Sitefinity/feather/wiki/Use-a-news-selector)** | Select news from your Sitefinity application. |
-| **[sf-page-selector](https://github.com/Sitefinity/feather/wiki/Use-a-page-selector)** | Select pages from your Sitefinity application. |
-| **[sf-multisite-page-selector](https://github.com/Sitefinity/feather/wiki/Use-a-multisite-page-selector)** | Select pages, based on the sites and available languages in your Sitefinity application. |
-| **[sf-taxon-selector](https://github.com/Sitefinity/feather/wiki/Use-a-flat-taxon-selector)** | Select taxa from a flat taxonomy like _Tags_ or a custom classification. |
-| **[sf-hierarchical-taxon-selector](https://github.com/Sitefinity/feather/wiki/Use-a-hierarchical-taxon-selector)** | Select taxa from a hierarchical taxonomy like _Categories_ or a custom classification. |
-| **[sf-dynamic-items-selector](https://github.com/Sitefinity/feather/wiki/Use-a-dynamic-items-selector)** | Select dynamic content items from your Sitefinity application. |
-| **[sf-date-time-picker](https://github.com/Sitefinity/feather/wiki/Use-a-DateTime-picker)** | Simple way of selecting date and time. |
-| **[sf-timespan-selector](https://github.com/Sitefinity/feather/wiki/Use-a-TimeSpan--selector)** | Select period by concrete dates or time interval. |
-| **[sf-site-selector](https://github.com/Sitefinity/feather/wiki/Use-a-Site-selector)** | Select different sites defined in your Sitefinity application. |
-| **[sf-language-selector](https://github.com/Sitefinity/feather/wiki/Use-a-Language-selector)** | Select different culture defined in your Sitefinity application. |
-| **[sf-link-selector](https://github.com/Sitefinity/feather/wiki/Use-a-Link-selector)** | Generate hyperlinks to a website, a page from this site, an anchor in the text or an email. |
-| **[sf-library-selector](https://github.com/Sitefinity/feather/wiki/Use-a-library-selector)** | Select from a list of all existing libraries in your website. |
-| **[sf-image-selector](https://github.com/Sitefinity/feather/wiki/Use-an-image-selector)** | Display and retrieve one or several selected images. |
-| **[sf-document-selector](https://github.com/Sitefinity/feather/wiki/Use-a-document-selector)** | Display and retrieve one or several selected documents. |
-| **[sf-role-selector](https://github.com/Sitefinity/feather/wiki/Use-a-role-selector)** | Display and select from a list of all existing roles defined in your website. |
+| **[sf-collection](Use-a-generic-collection-directive)** | Displays a collection of selectable items. |
+| **[sf-tree](Use-a-generic-tree-directive)** | Displays a hierarchical collection of selectable items. |
+| **[sf-infinite-scroll](Use-an-infinite-scroll-directive)** | Infinite scrolling through items. |
+| **[sf-search-box](Use-a-search-box-directive)** | Interface for user input used by the searching functionality. |
+| **[sf-sort-box](Use-a-sort-box-directive)** |  Functionality for displaying sort options. |
+| **[sf-drag-drop](Use-a-drag-and-drop-directive)** | Add drag and drop functionality to an HTML element. |
+| **[sf-flat-taxon-field](Use-a-flat-taxon-field)** | Select and create taxons by typing their name in a text box. |
+| **[sf-image-field](Use-an-image-field-directive)** | Select and display an image from the existing libraries in your website. |
+| **[sf-media-field](Use-a-media-field-directive)** | Select and display an document from the existing libraries in your website. |
+| **[sf-news-selector](Use-a-news-selector)** | Select news from your Sitefinity application. |
+| **[sf-page-selector](Use-a-page-selector)** | Select pages from your Sitefinity application. |
+| **[sf-multisite-page-selector](Use-a-multisite-page-selector)** | Select pages, based on the sites and available languages in your Sitefinity application. |
+| **[sf-taxon-selector](Use-a-flat-taxon-selector)** | Select taxa from a flat taxonomy like _Tags_ or a custom classification. |
+| **[sf-hierarchical-taxon-selector](Use-a-hierarchical-taxon-selector)** | Select taxa from a hierarchical taxonomy like _Categories_ or a custom classification. |
+| **[sf-dynamic-items-selector](Use-a-dynamic-items-selector)** | Select dynamic content items from your Sitefinity application. |
+| **[sf-date-time-picker](Use-a-DateTime-picker)** | Simple way of selecting date and time. |
+| **[sf-timespan-selector](Use-a-TimeSpan--selector)** | Select period by concrete dates or time interval. |
+| **[sf-site-selector](Use-a-Site-selector)** | Select different sites defined in your Sitefinity application. |
+| **[sf-language-selector](Use-a-Language-selector)** | Select different culture defined in your Sitefinity application. |
+| **[sf-link-selector](Use-a-Link-selector)** | Generate hyperlinks to a website, a page from this site, an anchor in the text or an email. |
+| **[sf-library-selector](Use-a-library-selector)** | Select from a list of all existing libraries in your website. |
+| **[sf-image-selector](Use-an-image-selector)** | Display and retrieve one or several selected images. |
+| **[sf-document-selector](Use-a-document-selector)** | Display and retrieve one or several selected documents. |
+| **[sf-role-selector](Use-a-role-selector)** | Display and select from a list of all existing roles defined in your website. |

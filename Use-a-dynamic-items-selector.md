@@ -11,14 +11,7 @@ The following image shows a dynamic items selector for Parent dynamic types **Co
     ```json
 {
   "priority": 1,
-  "scripts": [
-	"Mvc/Scripts/Angular/angular-resource.min.js",
-	"client-components/selectors/common/sf-services.js",
-	"client-components/selectors/common/sf-selectors.js",
-	"client-components/selectors/common/sf-list-selector.js",
-	"client-components/selectors/dynamic-modules/sf-data-service.js",
-	"client-components/selectors/dynamic-modules/sf-dynamic-items-selector.js"
-    ]
+  "components" : ["sf-dynamic-items-selector"]
 }
     ```
 

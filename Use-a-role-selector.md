@@ -13,14 +13,7 @@ In this example, you add a role selector in a widget designer's view. To add the
     ```json
 {
   "priority": 1,
-  "scripts": [
-	"Mvc/Scripts/Angular/angular-resource.min.js",
-	"client-components/selectors/common/sf-services.js",
-	"client-components/selectors/common/sf-selectors.js",
-	"client-components/selectors/common/sf-list-selector.js",
-	"client-components/selectors/identity/sf-roles-service.js",
-	"client-components/selectors/identity/sf-role-selector.js"
-    ]
+  "components" : ["sf-role-selector"]
 }
     ```
 
