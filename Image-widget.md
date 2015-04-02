@@ -1,4 +1,4 @@
-Use this widget to display a single image on your page. You can choose an image from the already uploaded images or upload a new image.
+Use this widget to display a single document on your page. You can choose an image from the already uploaded images or upload a new image.
 The *Image* widget uses the **sfImageField** directive and **sfImageSelector**. For more details, see [Use image field directive](Use-an-image-field-directive) and [Use image selectors](Use-an-image-selector).
 
 ## Configure the Image widget
