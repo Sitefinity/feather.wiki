@@ -9,8 +9,6 @@ After you have dragged the *List* widget on your page, to configure the display,
 Click *Edit* button in the upper-right corner of the widget.
 The *Edit* window appears where you can configure the following:
 
-###Content
-
 * *Which lists to display?* - a custom selection of *Lists* is displayed.
 To select one or more *Lists* you want to display, click the *Select* button.
 
