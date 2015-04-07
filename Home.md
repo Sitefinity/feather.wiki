@@ -136,7 +136,7 @@
 <a href="Use-a-drag-and-drop-directive">Drag and drop directive</a><br>   
 <a href="Use-a-flat-taxon-field">Flat taxon field directive</a><br>
 <a href="Use-an-image-field-directive">Image field directive</a><br>
-<a href="Use-a-media-field-directive">Document field directive</a><br>
+<a href="Use-a-media-field-directive">Media field directive</a><br>
 </blockquote>
 </p>
 </td>
