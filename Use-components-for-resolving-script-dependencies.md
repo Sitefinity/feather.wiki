@@ -24,7 +24,7 @@ The following list describes all components you can use:
 | **[sf-drag-drop](Use-a-drag-and-drop-directive)** | Add drag and drop functionality to an HTML element. |
 | **[sf-flat-taxon-field](Use-a-flat-taxon-field)** | Select and create taxons by typing their name in a text box. |
 | **[sf-image-field](Use-an-image-field-directive)** | Select and display an image from the existing libraries in your website. |
-| **[sf-media-field](Use-a-media-field-directive)** | Select and display an document from the existing libraries in your website. |
+| **[sf-media-field](Use-a-media-field-directive)** | Select and display a document or a video from the existing libraries in your website. |
 | **[sf-news-selector](Use-a-news-selector)** | Select news from your Sitefinity application. |
 | **[sf-page-selector](Use-a-page-selector)** | Select pages from your Sitefinity application. |
 | **[sf-multisite-page-selector](Use-a-multisite-page-selector)** | Select pages, based on the sites and available languages in your Sitefinity application. |
