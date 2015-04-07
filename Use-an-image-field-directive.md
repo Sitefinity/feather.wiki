@@ -42,7 +42,8 @@ To enable _AngularJs_ to link the **sfImageField** directive in your custom desi
 
    ```Javascript
    var designerModule = angular.module('designer');
-   angular.module('designer').requires.push('sfImageField');
+   angular.module('designer').requires.push('sfFields');
+   angular.module('designer').requires.push('sfSelectors');
    ```
 3. In your **DesignerView.YourView.cshtml** file, place the following tag where you want to render the **sfImageField** directive:
 
