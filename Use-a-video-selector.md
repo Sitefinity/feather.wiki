@@ -78,4 +78,4 @@ To enable _AngularJs_ to link the **sfVideoSelector** directive in your custom d
 
 To provide notification when a video is uploaded the **sfVideoSelector** directive emits a custom selection event. To subscribe to the selection event, use the following code in your desinger's controller:
 
-`$scope.$on('sf-media-selector-item-uploaded', function (event, uploadedVideoInfo) { }); `
+`$scope.$on('sf-media-selector-item-uploaded', function (event, uploadedItemInfo) { }); `
