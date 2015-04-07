@@ -1,13 +1,13 @@
 The video selector enables you to display and retrieve one or several selected videos. 
 
-Using the document selector, you can:
+Using the video selector, you can:
 * Select and deselect videos
 * Select one or multiple videos
 * Upload videos by either selecting them from a list, or using drag and drop
 * Search for videos in the currently opened library or in all libraries
 * Select the provider from which to retrieve videos
-* Filter documents by _Libraries_, _Categories_, _Tags_, or _Dates_
-* Sort documents by _Title_, _Date created_, or _Date modified_
+* Filter videos by _Libraries_, _Categories_, _Tags_, or _Dates_
+* Sort videos by _Title_, _Date created_, or _Date modified_
 
 **NOTE**: You can change the video selector's behavior by editing the _Advanced_ settings. 
 
@@ -17,7 +17,7 @@ You can use the video selector in the frontend, as well as in the backend. For e
 
 The **sfVideoSelector** is a directive with an [isolated scope](https://docs.angularjs.org/guide/directive#isolating-the-scope-of-a-directive) that is defined in a module with the same name: **sfVideoSelector**.
 
-The following image is an example of an document selector:
+The following image is an example of a video selector:
 
 ![Image title](Documentation/Videos/videoSelector.PNG)
 
