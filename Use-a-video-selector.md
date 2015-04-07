@@ -19,7 +19,7 @@ The **sfVideoSelector** is a directive with an [isolated scope](https://docs.ang
 
 The following image is an example of a video selector:
 
-![Image title](Documentation/Images/videoselector.PNG)
+![Image title](Documentation/Images/videoSelector.PNG)
 
 ##### Attributes
 
