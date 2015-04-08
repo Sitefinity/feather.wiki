@@ -5,7 +5,7 @@
 3. Restore your modified files from the backup to ResourcePackages folder
 4. If you are using media field, you need to make following changes:
 
-* In your DesignerView.YourView.json file, add "sf-document-field" or "sf-video-field" to the components array:
+* In your **DesignerView.YourView.json** file, add "sf-document-field" or "sf-video-field" to the components array:
 ```JSON
 {
 	"priority": 1,
