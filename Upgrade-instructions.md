@@ -1,3 +1,9 @@
+### From Feather 1.2.150.0 to Feather 1.2.160.0
+
+1. Backup the content of ResourcePackages to another location
+2. [[Install Feather as a Nuget Package]]
+3. Restore your modified files from the backup to ResourcePackages folder
+
 ### From Feather 1.2.140.2 to Feather 1.2.150.0
 
 1. Backup the content of ResourcePackages to another location
