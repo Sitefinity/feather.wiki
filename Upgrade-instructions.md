@@ -4,6 +4,7 @@
 2. [[Install Feather as a Nuget Package]]
 3. Restore your modified files from the backup to ResourcePackages folder
 4. If you are using media field, you need to make following changes:
+
 * In your DesignerView.YourView.json file, add "sf-document-field" or "sf-video-field" to the components array:
 ```JSON
 {
@@ -11,13 +12,13 @@
     "components": ["sf-document-field"]
     }
    ```
-* In your **designerview-yourview.js** file, inject "sfFields" and "sfSelectors" modules instead of "" and "":
+* In your **designerview-yourview.js** file, inject "sfFields" and "sfSelectors" modules:
 ```Javascript
    var designerModule = angular.module('designer');
    angular.module('designer').requires.push('sfFields');
    angular.module('designer').requires.push('sfSelectors');
    ```
-* Specify media type in media field directive declaration:
+* Specify media type in sfMediaField directive declaration.The value can be documents or videos:
 ```HTML
     <sf-media-field 
         sf-auto-open-selector
@@ -26,7 +27,7 @@
         sf-media="selectedMedia"
         sf-provider="mediaProvider"/>
   ```
-For more details please refer to [Media field documentation](https://github.com/Sitefinity/feather/wiki/Use-a-media-field-directive).
+For more details please refer to [media field documentation](https://github.com/Sitefinity/feather/wiki/Use-a-media-field-directive).
 
 ### From Feather 1.2.140.2 to Feather 1.2.150.0
 
