@@ -7,9 +7,9 @@
 
 * In your **DesignerView.YourView.json** file, add "sf-document-field" or "sf-video-field" to the components array:
 ```JSON
-{
-	"priority": 1,
-    "components": ["sf-document-field"]
+    {
+     "priority": 1,
+     "components": ["sf-document-field"]
     }
    ```
 * In your **designerview-yourview.js** file, inject "sfFields" and "sfSelectors" modules:
