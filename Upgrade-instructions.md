@@ -18,7 +18,7 @@
    angular.module('designer').requires.push('sfFields');
    angular.module('designer').requires.push('sfSelectors');
    ```
-* Specify media type in sfMediaField directive declaration.The value can be documents or videos:
+* In your DesignerView.YourView.cshtml file, specify media type.The value can be documents or videos:
 ```HTML
     <sf-media-field 
         sf-auto-open-selector
