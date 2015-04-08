@@ -6,7 +6,7 @@ You can use the directive in the frontend, as well as in the backend. For exampl
 
 The **sfMediaField** is a directive with an [isolated scope](https://docs.angularjs.org/guide/directive#isolating-the-scope-of-a-directive) that is defined in a module with the same name: **sfMediaField**.
 
-The following image is an example of a document field:
+The following image is an example of a media field used for documents:
 
 ![Document field](Documentation/Images/MediaField.png)
 
@@ -20,18 +20,18 @@ The **sfMediaField** directive exposes the following attributes:
 | **sf-media** | Accepts a scope variable that holds the selected item. |
 | **sf-media-type** | Specifies the media type. The value can be _documents_ or _videos_. |
 | **sf-provider** | Accepts a provider name to use when retrieving the items to display. |
-| **sf-template-url**  | Allows you to override the template of the document/video field. |
-| **sf-template-assembly**  | Specifies the assembly where the template of the document/video field is located. |
+| **sf-template-url**  | Allows you to override the template of the media field. |
+| **sf-template-assembly**  | Specifies the assembly where the template of the media field is located. |
 | **sf-auto-open-selector**  | Specifies if the document/video selector will open initially if no item is bound. |
 
 
-### Add the document or the video field directive
+### Add the media field directive
 
-The following example demonstrates how to add a document or a video field directive in a widget designer's view.
+The following example demonstrates how to add media field directive in a widget designer's view.
 
 To enable _AngularJs_ to link the **sfMediaField** directive in your custom designer view, you must load the script of the directive and add a dependency to the module:
 
-1. In your **DesignerView.YourView.json** file, add a components array. If you want to use a document field, add _"sf-document-field"_ to the components array. If you want to use a video field, add _"sf-video-field"_. As a result, the file content for a document field should be similar to the following:
+1. In your **DesignerView.YourView.json** file, add a components array. If you want to use the media field for documents, add _"sf-document-field"_ to the components array. If you want to use it for videos, add _"sf-video-field"_. As a result, the file content should be similar to the following:
 
     ```JSON
 {
