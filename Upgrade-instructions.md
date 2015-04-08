@@ -3,7 +3,7 @@
 1. Backup the content of ResourcePackages to another location
 2. [[Install Feather as a Nuget Package]]
 3. Restore your modified files from the backup to ResourcePackages folder
-4. In case you are using media field, you need to specify media type in media field declaration. For more details please refer to [documentation](https://github.com/Sitefinity/feather/wiki/Use-a-media-field-directive)
+4. If you are using media field, you need to specify media type in media field declaration. For more details please refer to [documentation](https://github.com/Sitefinity/feather/wiki/Use-a-media-field-directive).
 
 ### From Feather 1.2.140.2 to Feather 1.2.150.0
 
