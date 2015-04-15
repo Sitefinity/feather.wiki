@@ -18,7 +18,9 @@
 [Search Box](Search-Box-Widget)  
 [Search Results](Search-Results-Widget)  
 [Social Share](Social-Share-Widget)  
+[Login Form](Login-Form-Widget)
 [Login\Logout button](LoginLogout-button-widget)  
+[Change password](Change-password-widget)
 [Profile](Profile-widget)  
 
 
