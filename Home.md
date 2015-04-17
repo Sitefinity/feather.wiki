@@ -152,6 +152,7 @@
 <blockquote>
 <a href="wiki/Display-error-message-when-exception-occurs">Display error message when exception occurs</a><br>
 <a href="Refer-to-resources-inside-MVC-views">Refer to resources inside views</a><br>
+<a href="Use-Sections-for-resources">Use sections for resources</a><br>
 <a href="Priorities-for-resolving-MVC-widgets-views">Priorities for resolving views</a><br>
 <a href="VirtualFile-structure-explained">VirtualFile structure explained</a><br>
 <a href="Retrieve-the-URL-reference-to-an-embedded-resource">Retrieve the URL reference to an embedded resource</a><br>
