@@ -19,7 +19,7 @@ Note that if you specify a section name and this section doesn't exist an except
 @Html.Script(ScriptRef.JQuery, "fakeSection", false)
  ```
 
-If you use the standard feather resource packages, 3 sections are available out of the box - 'head' (just before the closing </head> tag), 'top' (just after the opening <body> tag) and 'bottom' (just before the closing </body> tag). You can learn more about For more information about Feather's sections, see [Using Sections]().
+If you use the standard feather resource packages, 3 sections are available out of the box - 'head' (just before the closing head tag), 'top' (just after the opening body tag) and 'bottom' (just before the closing body tag). You can learn more about For more information about Feather's sections, see [Using Sections]().
 
 ###Use Sitefinity's built-in jQuery
 
