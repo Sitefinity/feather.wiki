@@ -189,7 +189,7 @@ Once you create the custom factory, you need to register it in Sitefinity so tha
 
 **6.Register the custom controller factory in Sitefinity**
 
-To register the controller, you create a new **Global.asax** global class in your *SitefinityWebApp*. You then must subscribe to the **Bootstrapper** class **Initialized** event. The following sample code demonstrates how to register your custom controller factory:
+To register the controller, you create a new **Global.asax** global class in your *SitefinityWebApp*. You then must subscribe to the **Bootstrapper** class **Bootstrapped** event. The following sample code demonstrates how to register your custom controller factory:
 
 
 ```
@@ -197,17 +197,14 @@ To register the controller, you create a new **Global.asax** global class in you
     {
         protected void Application_Start(object sender, EventArgs e)
         {
-            Bootstrapper.Initialized += Bootstrapper_Initialized;
+            Bootstrapper.Bootstrapped += Bootstrapper_Bootstrapped;
         }
 
-        void Bootstrapper_Initialized(object sender, Telerik.Sitefinity.Data.ExecutedEventArgs e)
+        void Bootstrapper_Bootstrapped(object sender, EventArgs e)
         {
-            if (e.CommandName == "Bootstrapped")
-            {
-                ObjectFactory.Container.RegisterType<ISitefinityControllerFactory, NinjectControllerFactory>(new ContainerControlledLifetimeManager());
-                var factory = ObjectFactory.Resolve<ISitefinityControllerFactory>();
-                ControllerBuilder.Current.SetControllerFactory(factory);
-            }
+            ObjectFactory.Container.RegisterType<ISitefinityControllerFactory, NinjectControllerFactory>(new ContainerControlledLifetimeManager());
+            var factory = ObjectFactory.Resolve<ISitefinityControllerFactory>();
+            ControllerBuilder.Current.SetControllerFactory(factory);
         }
     }
 
