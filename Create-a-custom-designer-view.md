@@ -33,3 +33,12 @@ When you open your project in a browser, you can drag and drop the _ContentBlock
 When you click on the _MyView_ button, you see your custom widget designer view:
 
 ![Designer's new view](Documentation/Images/MyViewDesigner.jpg)
+
+### Making your designer view the default one
+
+By default, the new designer view you created is not the default you see when you open the designer. To change that, you need to create a  ~/Mvc/Views/[WidgetName]/DesignerView.[ViewName].json file. It is used both for specifying the priority of your designer view and the component/script dependencies it has. You can find out more about specifying your component/script dependencies [here](https://github.com/Sitefinity/feather/wiki/Extend-widget-designer-with-additional-client-logic). In order to make your designer view the default one, you have to set it's priority to 1 (the highest). Your file should look like this:
+```
+{
+  "priority": 1
+}
+```
