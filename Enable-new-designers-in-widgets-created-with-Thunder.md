@@ -2,7 +2,7 @@ This article explains how to enable Feather functionality in MVC widgets created
 
 Once you setup Sitefinity Thunder, it installs a template named _Sitefinity MVC Widget with Designer_ in the _Add new item_ dialog in your Visual Studio project. This template creates a simple Hello World widget with a default model, view and controller. It also creates a default Web Forms based widget designer and registers the widget in the toolbox.
 
-Here are the steps you need to follow if you want to switch to the new Feather-based widget designers:
+Here are the steps you need to follow if you want to switch to the new Angular-based widget designers introduced with Feather:
 
 1.Add the ControllerContainer attribute to `AssemblyInfo.cs` of your project
 ``` C#
