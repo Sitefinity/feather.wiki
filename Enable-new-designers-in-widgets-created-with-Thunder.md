@@ -4,7 +4,7 @@ Once you setup Sitefinity Thunder, it installs a template named _Sitefinity MVC 
 
 Here are the steps you need to follow if you want to switch to the new Feather-based widget designers:
 
-1.Add the ControllerContainer attribute to `AssemblyInfo.cs`
+1.Add the ControllerContainer attribute to `AssemblyInfo.cs` of your project
 ``` C#
 using Telerik.Sitefinity.Frontend.Mvc.Infrastructure.Controllers.Attributes;
 [assembly: ControllerContainer] 
