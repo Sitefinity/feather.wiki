@@ -106,7 +106,7 @@
 [Priorities for resolving views](Priorities-for-resolving-MVC-widgets-views)  
 [VirtualFile structure explained](VirtualFile-structure-explained)  
 [Retrieve the URL reference to an embedded resource](Retrieve-the-URL-reference-to-an-embedded-resource")  
-[Localize labels of client components](Localize-labels-of-client-components)
+[Localize labels of client components](Localize-labels-of-client-components)  
 [Enable new designers in widgets created with Thunder](Enable new designers in widgets created with Thunder)
 
 **Samples**  
