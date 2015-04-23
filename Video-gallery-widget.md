@@ -51,6 +51,9 @@ Sitefinity displays only a limited number of videos. In the input field, specify
 * *No limit and paging*  
 Sitefinity displays all videos that meet the requirements and filters you set in the *Content* tab.
 
+* *Thumbnail size*  
+Provides option for configuring size of video thumbnails. This size applies to the thumbnails of the videos when widget is in List view mode.
+
 * *Sort videos*  
 By default, last published videos are listed on top. You can select a different sorting criterion:
 	* *Last published*
@@ -84,6 +87,13 @@ When you click a video, it is displayed in an automatically generated page with 
 Select a page from the list of existing pages that has the desired layout. When you click on the video, it is displayed in this specific page. 
 
     **NOTE**: The page on which you want the video displayed, must have a _Video gallery_ widget added.
+
+* *Aspect ratio*  
+Provides option for configuring size of videos. This size applies to the video player displayed when widget is in Detail view mode. When selcting option different form *Auto* you can configure more percizelly the *Width* and *Height* of the video in pixels. You can select from different sizing options:
+	* *Auto*
+	* *4X3*
+	* *16X9*
+	* *Custom*
 
 * *Detail template*  
 Select the template you want to use to display video's details on the webpage.
