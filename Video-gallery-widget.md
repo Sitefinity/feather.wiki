@@ -8,7 +8,7 @@ To do this, click _Edit_ button in the upper-right corner of the widget. In the 
 
 ###Selecting the videos to display
 
-1. In the *Content* tab page, choose which videos you want to display.Choose between the following options:
+1. In the *Content* tab page, choose which videos you want to display. Choose between the following options:
 
 * _From all libraries_  
 All videos that are uploaded and published will be displayed in the list.
@@ -40,7 +40,7 @@ Select one of the predefined time intervals or choose *Custom range…* to selec
 
 ###List settings
 
-List settings define how vidoes are listed by the *Video gallery* widget. Choose one of the following options:
+List settings define how videos are listed by the *Video gallery* widget. Choose one of the following options:
 
 * *Use paging*  
 Sitefinity divides the videos into pages. In the input field, specify how many videos per page to display.
@@ -67,7 +67,7 @@ By default, last published videos are listed on top. You can select a different 
 Select the template you want to use to list videos on the webpage.
 Select one of the following:
  * _VideoGallery_  
-On the webpage, the vieos are displayed in a list with their names and thumbnail representing its video content. Clicking the video thumbnail will open the video's detail view. In the detail page you can play the video.
+On the webpage, the videos are displayed in a list with their names and thumbnail representing its video content. Clicking the video thumbnail will open the video's detail view. In the detail page you can play the video.
  * _OverlayGallery_  
 The videos are displayed in list, containing vide thumbnail and its title. Clicking the video will open the Html video player in overlay popup.
 
@@ -89,7 +89,7 @@ Select a page from the list of existing pages that has the desired layout. When 
     **NOTE**: The page on which you want the video displayed, must have a _Video gallery_ widget added.
 
 * *Aspect ratio*  
-Provides option for configuring size of videos. This size applies to the video player displayed when widget is in Detail view mode. When selcting option different form *Auto* you can configure more percizelly the *Width* and *Height* of the video in pixels. You can select from different sizing options:
+Provides option for configuring size of videos. This size applies to the video player displayed when widget is in Detail view mode. When selcting option different from *Auto* you can configure more precisely the *Width* and *Height* of the video in pixels. You can select from different sizing options:
 	* *Auto*
 	* *4X3*
 	* *16X9*
@@ -106,7 +106,7 @@ Expand *More options* section to specify CSS file names and apply additional CSS
 In *Advanced* settings, you specify individual properties of the widget:
 
 * *DetailsPageId*  
-Gets the ID of the page you selected in the *Selected exsting page...* option in the *Single item settings* tab page.
+Gets the ID of the page you selected in the *Selected existing page...* option in the *Single item settings* tab page.
 
 * *DetailTemplateName*  
 Gets the template you selected in the *Detail template* dropdown menu in the *Single item settings* tab page.
