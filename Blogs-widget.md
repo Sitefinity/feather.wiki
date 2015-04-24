@@ -1,5 +1,7 @@
 You use the *Blogs* widget to display blogs on your website pages.
-You select what content to display and then specify how blogs are listed and displayed individually. The *Blogs*
+You select what content to display and then specify how blogs are listed and displayed individually. 
+
+**NOTE** The *Blogs* widget can be used along with "Blog post" widget. You can configure the widgets to work together and once you click on blog title to see all blot posts for the currently selected blogs (listed in *Blog posts* widget). To achieve this configure *Blogs* widget "Open single item in.." and select page with a *Blog post* widget. Then configure the *Blog post* widget to show posts *From currently opened blog*.
 
 **PREREQUISITES**: You created at least one blog item. For more information, see [Create blogs]( http://docs.sitefinity.com/create-blogs).
 
