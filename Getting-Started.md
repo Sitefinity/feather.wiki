@@ -1,5 +1,5 @@
 ### 0 Prerequisites
-1. Sitefinity 7.3
+1. Sitefinity 8.0
 2. Visual Studio 2010, 2012 or 2013
 
 ### 1 Install Feather Module in Sitefinity
@@ -37,5 +37,8 @@ Since Feather is released weekly, the version shipped with Sitefinity that you j
 ##### For developing standalone components
 If you want to develop widgets in a non-Sitefinity project you need to install **Telerik.Sitefinity.Feather.Standalone** nuget package. The difference to the regular Feather package is that the standalone has a dependency to Telerik.Sitefinity.All. 
 
+##### Feather with Sitefinity 7.3
+The latest Feather that supports Sitefinity v7.3 is 1.1.110.0. We continuously improve Sitefinity's extensibility to enable us to implement greater features for Feather. Because of this usually the latest Feather requires the latest official version of Sitefinity.
+
 ##### Troubleshooting
-If your Sitefinity version is higher than 7.3.5600 and you installed Feather as a nuget package, it is possible that you'll encounter some errors. For more details, please see the [Troubleshooting Guide](Troubleshooting-Guide)
+If your Sitefinity version is higher than 8.0.5700 and you installed Feather as a nuget package, it is possible that you'll encounter some errors. For more details, please see the [Troubleshooting Guide](Troubleshooting-Guide)
