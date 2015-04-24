@@ -89,7 +89,7 @@ Select a page from the list of existing pages that has the desired layout. When 
     **NOTE**: The page on which you want the video displayed, must have a _Video gallery_ widget added.
 
 * *Aspect ratio*  
-Provides option for configuring size of videos. This size applies to the video player displayed when widget is in Detail view mode. When selcting option different from *Auto* you can configure more precisely the *Width* and *Height* of the video in pixels. You can select from different sizing options:
+Provides option for configuring size of videos. This size applies to the video player displayed when widget is in Detail view mode. When selecting option different from *Auto* you can configure more precisely the *Width* and *Height* of the video in pixels. You can select from different sizing options:
 	* *Auto*
 	* *4X3*
 	* *16X9*
