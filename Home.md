@@ -125,6 +125,7 @@
 <a href="Use-a-document-selector">Use a document selector</a><br>
 <a href="Use-a-video-selector">Use a video selector</a><br>
 <a href="Use-a-role-selector">Use a role selector</a><br>    
+<a href="Use-an-aspect-ratio-selection">Use an aspect ratio-selection</a><br> 
 <a href="List-of-selectors-scripts">List of selectors scripts</a>  </p>
 </blockquote>
 </td>
