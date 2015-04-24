@@ -15,6 +15,7 @@
 [Video gallery](Video-gallery-widget)   
 [Navigation](Navigation-Widget)  
 [News](News-Widget)  
+[Blogs](Blogs-widget)  
 [Blog post](Blog-post-widget)  
 [List](List-Widget)  
 [Search Box](Search-Box-Widget)  
