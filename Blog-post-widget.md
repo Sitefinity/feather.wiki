@@ -5,7 +5,7 @@ You select what content to display and then specify how blog posts are listed an
 
 ###Selecting the blog posts to display
 
-1. In the *Content* tab page, choose which blog posts you want to display.Choose between the following options:
+1. In the *Content* tab page, choose which blog posts you want to display. Choose between the following options:
 
 * _From all blogs_  
 All blog posts that are uploaded and published will be displayed in the list.
@@ -89,7 +89,7 @@ Expand *More options* section to specify CSS file names and apply additional CSS
 In *Advanced* settings, you specify individual properties of the widget:
 
 * *DetailsPageId*  
-Gets the ID of the page you selected in the *Selected exsting page...* option in the *Single item settings* tab page.
+Gets the ID of the page you selected in the *Selected existing page...* option in the *Single item settings* tab page.
 
 * *DetailTemplateName*  
 Gets the template you selected in the *Detail template* dropdown menu in the *Single item settings* tab page.
