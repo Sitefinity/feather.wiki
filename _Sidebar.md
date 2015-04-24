@@ -102,8 +102,9 @@
 [Infinite scroll directive](Use-an-infinite-scroll-directive)  
 [Drag and drop directive](Use-a-drag-and-drop-directive)  
 [Flat taxon field directive](Use-a-flat-taxon-field)  
-[Image field directive](Use-an-image-field-directive)
-[Media field directive](Use-a-media-field-directive)
+[Image field directive](Use-an-image-field-directive)  
+[Media field directive](Use-a-media-field-directive)  
+[Use an aspect ratio-selection](Use-an-aspect-ratio-selection)
 
 **Advanced**  
 [Display error message when exception occurs](Display-error-message-when-exception-occurs)  
