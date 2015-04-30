@@ -40,4 +40,3 @@ The following list describes all components you can use:
 | **[sf-image-selector](Use-an-image-selector)** | Display and retrieve one or several selected images. |
 | **[sf-document-selector](Use-a-document-selector)** | Display and retrieve one or several selected documents. |
 | **[sf-role-selector](Use-a-role-selector)** | Display and select from a list of all existing roles defined in your website. |
-| **[sf-user-selector](Use-a-user-selector)** | Display and select from a list of all existing users defined in your website. |
