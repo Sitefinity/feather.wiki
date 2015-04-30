@@ -1,4 +1,4 @@
-This tutorial demonstrates how to add a file url selector in a designer's view.
+This tutorial demonstrates how to add a file url selector in a designer's view. This selector lists files that you have inside Sitefinity's web application folder and allows you to select existing file. As a result selector provides you with the selected file's url.
 
 ### Adding a file selector
 
