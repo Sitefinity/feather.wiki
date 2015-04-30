@@ -31,7 +31,7 @@ The following article lists all available scripts according to the selectors str
        * sf-dynamic-items-selector.html
        * sf-dynamic-items-selector.js
 
-* identity
+ * identity
        * sf-roles-service.js
        * sf-role-selector.sf-cshtml
        * sf-role-selector.js
