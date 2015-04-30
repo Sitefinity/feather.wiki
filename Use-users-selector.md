@@ -3,7 +3,7 @@ This tutorial demonstrates how to add users selector in a designer's view. For m
 ###  Prerequisites
 You must have at least one user created in order to use the selector. For more information, see [Creating and editing News](http://docs.sitefinity.com/news)
 
-### Adding a news selector
+### Adding a user selector
 
 1. In your **DesignerView._YourView_.json** file you have to add a **scripts** array. The content of the file should be similar to:
 
