@@ -13,6 +13,7 @@
 [Document link](Document-link)  
 [Documents list](Documents-list-widget)  
 [Video gallery](Video-gallery-widget)   
+[Users list](Users-list-widget)   
 [Navigation](Navigation-Widget)  
 [News](News-Widget)  
 [Blogs](Blogs-widget)  
