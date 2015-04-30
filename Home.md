@@ -26,7 +26,9 @@
 <a href="wiki/Image-widget">Image</a><br>
 <a href="wiki/Document-link">Document link</a><br>
 <a href="wiki/Documents-list-widget">Documents list</a><br>
-<a href="wiki/Video-gallery-widget">Video Gallery</a>
+<a href="wiki/Video-gallery-widget">Video Gallery</a><br>
+<a href="wiki/Users-list-widget">Users list</a>
+
 </p>
 </blockquote>
 </td>
