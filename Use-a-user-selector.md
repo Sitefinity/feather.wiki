@@ -1,7 +1,7 @@
-This tutorial demonstrates how to add users selector in a designer's view. For more information on Users in Sitefinity, see [News](http://www.sitefinity.com/documentation/documentationarticles/developers-guide/sitefinity-essentials/modules/news). For more information on selectors in MVC, see principles of [using a content selector](https://github.com/Sitefinity/feather/wiki/Use-a-single-content-item-selector).
+This tutorial demonstrates how to add users selector in a designer's view. For more information on Users in Sitefinity, see [Users](http://docs.sitefinity.com/overview-users). For more information on selectors in MVC, see principles of [using a content selector](https://github.com/Sitefinity/feather/wiki/Use-a-single-content-item-selector).
 
 ###  Prerequisites
-You must have at least one user created in order to use the selector. For more information, see [Creating and editing News](http://docs.sitefinity.com/news)
+You must have at least one user created in order to use the selector. For more information, see [Create and delete users](http://docs.sitefinity.com/administration-create-and-delete-users)
 
 ### Adding a user selector
 
