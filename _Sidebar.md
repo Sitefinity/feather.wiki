@@ -92,6 +92,7 @@
 [Use content selectors in your frontend pages](Use-content-selectors-outside-of-a-widget-designer's-view)  
 [Use a blog selector](Use-a-blog-selector)  
 [Use a blog post selector](Use-a-blog-post-selector)  
+[Use a file url selector](Use-a-file-url-selector)  
 [List of selectors scripts](List-of-selectors-scripts)  
 
 **Use Custom Directives**  
