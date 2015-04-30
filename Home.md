@@ -146,6 +146,7 @@
 <a href="Use-an-image-field-directive">Image field directive</a><br>
 <a href="Use-a-media-field-directive">Media field directive</a><br>
 <a href="Use-an-aspect-ratio-selection">Use an aspect ratio-selection</a><br> 
+<a href="Use-a-file-url-field">Use a file url field directive</a><br> 
 </blockquote>
 </p>
 </td>
