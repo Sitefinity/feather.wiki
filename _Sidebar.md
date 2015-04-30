@@ -93,6 +93,7 @@
 [Use a blog selector](Use-a-blog-selector)  
 [Use a blog post selector](Use-a-blog-post-selector)  
 [Use a file url selector](Use-a-file-url-selector)  
+[Use a user selector](Use-a-user-selector) 
 [List of selectors scripts](List-of-selectors-scripts)  
 
 **Use Custom Directives**  
