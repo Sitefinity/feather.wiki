@@ -106,6 +106,7 @@
 [Image field directive](Use-an-image-field-directive)  
 [Media field directive](Use-a-media-field-directive)  
 [Use an aspect ratio-selection](Use-an-aspect-ratio-selection)
+[Use a file url field directive](Use-a-file-url-field)
 
 **Advanced**  
 [Display error message when exception occurs](Display-error-message-when-exception-occurs)  
