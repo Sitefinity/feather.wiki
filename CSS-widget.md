@@ -23,7 +23,7 @@ font-size: 12px;
 
 * **Link to CSS file**
 
-Choose *Link to CSS file* radio button in order to select already prepared .css file from your file system. You will see Url field where you can directly type the path to the css file, or press the *Select* button to browse the file system. You are able to choose file from the your web application folder and its children.
+Choose *Link to CSS file* radio button in order to select already prepared .css file from your file system. You will see Url field where you can directly type the path to the CSS file, or press the *Select* button to browse the file system. You are able to choose file from the your web application folder and its children.
 
 ###Media
 
@@ -47,7 +47,7 @@ A list of checkboxes appears. For more information about different media types, 
 Expand *More options* section for the following:
 
 * *Description...*  
-Enter free text description for the referenced css. This field is added for your convenience only and is displayed only while page is in edit mode. You can type description of the css file in order to distinguish it easily.
+Enter free text description for the referenced css. This field is added for your convenience only and is displayed only while page is in edit mode. You can type description of the CSS file in order to distinguish it easily.
 
 ###Advanced settings
 
@@ -58,20 +58,20 @@ In *Advanced* settings, you specify individual properties of the widget:
 Model settings display all properties directly bound to the *CSS* widget model. Access these properties by clicking the *Model* button in *Advanced* settings.
 
 * *Description*  
-Gets and sets the description of the css that is referenced. This field is for your convinience only.
+Gets and sets the description of the CSS that is referenced. This field is for your convenience only.
 
 * *InlineStyles*  
 Gets and sets inline styles that are displayed in the code area while widget is in "Write CSS" mode. The content of this field will be rendered in the *head* of your HTML inside ```<style>``` tag.
 
 * *MediaType*  
-Gets and sets the media types to which the css will be applied.
+Gets and sets the media types to which the CSS will be applied.
 
 * *Mode*  
 Defines the supported ways to refer CSS through the widget. There are two possible options:
 	* *Inline*  
-    This is the default option. It is used when entering css directly into the code area. Refer to the *Write CSS* tab. While this mode is enabled any url selected thoug *Link to CSS file* will not be added.
+    This is the default option. It is used when entering CSS directly into the code area. Refer to the *Write CSS* tab. While this mode is enabled any URL selected thoug *Link to CSS file* will not be added.
 	* *Reference*  
-    It is used for refering resource from your file system. This refer to the *Link to CSS file* tab. While this mode is enabled any css typed directly into *Write CSS* code area will not be included.
+    It is used for referring resource from your file system. This refer to the *Link to CSS file* tab. While this mode is enabled any CSS typed directly into *Write CSS* code area will not be included.
 
 * *ResourceUrl*  
 Gets and sets resource URL which will be refernced in the page ```<head>``` tag. This ResourceUrl will be used only when widget is in *Refernce* mode.
