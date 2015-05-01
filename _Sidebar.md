@@ -26,7 +26,7 @@
 [Login\Logout button](LoginLogout-button-widget)  
 [Change password](Change-password-widget)  
 [Profile](Profile-widget)  
-
+[CSS](CSS-widget)  
 
 
 **Customize Stock Widgets**  
