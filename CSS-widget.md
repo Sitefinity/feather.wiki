@@ -1,4 +1,4 @@
-Use the _CSS_ widget to refer Cascading Style Sheets (CSS) resources in your pages. The widget provides capabilities for refering both inline styles and refernces to css files into the the page *head* tag.
+Use the _CSS_ widget to refer Cascading Style Sheets (CSS) resources in your pages. The widget provides capabilities for refering both inline styles and refernces to css files into the page *head* tag.
 
 After you have dragged the _CSS_ widget on your page you can configure which css to include.
 
