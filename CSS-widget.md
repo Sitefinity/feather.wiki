@@ -40,7 +40,7 @@ A list of checkboxes appears. For more information about different media types, 
 	* *tty*
 	* *handheld*  
 	* *screen*  
-        * *tv*  
+	* *tv*  
 
 ###More options
 
