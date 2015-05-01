@@ -4,9 +4,13 @@ After you have dragged the _CSS_ widget on your page you can configure which css
 
 To do this, click _Edit_ button in the upper-right corner of the widget. In the CSS window that appears, configure the following:
 
-###Write CSS
+###Add CSS
 
-Choose *Write CSS* tab page, to directly type the css that will be added on the page in the code area. The CSS written in the code area will be included in the HTML ```<head>``` tag. You do not need to add ```<style>``` tag, since it will be added automatically, therefore start writing CSS rules directly. For example:
+Radio buttons allows you to choose from differnt options to add CSS on your page.
+
+* **Write CSS**
+
+Choose *Write CSS* radio button, to directly type the css into the code area. The CSS written in the code area will be included in the HTML ```<head>``` tag. You do not need to add ```<style>``` tag, since it will be added automatically, therefore start writing CSS rules directly. For example:
  
 ```css 
 
@@ -17,7 +21,7 @@ font-size: 12px;
 
 ```
 
-###Link to CSS file
+* **Link to CSS file**
 
 Choose *Link to CSS file* radio button in order to select already prepared .css file from your file system. You will see Url field where you can directly type the path to the css file, or press the *Select* button to browse the file system. You are able to choose file from the your web application folder and its children.
 
