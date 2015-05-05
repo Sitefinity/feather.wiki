@@ -27,7 +27,7 @@
 [Change password](Change-password-widget)  
 [Profile](Profile-widget)  
 [CSS](CSS-widget)  
-
+[JavaScript](JavaScript-widget)  
 
 **Customize Stock Widgets**  
 [Change widget templates](Change-MVC-widget-templates)  
