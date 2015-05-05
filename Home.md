@@ -28,7 +28,7 @@
 <a href="wiki/Documents-list-widget">Documents list</a><br>
 <a href="wiki/Video-gallery-widget">Video Gallery</a><br>
 <a href="wiki/Users-list-widget">Users list</a><br>
-<a href="wiki/CSS-widget">CSS</a>
+<a href="wiki/CSS-widget">CSS</a><br>
 <a href="wiki/JavaScript-widget">JavaScript</a>
 
 </p>
