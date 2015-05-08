@@ -16,6 +16,8 @@ This tutorial demonstrates how to add a file url selector in a designer's view. 
     ```js
 var designerModule = angular.module('designer');
 angular.module('designer').requires.push('sfSelectors');
+...
+scope.extension = 'css';
     ```
 3. In your **DesignerView._YourView_.cshtml** place the following tag somewhere in the html:
 
@@ -27,4 +29,4 @@ The values of the attributes are scope properties that you must have added in yo
 
 Use the **sf-model** attribute to set or retrieve selected file url.
 
-Use the **sf-extension** attribute to restrict allowed files depending on their extension.
+Use the **sf-extension** attribute to restrict allowed files depending on their extension.This attribute is required.
