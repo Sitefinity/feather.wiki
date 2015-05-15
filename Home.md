@@ -30,7 +30,7 @@
 <a href="wiki/Users-list-widget">Users list</a><br>
 <a href="wiki/CSS-widget">CSS</a><br>
 <a href="wiki/JavaScript-widget">JavaScript</a><br>
-<a href="wiki/MVC-breadcrumb-widget">Breadcrumb</a>
+<a href="wiki/MVC-breadcrumb-widget">Breadcrumb</a><br>
 <a href="wiki/MVC-language-selector-widget">Language selector</a>
 
 </p>
