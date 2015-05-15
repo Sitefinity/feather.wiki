@@ -28,7 +28,8 @@
 [Profile](Profile-widget)  
 [CSS](CSS-widget)  
 [JavaScript](JavaScript-widget)  
-[Breadcrumb](MVC-breadcrumb-widget)
+[Breadcrumb](MVC-breadcrumb-widget)  
+[Language selector](MVC-language-selector-widget)
 
 **Customize Stock Widgets**  
 [Change widget templates](Change-MVC-widget-templates)  
