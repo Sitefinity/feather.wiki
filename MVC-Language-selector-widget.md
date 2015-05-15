@@ -4,7 +4,7 @@ Use the *Language selector* widget if you use multiple languages for your websit
 
 After you have dragged the *Language selector* widget on your page you must configure it to display language links.  
 
-1. To do this, click Edit button in the upper-right corner of the widget.  
+1. To do this, click *Edit* button in the upper-right corner of the widget.  
     The Language selector window appears.
 2. If you want the current language to be also included in the list of links, select the *Include the current language in the selector* checkbox.  
 3. In *What to do with languages without translations?* radio button group, choose how the widget behaves when there is an added language, for which the page has no translation.  
