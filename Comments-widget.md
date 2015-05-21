@@ -1,5 +1,7 @@
 Use the _Comments_ widget to give the users the possibility to leave a comment on a page.
 
+![Comments widget](Documentation/Images/commentsWidget.JPG)
+
 **PREREQUISITES**: You must have enabled comments for pages. For more information, see [Administration: Enable comments and ratings](http://docs.sitefinity.com/administration-enable-comments-and-ratings).
 
 For more information, see [Comments module](http://docs.sitefinity.com/overview-comments-module).
