@@ -13,6 +13,7 @@
 [Document link](Document-link)  
 [Documents list](Documents-list-widget)  
 [Video gallery](Video-gallery-widget)   
+[Users list](Users-list-widget)   
 [Navigation](Navigation-Widget)  
 [News](News-Widget)  
 [Blogs](Blogs-widget)  
@@ -25,8 +26,11 @@
 [Login\Logout button](LoginLogout-button-widget)  
 [Change password](Change-password-widget)  
 [Profile](Profile-widget)  
-
-
+[CSS](CSS-widget)  
+[JavaScript](JavaScript-widget)  
+[Breadcrumb](MVC-breadcrumb-widget)  
+[Language selector](MVC-language-selector-widget)   
+[Site selector](MVC-Site-selector-widget)
 
 **Customize Stock Widgets**  
 [Change widget templates](Change-MVC-widget-templates)  
@@ -93,6 +97,7 @@
 [Use a blog selector](Use-a-blog-selector)  
 [Use a blog post selector](Use-a-blog-post-selector)  
 [Use a file url selector](Use-a-file-url-selector)  
+[Use a user selector](Use-a-user-selector) 
 [List of selectors scripts](List-of-selectors-scripts)  
 
 **Use Custom Directives**  
@@ -105,7 +110,8 @@
 [Flat taxon field directive](Use-a-flat-taxon-field)  
 [Image field directive](Use-an-image-field-directive)  
 [Media field directive](Use-a-media-field-directive)  
-[Use an aspect ratio-selection](Use-an-aspect-ratio-selection)
+[Use an aspect ratio-selection](Use-an-aspect-ratio-selection)  
+[Use a file url field directive](Use-a-file-url-field)
 
 **Advanced**  
 [Display error message when exception occurs](Display-error-message-when-exception-occurs)  

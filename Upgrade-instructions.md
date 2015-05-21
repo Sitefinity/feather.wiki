@@ -1,3 +1,10 @@
+### From Feather 1.2.200.1 to Feather 1.2.210.0
+
+1. Backup the content of ResourcePackages to another location
+2. [[Install Feather as a Nuget Package]]
+3. Restore your modified files from the backup to ResourcePackages folder
+4. social-share-sprite.png is changed to sprite.png in Bootstrap package. If social-share-sprite.png is referenced in a custom code, the reference should be updated to point to the new file name sprite.png.
+
 ### From Feather 1.2.150.0 to Feather 1.2.160.0
 
 1. Backup the content of ResourcePackages to another location

@@ -26,7 +26,14 @@
 <a href="wiki/Image-widget">Image</a><br>
 <a href="wiki/Document-link">Document link</a><br>
 <a href="wiki/Documents-list-widget">Documents list</a><br>
-<a href="wiki/Video-gallery-widget">Video Gallery</a>
+<a href="wiki/Video-gallery-widget">Video Gallery</a><br>
+<a href="wiki/Users-list-widget">Users list</a><br>
+<a href="wiki/CSS-widget">CSS</a><br>
+<a href="wiki/JavaScript-widget">JavaScript</a><br>
+<a href="wiki/MVC-breadcrumb-widget">Breadcrumb</a><br>
+<a href="wiki/MVC-language-selector-widget">Language selector</a><br>
+<a href="wiki/MVC-Site-selector-widget">Site selector</a>
+
 </p>
 </blockquote>
 </td>
@@ -127,8 +134,9 @@
 <a href="Use-a-video-selector">Use a video selector</a><br>
 <a href="Use-a-role-selector">Use a role selector</a><br>
 <a href="Use-a-blog-selector">Use a blog selector</a><br> 
-<a href="Use-a-blog-post-selector">Use a blog post selector</a><br>
+<a href="Use-a-blog-post-selector">Use a blog post selector</a><br> 
 <a href="Use-a-file-url-selector">Use a file url selector</a><br> 
+<a href="Use-a-user-selector">Use a user selector</a><br> 
 <a href="List-of-selectors-scripts">List of selectors scripts</a>  </p>
 </blockquote>
 </td>
@@ -146,6 +154,7 @@
 <a href="Use-an-image-field-directive">Image field directive</a><br>
 <a href="Use-a-media-field-directive">Media field directive</a><br>
 <a href="Use-an-aspect-ratio-selection">Use an aspect ratio-selection</a><br> 
+<a href="Use-a-file-url-field">Use a file url field directive</a><br> 
 </blockquote>
 </p>
 </td>
