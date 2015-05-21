@@ -14,4 +14,4 @@ To configure the _Site selector_ widget, perform the following:
     * _DropDownMenu_   
     The system displays all sites in a dropdown box. 
 5. When you are finished, click _Save_.   
-   The _Edit_ window closes and the widget is configured. 
+   The _Site selector_ window closes and the widget is configured.
