@@ -6,7 +6,7 @@ Use the _Reviews_ widget to give the users the possibility to write a review on 
 
 The setting *Enable user ratings as part of the comments* will be taken under consideration in order to determine whether the show by default comment or reviews by default for content item (like news).
 
-The _Reviews_ widget has the same settings as [_Comments_](../wiki/Comments-widget).
+The _Reviews_ widget has the same settings as [_Comments_](../wiki/Comments-widget).The main difference between them is that a user can add only one review per item.
 
 Furthermore the _Reviews_ widget can be configured differently than the reviews that a user leave for an individual item, such as news. You can switch on and off reviews for different item types in the respective item’s module. 
 For more information, see [Comments module](http://docs.sitefinity.com/overview-comments-module).
