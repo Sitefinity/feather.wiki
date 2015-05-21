@@ -20,6 +20,7 @@
 [Blog post](Blog-post-widget)  
 [List](List-Widget)  
 [Comments](Comments-widget)  
+[Reviews](Reviews-widget)  
 [Search Box](Search-Box-Widget)  
 [Search Results](Search-Results-Widget)  
 [Social Share](Social-Share-Widget)  
