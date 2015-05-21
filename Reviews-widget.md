@@ -1,6 +1,6 @@
 Use the _Reviews_ widget to give the users the possibility to write a review on a page.
 
-![Reviews widget](Documentation/Images/reviewsWidget.PNG)
+![Reviews widget](Documentation/Images/reviewsWidget.JPG)
 
 **PREREQUISITES**: You must set AllowComment to True for pages. For more information, see [Administration: Enable comments and ratings](http://docs.sitefinity.com/administration-enable-comments-and-ratings). Please note that the _Reviews_ widget doesn't depend on the setting *Enable user ratings as part of the comments*. This allow you to have comments and reviews at the same time. 
 
