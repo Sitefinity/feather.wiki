@@ -32,6 +32,7 @@
 <a href="wiki/JavaScript-widget">JavaScript</a><br>
 <a href="wiki/MVC-breadcrumb-widget">Breadcrumb</a><br>
 <a href="wiki/MVC-language-selector-widget">Language selector</a>
+<a href="wiki/MVC-Site-selector-widget">Site selector</a>
 
 </p>
 </blockquote>
