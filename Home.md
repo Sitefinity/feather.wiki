@@ -16,7 +16,7 @@
 <a href="wiki/Blog-post-widget">Blog post</a><br>
 <a href="wiki/Dynamic-Content-Widget">Dynamic Content</a><br>
 <a href="wiki/List-Widget">List</a><br>
-<a href="wiki/Comments-widget">Comments widget</a><br>
+<a href="wiki/Comments-widget">Comments</a><br>
 <a href="wiki/Social-Share-Widget">Social Share</a><br>
 <a href="wiki/Search-Box-Widget">Search Box</a><br>
 <a href="wiki/Search-Results-Widget">Search Results</a><br>
