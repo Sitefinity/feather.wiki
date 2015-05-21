@@ -10,10 +10,8 @@ To configure the _Site selector_ widget, perform the following:
     * _Show languages only_  
 4. In _Template_, select the template that is used to display the selector on the webpage:
     * _SiteLinks_
-
     The system displays all sites as links.
-    * _DropDownMenu_ 
-    
+    * _DropDownMenu_     
     The system displays all sites in a dropdown box. 
 5. When you are finished, click _Save_.
    The Edit window closes and the widget is configured. 
