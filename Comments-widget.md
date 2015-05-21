@@ -6,7 +6,7 @@ For more information, see [Comments module](http://docs.sitefinity.com/overview-
 
 The Comments widget can be configured differently than the comments that a user can leave for an individual item, such as news. You can switch on and off comment for different items in the respective item’s module. For example, you can to switch on and off comments for news when you create or edit the news.
 
-The _Comments_ widget's look and functionality depend on the configuration made from the administration settings. The widget support different behaviour depending on the following configurations:
+The _Comments_ widget's look and functionality depend on the configuration made from the administration settings. The widget support different behavior depending on the following configurations:
 
 * AllowComments
 * Requires authentication
@@ -15,7 +15,7 @@ The _Comments_ widget's look and functionality depend on the configuration made 
 
 For more details on this settings see [Commentable types settings](http://docs.sitefinity.com/administration-enable-comments-and-ratings)
 
-You can also configure paging size, sorting options and whether to display spam protection image for all comments widgets from Sitefinity backend-> Administration->Settings->Addvanced->CommentsModule.
+You can also configure paging size, sorting options and whether to display spam protection image for all comments widgets from Sitefinity backend-> Administration->Settings->Advanced->CommentsModule.
 
 To edit options for a single _Comments_ widget, click _Edit_ button in the upper-right corner of the widget. In the Comments window that appears, configure the following:
 
