@@ -30,6 +30,7 @@
 [JavaScript](JavaScript-widget)  
 [Breadcrumb](MVC-breadcrumb-widget)  
 [Language selector](MVC-language-selector-widget)
+[Site selectir](MVC-Site-selector-widget)
 
 **Customize Stock Widgets**  
 [Change widget templates](Change-MVC-widget-templates)  
