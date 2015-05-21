@@ -29,7 +29,7 @@
 [CSS](CSS-widget)  
 [JavaScript](JavaScript-widget)  
 [Breadcrumb](MVC-breadcrumb-widget)  
-[Language selector](MVC-language-selector-widget)
+[Language selector](MVC-language-selector-widget)   
 [Site selector](MVC-Site-selector-widget)
 
 **Customize Stock Widgets**  
