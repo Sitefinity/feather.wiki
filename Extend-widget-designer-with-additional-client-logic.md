@@ -4,7 +4,7 @@ Each view of the designer can require a set of additional scripts to be rendered
 
 For example if you want to add additional script reference to the ContentBlock widget designer's simple view you should create a `DesignerView.Simple.json` with the following content:
 
-```
+```JSON
 {
   "priority": 1,
   "scripts": [
@@ -26,30 +26,31 @@ Your controller is expected to be named as the corresponding view with a "Ctrl" 
 
 This is a sample controller for a view named `Custom`:
 
-    var customModule= angular.module('customModule', ['pageEditorServices', 'breadcrumb']);
-    angular.module('designer').requires.push('customModule');
+``` JavaScript
+var customModule = angular.module('customModule', ['pageEditorServices', 'breadcrumb']);
+angular.module('designer').requires.push('customModule');
 
-    //basic controller for the advanced designer view
-    customModule.controller('CustomCtrl', ['$scope', 'propertyService',
-        function ($scope, propertyService) {
-            $scope.feedback.showLoadingIndicator = true;
+//basic controller for the advanced designer view
+customModule.controller('CustomCtrl', ['$scope', 'propertyService',
+    function ($scope, propertyService) {
+        $scope.feedback.showLoadingIndicator = true;
 
-            propertyService.get()
-                .then(function (data) {
-                    if (data) {
-                        $scope.properties = propertyService.toAssociativeArray(data.Items);
-                    }
-                }, 
-                function (data) {
-                    $scope.feedback.showError = true;
-                    if (data)
-                        $scope.feedback.errorMessage = data.Detail;
-                })
-                .finally(function () {
-                    $scope.feedback.showLoadingIndicator = false;
-                });
-            }]);
-
+        propertyService.get()
+            .then(function (data) {
+                if (data) {
+                    $scope.properties = propertyService.toAssociativeArray(data.Items);
+                }
+            },
+            function (data) {
+                $scope.feedback.showError = true;
+                if (data)
+                    $scope.feedback.errorMessage = data.Detail;
+            })
+            .finally(function () {
+                $scope.feedback.showLoadingIndicator = false;
+            });
+    }]);
+```
 
 This controller shows how the widget properties could be populated by invoking the property service.
 `feedback` comes from the `$rootScope` and enables controllers to manipulate some of the dialog's interface.

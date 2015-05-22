@@ -9,15 +9,13 @@ Follow the steps below to customize the view of the Dynamic content MVC widget.
 
 Depending on whether you want to customize the List or Detail views, you can use *DetailTemplateContainer* or *ListTemplateContainer* views.
 
-3.Open your SitefinityWebApp and locate the *MVC* folder.
+3.Create new *WidgetTemplates* folder on root level in SitefinityWebApp.
 
-4.Right-click on the *MVC* folder and create new *WidgetTemplates* folder.
+4.Right-click on the *WidgetTemplates* folder and create new *ContainerTemplates* folder.
 
-5.Right-click on the *WidgetTemplates* folder and create new *ContainerTemplates* folder.
+5.Paste the view copied from step 2. inside the *ContainerTemplates* folder.
 
-6.Paste the view copied from step 2. inside the *ContainerTemplates* folder.
-
-7.Edit the template as shown below:
+6.Edit the template as shown below:
 
  ```
   <div class="text-muted">
