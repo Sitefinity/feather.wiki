@@ -22,5 +22,5 @@ where *navigateUrl* is url where the "Leave comment", "Write rating" and the cou
 
 ````
 
-*Important: * We will automatically detect whether to show _Reviews_ or _Comments_ depending of the backend setting [*Enable user ratings as part of the comment*](http://docs.sitefinity.com/administration-enable-comments-and-ratings) for the particular item type.
+*Important:* We will automatically detect whether to show _Reviews_ or _Comments_ depending of the backend setting [*Enable user ratings as part of the comment*](http://docs.sitefinity.com/administration-enable-comments-and-ratings) for the particular item type.
 
