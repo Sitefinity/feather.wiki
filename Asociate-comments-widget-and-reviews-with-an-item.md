@@ -17,10 +17,10 @@ where *navigateUrl* is url where the "Leave comment", "Write rating" and the cou
 
 @Model.Item.DataItem is an instance to the IDataItem to which you asociate comments.
 
-|                               	| Comments                                                  	| Reviews                                                   	|
-|-------------------------------	|-----------------------------------------------------------	|-----------------------------------------------------------	|
-| no comments/ratings submitted 	| [No comments link](Documentation/Images/leaveComment.JPG) 	| ![No reviews link](Documentation/Images/writeReview.JPG)  	|
-|                               	|  ![Comment count](Documentation/Images/commentsCount.JPG) 	| ![Avarage rating](Documentation/Images/avarageRating.JPG) 	|
+|                                    	| Comments                                                  	| Reviews                                                   	|
+|------------------------------------	|-----------------------------------------------------------	|-----------------------------------------------------------	|
+| no comments/ratings submitted      	| [No comments link](Documentation/Images/leaveComment.JPG) 	| ![No reviews link](Documentation/Images/writeReview.JPG)  	|
+| with submitted comments and rating 	|  ![Comment count](Documentation/Images/commentsCount.JPG) 	| ![Avarage rating](Documentation/Images/avarageRating.JPG) 	|
 
 #### Add **Comments** / **Reviews**
 
