@@ -11,6 +11,9 @@ In case you want to add _Comments_ or _Reviews_ and asociate it with IDataItem l
 @Html.CommentsCount(navigateUrl, @Model.Item.DataItem)
 ````
 
+where *navigateUrl* is url where the "Leave comment", "Write rating" and the count symbol will redirect.
+and @Model.Item.DataItem is an instance to the IDataItem to which you asociate comments.
+
 ````
 @using Telerik.Sitefinity.Frontend.Mvc.Helpers;
 
