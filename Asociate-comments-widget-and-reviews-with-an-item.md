@@ -19,7 +19,7 @@ where *navigateUrl* is url where the "Leave comment", "Write rating" and the cou
 
 |                                    	| Comments                                                  	| Reviews                                                   	|
 |------------------------------------	|-----------------------------------------------------------	|-----------------------------------------------------------	|
-| no comments/ratings submitted      	| [No comments link](Documentation/Images/leaveComment.JPG) 	| ![No reviews link](Documentation/Images/writeReview.JPG)  	|
+| no comments/ratings submitted      	| ![No comments link](Documentation/Images/leaveComment.JPG) 	| ![No reviews link](Documentation/Images/writeReview.JPG)  	|
 | with submitted comments and rating 	|  ![Comment count](Documentation/Images/commentsCount.JPG) 	| ![Avarage rating](Documentation/Images/avarageRating.JPG) 	|
 
 #### Add **Comments** / **Reviews**
