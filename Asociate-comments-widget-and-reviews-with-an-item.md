@@ -5,6 +5,8 @@ Feather provides few helper methods for asociating _Comments_ and _Reviews_ widg
 ### Associate _Comments_ and _Ratings_ with IDataItem. 
 In case you want to add _Comments_ or _Reviews_ and asociate it with IDataItem like blogs you can use the following helper methods:
 
+#### Add **Comments Count** / **Avarage Rating**
+
 ````
 @using Telerik.Sitefinity.Frontend.Mvc.Helpers;
 
@@ -15,6 +17,13 @@ where *navigateUrl* is url where the "Leave comment", "Write rating" and the cou
 
 @Model.Item.DataItem is an instance to the IDataItem to which you asociate comments.
 
+|                               	| Comments                                                  	| Reviews                                                   	|
+|-------------------------------	|-----------------------------------------------------------	|-----------------------------------------------------------	|
+| no comments/ratings submitted 	| [No comments link](Documentation/Images/leaveComment.JPG) 	| ![No reviews link](Documentation/Images/writeReview.JPG)  	|
+|                               	|  ![Comment count](Documentation/Images/commentsCount.JPG) 	| ![Avarage rating](Documentation/Images/avarageRating.JPG) 	|
+
+#### Add **Comments** / **Reviews**
+
 ````
 @using Telerik.Sitefinity.Frontend.Mvc.Helpers;
 
@@ -22,5 +31,5 @@ where *navigateUrl* is url where the "Leave comment", "Write rating" and the cou
 
 ````
 
-*Important:* We will automatically detect whether to show _Reviews_ or _Comments_ depending of the backend setting [*Enable user ratings as part of the comment*](http://docs.sitefinity.com/administration-enable-comments-and-ratings) for the particular item type.
+**Important:** We will automatically detect whether to show _Reviews_ or _Comments_ depending of the backend setting [*Enable user ratings as part of the comment*](http://docs.sitefinity.com/administration-enable-comments-and-ratings) for the particular item type.
 
