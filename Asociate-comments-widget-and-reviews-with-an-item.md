@@ -24,6 +24,8 @@ where *navigateUrl* is url where the "Leave comment", "Write rating" and the cou
 
 #### Add **Comments** / **Reviews**
 
+You can add [_Comments_](../wiki/Comments-widget) or [_Reviews_](../wiki/Reviews-widget) widget asociated with the item with the following snippet
+
 ````
 @using Telerik.Sitefinity.Frontend.Mvc.Helpers;
 
