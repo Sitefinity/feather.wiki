@@ -1,6 +1,6 @@
-You use this widget to add Google Analytics tracking code, Javascript and CSS to your page.
+You use this widget to add Google Analytics tracking code, Javascript code and CSS code to your page. For more information about Google Analytics, see www.google.com/analytics and Google Analytics Getting Started Guide.
 
-To configure the _Embed code_ widget, perform the following:  
+To configure the _Embed code_ widget, perform the following: 
 
 1. After you have dragged the widget on your page, click _Edit_ button in the upper-right corner of the widget.   
   The _Embed code_ window appears.
