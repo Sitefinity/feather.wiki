@@ -32,8 +32,8 @@
 [JavaScript](JavaScript-widget)  
 [Breadcrumb](MVC-breadcrumb-widget)  
 [Language selector](MVC-language-selector-widget)   
-[Site selector](MVC-Site-selector-widget)
-[Embed code](Embed-code-widget)
+[Site selector](MVC-Site-selector-widget)  
+[Embed code](Embed-code-widget)  
 [Tags](MVC-Tags-widget)
 
 **Customize Stock Widgets**  
