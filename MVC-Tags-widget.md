@@ -29,7 +29,7 @@ By default, the tags are sorted by Title (A-Z). You can select a different sorti
 	* *By Title (A-Z)*
 	* *By Title (Z-A)*
 	* *As set manually*  
-    This option is available only when you selected specific tags using  *Selected tags…* option. If you select *As set manually*, tags are displayed in the selected order. 
+    This option is available only when you have selected specific tags using  *Selected tags…* option. If you select *As set manually*, tags are displayed in the selected order. 
 	* *As set in Advanced mode*  
 	To sort the list of tags by property that is not defined in the sort dropdown menu, you must add a new sorting expression in the designer’s *Advanced* mode. For example, to sort tags using the *Description* property of tags, navigate to *Advanced -> Model* and, for *SortExpression*, add *Description ASC*. As a result, in the sort dropdown menu, the *As set in Advanced mode* option is selected by default.
 
