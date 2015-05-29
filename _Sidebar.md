@@ -35,6 +35,7 @@
 [Site selector](MVC-Site-selector-widget)  
 [Embed code](Embed-code-widget)  
 [Tags](MVC-Tags-widget)
+[Categories](MVC-Categories-Widget)
 
 **Customize Stock Widgets**  
 [Change widget templates](Change-MVC-widget-templates)  
