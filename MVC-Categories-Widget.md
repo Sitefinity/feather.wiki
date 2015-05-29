@@ -2,6 +2,8 @@ Use the *Categories* widget to display categories on your page. The categories a
 
 For more information about when and how to use categories, see [Use categories](http://docs.sitefinity.com/use-categories).
 
+## Configure the Categories widget
+
 After you have dragged the _Categories_ widget on your page you must configure it.
 
 To do this, click _Edit_ button in the upper-right corner of the widget. In the categories window that appears, configure the following:
@@ -34,25 +36,25 @@ By default, the categories are sorted by Title (A-Z). You can select a different
 * _Template_  
 Select the template you want to use to list categories on the webpage.
 	* *CategoriesList*  
-The widget displays categories in a vertical list.
-        *Note:* This template will not preserve the hierarchy of the categories. They will be shown as a flat list even if some categories are children of other category.  
+The widget displays categories in a vertical list.  
+        **Note:** This template will not preserve the hierarchy of the categories. They will be shown as a flat list even if some categories are children of a category.  
         If you want to show the categories as a tree, please read the article [Add view with categories tree in the Categories widget](https://github.com/Sitefinity/feather/wiki/Add-view-with-categories-tree-in-the-Categories-widget)
 
 * _CSS classes_  
 Expand *More options* section to specify CSS class names and apply additional CSS classes to the *categories* widget.
 
-###Display custom classification
+##Display custom classification
 
-To display a custom simple list classification, you can use the _categories_ widget. After you have [created a custom classifications](http://docs.sitefinity.com/create-custom-classifications), perform the following:
+To display a custom hierarchical classification, you can use the _Categories_ widget. After you have [created a custom classifications](http://docs.sitefinity.com/create-custom-classifications), perform the following:
 
-1. Drag the _categories_ widget on your page and click _Edit_ button in the upper-right corner of the widget.
+1. Drag the _Categories_ widget on your page and click _Edit_ button in the upper-right corner of the widget.
 2. Go to *Advanced -> Model*.
 3. In _TaxonomyId_ property set the ID of the classification you want to display.
 4. In _TaxonomyProviderName_ property, enter the provider name of the classification you want to display.
 5. In _FieldName_ property, enter the name of the content type field that contains the classification.
 6. Click _Save_.
 
-###Advanced settings
+##Advanced settings
 
 In *Advanced* settings, you specify individual properties of the widget:
 
@@ -61,7 +63,7 @@ Gets the template you chose in the *Template* dropdown menu.
 
 ###Model settings
 
-Model settings display all properties directly bound to the *categories* widget model. Access these properties by clicking the *Model* button in *Advanced* settings.
+Model settings display all properties directly bound to the *Categories* widget model. Access these properties by clicking the *Model* button in *Advanced* settings.
 
 * *BaseUrl*  
 Gets the URL name of the page which content you want to filter using categories.  
@@ -113,11 +115,13 @@ Adds additional sorting expression for the categories. The default value is **Ti
 Gets the value you selected in the *Which categories to display?* option:
 	* *All*  
     This is the default option.
+        * *TopLevel*
+        * *UnderParticularTaxon*
 	* *Selected*
 	* *UsedByContentType*
 
 * *TaxonomyId*  
-Specifies the taxonomy ID which taxons will be displayed. By default the selected taxonomy is _categories_.
+Specifies the taxonomy ID which taxons will be displayed. By default the selected taxonomy is _Categories_.
 
 * *TaxonomyProviderName*  
 If you have more than one provider added to the selected taxonomy, you can use a provider different than the default one. To do this, specify the name of this taxonomy provider.  
