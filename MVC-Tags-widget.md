@@ -79,8 +79,8 @@ Use this property if you want to show only tags that are assigned to a specific 
 For example, if you want to show only tags that are assigned to news item _News 1_, specify its ID in the _ContentId_ property and in *Only tags used by content type...* option select _News_.
 
 * *ContentProviderName*  
-If you have more than one providers added to the selected content type, you can use a provider different than the default one. To do this, specify the name of this provider.  
-  **NOTE**: If you leave this property value empty, the default user profile provider is used.
+If you have more than one provider added to the selected content type, you can use a provider different than the default one. To do this, specify the name of this provider.  
+  **NOTE**: If you leave this property value empty, the default provider is used.
 
 * *ContentTypeName*  
 Gets the content type you chose in the *Only tags used by content type...* option:
@@ -95,20 +95,20 @@ Gets the content type you chose in the *Only tags used by content type...* optio
 Gets and sets an additional CSS class.
 
 * *DynamicContentTypeName*  
-If you selected dynamic content type in *Only tags used by content type...* option , its content type name will be stored in this property.
+If you selected dynamic content type in *Only tags used by content type...* option , its content type name will be populated in this property.
 
 * *FieldName*  
 Gets the name of the property that contains the taxonomy.
 
 * *SerializedSelectedTaxaIds*  
-In case tags are specifically selected, the IDs of the selected tags are serialized and populated in that field. For example:
+In case tags are specifically selected, the IDs of the selected tags are serialized and populated in this property. For example:
 **["3f47d0b8-2d22-6e58-888c-ff0000bfc4e0"]**
 
 * *ShowEmptyTaxa*  
-Gets whether to show tags that are not assigned to an item.
+Gets whether to show tags that are not assigned to any item.
 
 * *ShowItemCount*  
-Gets whether to show the count of the item to which the tag is assigned.
+Gets whether to show the count of all items to which the tag is assigned.
 
 * *SortExpression*  
 Adds additional sorting expression for the tags. The default value is **Title ASC**. 
@@ -124,5 +124,5 @@ Gets the value you selected in the *Which tags to display?* option:
 Specifies the taxonomy ID which taxons will be displayed. By default the selected taxonomy is _Tags_.
 
 * *TaxonomyProviderName*  
-If you have more than one providers added to the selected taxonomy, you can use a provider different than the default one. To do this, specify the name of this taxonomy provider.  
-  **NOTE**: If you leave this property value empty, the default user profile provider is used.
+If you have more than one provider added to the selected taxonomy, you can use a provider different than the default one. To do this, specify the name of this taxonomy provider.  
+  **NOTE**: If you leave this property value empty, the default provider is used.
