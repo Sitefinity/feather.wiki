@@ -47,7 +47,7 @@ Expand *More options* section to specify CSS file names and apply additional CSS
 
 ###Display custom classification
 
-To display a custom simple list classification, you can use the _Tags_ widget. After you have created a [Create custom classifications](http://docs.sitefinity.com/create-custom-classifications), perform the following:
+To display a custom simple list classification, you can use the _Tags_ widget. After you have [created a custom classifications](http://docs.sitefinity.com/create-custom-classifications), perform the following:
 
 1. Drag the _Tags_ widget on your page and click _Edit_ button in the upper-right corner of the widget.
 2. Go to *Advanced* settings.
