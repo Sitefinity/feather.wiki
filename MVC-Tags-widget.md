@@ -73,7 +73,6 @@ This page can be either the same page on which the Tags widget is, or it can als
 For example, you can display the tags on one page of your website, but if the user clicks a tag, the system opens another page and filters its content.  
 
 **NOTE**: You enter the URL name in the following format _~/<URL name of page>_. For example, if the title of the page is _About us_, the automatically generated URL name is about-us (in case you have not changed it), then in _BaseUrl_ input field you enter _~/about-us_.
-You can find out the URL name of a page in the address bar of the browser, when a page is opened in content editing mode. The URL name is the name after the name of the project (_http://…/project name/page-name/…_) or you can see the URL name in the properties of the page. For more information, see [Edit and delete a page](http://docs.sitefinity.com/edit-and-delete-a-page).
 
 * *ContentId*  
 Use this property if you want to show only tags that are assigned to a specific content item. To do this, specify the content item ID.  
