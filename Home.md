@@ -36,7 +36,8 @@
 <a href="wiki/MVC-language-selector-widget">Language selector</a><br>
 <a href="wiki/MVC-Site-selector-widget">Site selector</a><br>
 <a href="wiki/Embed-code-widget">Embed code</a><br>
-<a href="wiki/MVC-Tags-widget">Tags</a>
+<a href="wiki/MVC-Tags-widget">Tags</a><br>
+<a href="wiki/MVC-Categories-Widget">Categories</a><br>
 
 </p>
 </blockquote>
