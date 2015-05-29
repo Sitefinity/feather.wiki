@@ -21,7 +21,7 @@ To add a new view to the widget, perform the following:
 3. Click on the *Settings* tab  
 4. From the *Template* drop down select the newly added view  
 
-## Implement the new view
+## Implement the view
 
 The model provided to the view contains a *Taxa* collection of objects of type *Telerik.Sitefinity.Frontend.Taxonomies.Mvc.Models.TaxonViewModel*. Such objects contains a *SubTaxa* collection that contains the child taxa.  
 
@@ -30,4 +30,45 @@ Our view recursively renders each level of children.
 
 ```C#
 
+@model Telerik.Sitefinity.Frontend.Taxonomies.Mvc.Models.TaxonomyViewModel
+
+@using Telerik.Sitefinity.Frontend.Taxonomies.Mvc.Models;
+
+<div class="@Model.CssClass dropdown">
+    <ul>
+        @foreach (var taxon in Model.Taxa)
+	    {
+            @RenderTaxaRecursive(taxon);
+	    }
+    </ul>
+</div>
+
+@helper RenderTaxaRecursive(TaxonViewModel taxon)
+{
+    @:<li>
+        if (taxon.SubTaxa.Count > 0)
+	    {
+		     <a data-sf-toggle class="sf-closed"></a>
+	    }
+
+	    <a href="@taxon.Url"><span>@taxon.Title</span></a>
+
+        if (Model.ShowItemCount)
+        {
+            <span>@Html.Raw(string.Format("({0})", taxon.Count))</span>
+        }
+
+        <br />
+    
+        if (taxon.SubTaxa.Count > 0)
+        {
+            @:<ul data-sf-submenu class="sf-submenu sf-closed">
+                foreach (var childTaxon in taxon.SubTaxa)
+                {
+                    @RenderTaxaRecursive(childTaxon);
+                }
+            @:</ul>
+        }
+    @:</li>
+}
 ```
