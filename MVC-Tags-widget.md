@@ -16,7 +16,7 @@ A custom selection of tags is displayed.
 To select one or more tags you want to display, click the *Select* button.
 
 * _Only tags used by content type..._  
-A custom selection of tags is displayed. Only tags assigned to the selected content type will be displayed in the list.
+A custom selection of tags is displayed. Only tags assigned to the selected content type items will be displayed in the list.
 
 * _Show item count_  
 Shows the count of the item to which the tag is assigned.
