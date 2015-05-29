@@ -43,19 +43,18 @@ The system tags in a horizontal list. The more items are tagged with a tag, the 
 The system tags in a vertical list. The more items are tagged with a tag, the larger font the system uses to display this tag.
 
 * _CSS classes_  
-Expand *More options* section to specify CSS file names and apply additional CSS classes to the *Tags* widget.
+Expand *More options* section to specify CSS class names and apply additional CSS classes to the *Tags* widget.
 
 ###Display custom classification
 
 To display a custom simple list classification, you can use the _Tags_ widget. After you have [created a custom classifications](http://docs.sitefinity.com/create-custom-classifications), perform the following:
 
 1. Drag the _Tags_ widget on your page and click _Edit_ button in the upper-right corner of the widget.
-2. Go to *Advanced* settings.
-3. Click the *Model* button.
-4. In _TaxonomyId_ property set the ID of the classification you want to display.
-5. In _TaxonomyProviderName_ property, enter the provider name of the classification you want to display.
-6. In _FieldName_ property, enter the name of the content type field that contains the classification.
-7. Click _Save_.
+2. Go to *Advanced -> Model*.
+3. In _TaxonomyId_ property set the ID of the classification you want to display.
+4. In _TaxonomyProviderName_ property, enter the provider name of the classification you want to display.
+5. In _FieldName_ property, enter the name of the content type field that contains the classification.
+6. Click _Save_.
 
 ###Advanced settings
 
