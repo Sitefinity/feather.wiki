@@ -4,7 +4,7 @@ To configure the _Embed code_ widget, perform the following:
 
 1. After you have dragged the widget on your page, click _Edit_ button in the upper-right corner of the widget.   
   The _Embed code_ window appears.
-2. Paste the tracking code or enter Javascript or CSS code in the textbox.
+2. Paste Google Analytics tracking code or enter Javascript or CSS code in the textbox.
 3. Expand _More options_ section for the following: 
    * _Description_  
    Type free text description for the embed code. This field is added for your convenience only and is displayed only while page is in edit mode.
