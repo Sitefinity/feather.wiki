@@ -72,3 +72,89 @@ Our view recursively renders each level of children.
     @:</li>
 }
 ```
+
+We add buttons marked with the attribute *data-sf-toggle* to expand and collapse the inner categories. Each sublist of categories is marked with the attribute *data-sf-submenu*.  
+
+This attributes will helps us to implement the expanding/collapsing functionality with JavaScript.  
+
+The following JavaScript code could be inserted directly into the view's file.  
+
+```javascript
+
+<script>
+    // Attach click evets to all toggle buttons.
+    var nodes = document.querySelectorAll('a[data-sf-toggle]');
+
+    for (var i = 0; i < nodes.length; i++) {
+        nodes[i].addEventListener("click", function () {
+            var submenu = findSubMenu(this);
+
+            if (!submenu) return false;
+
+            // Change the toggle classes of the buttons and the submenu.
+            toggleElement(submenu);
+            toggleElement(this);
+        });
+    }
+
+    // Searches for submenu on the same level as the given element.
+    function findSubMenu(node) {
+        var sibling = node.nextSibling;
+        while (sibling.nodeType !== 1 || !sibling.hasAttribute("data-sf-submenu")) {
+            sibling = sibling.nextSibling;
+        }
+
+        return sibling || null;
+    }
+
+    // Hides the element if it is visible and vice versa.
+    function toggleElement(node) {
+        if (hasClass(node, "sf-opened")) {
+            replaceClass(node, "sf-opened", "sf-closed");
+        }
+        else if (hasClass(node, "sf-closed")) {
+            replaceClass(node, "sf-closed", "sf-opened");
+        }
+    }
+
+    // Checks if the element has the given class.
+    function hasClass(node, className) {
+        return node.className.match(new RegExp("(?:^|\\s)" + className + "(?!\\S)"));
+    }
+
+    // Replaces the given old class with the new one in the element.
+    function replaceClass(node, oldClass, newClass) {
+        node.className =
+           node.className.replace(new RegExp("(?:^|\\s)"+ oldClass +"(?!\\S)"), (" " + newClass));
+    }
+</script>
+
+```
+
+We are attaching a click event handler to each expand/collapse button and we are adding and removing CSS classes to the buttons and the sublists in order to show/hide them.  
+
+The following CSS code will format the tree and will apply styles to the expand buttons and the sublists of categories. It could be inserted in the view's file too.
+
+```css
+<style>
+    ul.sf-submenu {
+        margin-left: 20px;
+    }
+
+    ul.sf-opened {
+        display: block;
+    }
+    ul.sf-closed {
+        display: none;
+    }
+
+    a.sf-opened:before {
+        content: "-";
+        color: black;
+    }
+    a.sf-closed:before {
+        content: "+";
+        color: black;
+    }
+</style>
+```
