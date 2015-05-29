@@ -35,6 +35,8 @@
 <a href="wiki/MVC-breadcrumb-widget">Breadcrumb</a><br>
 <a href="wiki/MVC-language-selector-widget">Language selector</a><br>
 <a href="wiki/MVC-Site-selector-widget">Site selector</a>
+<a href="wiki/Embed-code-widget">Embed code</a>
+<a href="wiki/MVC-Tags-widget">Tags</a>
 
 </p>
 </blockquote>
