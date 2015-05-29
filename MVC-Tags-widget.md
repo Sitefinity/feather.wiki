@@ -40,7 +40,7 @@ The widget displays tags in a vertical list.
 	* *TagCloud*  
 The system tags in a horizontal list. The more items are tagged with a tag, the larger font the system uses to display this tag.
 	* *CloudList*  
-The system tags in a Vertical list. The more items are tagged with a tag, the larger font the system uses to display this tag.
+The system tags in a vertical list. The more items are tagged with a tag, the larger font the system uses to display this tag.
 
 * _CSS classes_  
 Expand *More options* section to specify CSS file names and apply additional CSS classes to the *Tags* widget.
