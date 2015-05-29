@@ -4,7 +4,7 @@ For more information about when and how to use tags, see [Use tags](http://docs.
 
 ###Configure the Tags widget
 
-After you have dragged the _Tags_ widget on your page you must configure it which tags to display.
+After you have dragged the _Tags_ widget on your page you must configure it.
 
 To do this, click _Edit_ button in the upper-right corner of the widget. In the Tags window that appears, configure the following:
 
