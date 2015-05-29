@@ -124,13 +124,13 @@ Gets whether to show the count of all items to which the category is assigned.
 Adds additional sorting expression for the categories. The default value is **Title ASC**. 
 
 * *TaxaToDisplay*  
-Gets the value you selected in the *Which categories to display?* option:
-	* *All*  
-    This is the default option.
-        * *TopLevel*
-        * *UnderParticularTaxon*
-	* *Selected*
-	* *UsedByContentType*
+Gets the value you selected in the *Which categories to display?* option:  
+    * *All*  
+    This is the default option.  
+    * *TopLevel*  
+    * *UnderParticularTaxon*  
+    * *Selected*  
+    * *UsedByContentType*  
 
 * *TaxonomyId*  
 Specifies the taxonomy ID which taxons will be displayed. By default the selected taxonomy is _Categories_.
