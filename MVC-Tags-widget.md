@@ -19,10 +19,10 @@ To select one or more tags you want to display, click the *Select* button.
 A custom selection of tags is displayed. Only tags assigned to the selected content type items will be displayed in the list.
 
 * _Show item count_  
-Shows the count of the item to which the tag is assigned.
+The count of all items to which the tag is assigned is displayed.
 
 * _Show empty tags_  
-Shows also tags that are not assigned to an item.
+Tags that are not assigned to any item are displayed.
 
 * *Sort tags*  
 By default, the tags are sorted by Title (A-Z). You can select a different sorting criterion:
