@@ -45,12 +45,21 @@ The system tags in a Vertical list. The more items are tagged with a tag, the la
 * _CSS classes_  
 Expand *More options* section to specify CSS file names and apply additional CSS classes to the *Tags* widget.
 
+###Display custom classification
+
+To display a custom simple list classification, you can use the Tags widget. After you have created a [Create custom classifications](http://docs.sitefinity.com/create-custom-classifications), perform the following:
+
+1. Drag the _Tags_ widget on your page and click _Edit_ button in the upper-right corner of the widget.
+2. Go to *Advanced* settings.
+3. Click the *Model* button.
+4. In _TaxonomyId_ property set the ID of the classification you want to display.
+5. In _TaxonomyProviderName_ property, enter the provider name of the classification you want to display.
+6. In _FieldName_ property, enter the name of the content type field that contains the classification.
+7. Click _Save_.
+
 ###Advanced settings
 
 In *Advanced* settings, you specify individual properties of the widget:
-
-* *IsEmpty*  
-Defines whether empty link text will be displayed.
 
 * *TemplateName*  
 Gets the template you chose in the *Template* dropdown menu.
@@ -68,18 +77,30 @@ For example, you can display the tags on one page of your website, but if the us
 You can find out the URL name of a page in the address bar of the browser, when a page is opened in content editing mode. The URL name is the name after the name of the project (_http://…/project name/page-name/…_) or you can see the URL name in the properties of the page. For more information, see [Edit and delete a page](http://docs.sitefinity.com/edit-and-delete-a-page).
 
 * *ContentId*  
+Use this property if you want to show only tags that are assigned to a specific content item. To do this, specify the content item ID.  
+For example, if you want to show only tags that are assigned to news item _News 1_, specify its ID in the _ContentId_ property and in *Only tags used by content type...* option select _News_.
 
 * *ContentProviderName*  
+If you have more than one providers added to the selected content type, you can use a provider different than the default one. To do this, specify the name of this provider.  
+  **NOTE**: If you leave this property value empty, the default user profile provider is used.
 
 * *ContentTypeName*  
-Gets the content type you chose in the *Only tags used by content type...* option.
+Gets the content type you chose in the *Only tags used by content type...* option:
+	* *Telerik.Sitefinity.News.Model.NewsItem*  
+	* *Telerik.Sitefinity.Blogs.Model.BlogPost*  
+	* *Telerik.Sitefinity.Libraries.Model.Image*  
+	* *Telerik.Sitefinity.Libraries.Model.Document*  
+	* *Telerik.Sitefinity.Libraries.Model.Video*  
+	* *Telerik.Sitefinity.Lists.Model.ListItem*  
 
 * *CssClass*  
 Gets and sets an additional CSS class.
 
 * *DynamicContentTypeName*  
+If you selected dynamic content type in *Only tags used by content type...* option , its content type name will be stored in this property.
 
 * *FieldName*  
+Gets the name of the property that contains the taxonomy.
 
 * *SerializedSelectedTaxaIds*  
 In case tags are specifically selected, the IDs of the selected tags are serialized and populated in that field. For example:
@@ -102,5 +123,8 @@ Gets the value you selected in the *Which tags to display?* option:
 	* *UsedByContentType*
 
 * *TaxonomyId*  
+Specifies the taxonomy ID which taxons will be displayed. By default the selected taxonomy is _Tags_.
 
 * *TaxonomyProviderName*  
+If you have more than one providers added to the selected taxonomy, you can use a provider different than the default one. To do this, specify the name of this taxonomy provider.  
+  **NOTE**: If you leave this property value empty, the default user profile provider is used.
