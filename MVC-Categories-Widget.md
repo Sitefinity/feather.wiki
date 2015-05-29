@@ -8,39 +8,49 @@ After you have dragged the _Categories_ widget on your page you must configure i
 
 To do this, click _Edit_ button in the upper-right corner of the widget. In the categories window that appears, configure the following:
 
-* _All categories_  
-All categories will be displayed in the list.
+1. In the *What categories to show?* select one of the following:
+    * _All categories_  
+    All categories will be displayed in the list.
 
-* _Selected categories..._  
-A custom selection of categories is displayed.
-To select one or more categories you want to display, click the *Select* button.
+    * _Top level categories only_  
+    All top level categories will be displayed in the list.  
 
-* _Only categories used by content type..._  
-A custom selection of categories is displayed. Only categories assigned to the selected content type items will be displayed in the list.
+    * _All categories under paritcular category_  
+    All direct children of a specifically selected category will be shown in the list.  
+    To select a category, click the *Select* button.
 
-* _Show item count_  
-The count of all items to which the category is assigned is displayed.
+    * _Selected categories..._  
+    A custom selection of categories is displayed.
+    To select one or more categories you want to display, click the *Select* button.
 
-* _Show empty categories_  
-categories that are not assigned to any item are displayed.
+    * _Only categories used by content type..._  
+    A custom selection of categories is displayed. Only categories assigned to the selected content type items will be displayed in the list.
 
-* *Sort categories*  
-By default, the categories are sorted by Title (A-Z). You can select a different sorting criterion:
-	* *By Title (A-Z)*
-	* *By Title (Z-A)*
-	* *As set manually*  
-    This option is available only when you have selected specific categories using  *Selected categories…* option. If you select *As set manually*, categories are displayed in the selected order. 
-	* *As set in Advanced mode*  
-	To sort the list of categories by property that is not defined in the sort dropdown menu, you must add a new sorting expression in the designer’s *Advanced* mode. For example, to sort categories using the *Description* property of categories, navigate to *Advanced -> Model* and, for *SortExpression*, add *Description ASC*. As a result, in the sort dropdown menu, the *As set in Advanced mode* option is selected by default.
+2. In *Settings* tab you can modify the behaviour of the widget:  
 
-* _Template_  
-Select the template you want to use to list categories on the webpage.
+    * _Show item count_  
+    The count of all items to which the category is assigned is displayed.
+
+    * _Show empty categories_  
+    categories that are not assigned to any item are displayed.
+
+    * *Sort categories*  
+    By default, the categories are sorted by Title (A-Z). You can select a different sorting criterion:  
+        * *By Title (A-Z)*  
+        * *By Title (Z-A)*  
+        * *As set manually*  
+        This option is available only when you have selected specific categories using  *Selected categories…* option. If you select *As set manually*, categories are displayed in the selected order. 
+        * *As set in Advanced mode*  
+        To sort the list of categories by property that is not defined in the sort dropdown menu, you must add a new sorting expression in the designer’s *Advanced* mode. For example, to sort categories using the *Description* property of categories, navigate to *Advanced -> Model* and, for *SortExpression*, add *Description ASC*. As a result, in the sort dropdown menu, the *As set in Advanced mode* option is selected by default.
+
+    * _Template_  
+    Select the template you want to use to list categories on the webpage.
 	* *CategoriesList*  
 The widget displays categories in a vertical list.  
         **Note:** This template will not preserve the hierarchy of the categories. They will be shown as a flat list even if some categories are children of a category.  
         If you want to show the categories as a tree, please read the article [Add view with categories tree in the Categories widget](https://github.com/Sitefinity/feather/wiki/Add-view-with-categories-tree-in-the-Categories-widget)
 
-* _CSS classes_  
+3. _CSS classes_  
 Expand *More options* section to specify CSS class names and apply additional CSS classes to the *categories* widget.
 
 ##Display custom classification
@@ -98,6 +108,8 @@ If you selected dynamic content type in *Only categories used by content type...
 * *FieldName*  
 Gets the name of the property that contains the taxonomy.
 
+* *FlattenHieararchy*  
+The default value is *True*. If set to *False* the model will return the categories as a tree rather than a flat list. To display this hierarchy please read the article [Add view with categories tree in the Categories widget](https://github.com/Sitefinity/feather/wiki/Add-view-with-categories-tree-in-the-Categories-widget).
 * *SerializedSelectedTaxaIds*  
 In case categories are specifically selected, the IDs of the selected categories are serialized and populated in this property. For example:
 **["3f47d0b8-2d22-6e58-888c-ff0000bfc4e0"]**
