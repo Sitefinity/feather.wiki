@@ -48,7 +48,7 @@
 <a href="Change-MVC-widget-templates">Change widget templates</a><br>
 <a href="Add-related-data-to-News-widget">Add related data to News widget</a><br>
 <a href="Adding-predefined-styles-to-widget">Add predefined styles to widget</a><br>
-<a href="Asociate-comments-and-reviews-widgets-with-an-item">Asociate comments and reviews widgets with an item</a>  
+<a href="Asociate-comments-and-reviews-widgets-with-an-item">Asociate comments and reviews widgets with an item</a><br>
 <a href="Add-view-with-categories-tree-in-the-Categories-widget">Add view with categories tree in the Categories widget</a>  </p>
 </blockquote>
 </td>
