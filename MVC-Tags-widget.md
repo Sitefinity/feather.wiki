@@ -6,7 +6,7 @@ For more information about when and how to use tags, see [Use tags](http://docs.
 
 After you have dragged the _Tags_ widget on your page you must configure it.
 
-To do this, click _Edit_ button in the upper-right corner of the widget. In the Tags window that appears, configure the following:
+To do this, click _Edit_ button in the upper-right corner of the widget. In the _Tags_ window that appears, configure the following:
 
 * _All tags_  
 All tags will be displayed in the list.
