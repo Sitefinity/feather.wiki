@@ -6,7 +6,7 @@ For more information about when and how to use categories, see [Use categories](
 
 After you have dragged the _Categories_ widget on your page you must configure it.
 
-To do this, click _Edit_ button in the upper-right corner of the widget. In the categories window that appears, configure the following:
+To do this, click _Edit_ button in the upper-right corner of the widget. In the _Categories_ window that appears, configure the following:
 
 1. In the *What categories to show?* select one of the following:
     * _All categories_  
