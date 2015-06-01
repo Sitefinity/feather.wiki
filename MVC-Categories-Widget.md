@@ -45,7 +45,7 @@ To do this, click _Edit_ button in the upper-right corner of the widget. In the 
 
     * _Template_  
     Select the template you want to use to list categories on the webpage.
-	* *CategoriesList*  
+	- *CategoriesList*  
 The widget displays categories in a vertical list.  
         **Note:** This template will not preserve the hierarchy of the categories. They will be shown as a flat list even if some categories are children of a category.  
         If you want to show the categories as a tree, please read the article [Add view with categories tree in the Categories widget](https://github.com/Sitefinity/feather/wiki/Add-view-with-categories-tree-in-the-Categories-widget)
