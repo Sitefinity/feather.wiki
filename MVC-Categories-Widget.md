@@ -110,7 +110,7 @@ If you selected dynamic content type in *Only categories used by content type...
 Gets the name of the property that contains the taxonomy.
 
 * *FlattenHieararchy*  
-The default value is *True*. If set to *False* the model will return the categories as a tree rather than a flat list. To display this hierarchy please read the article [Add view with categories tree in the Categories widget](https://github.com/Sitefinity/feather/wiki/Add-view-with-categories-tree-in-the-Categories-widget).
+The default value is *True*. If set to *False* the model will return the categories as a tree rather than a flat list. To display this hierarchy, see [Add view with categories tree in the Categories widget](https://github.com/Sitefinity/feather/wiki/Add-view-with-categories-tree-in-the-Categories-widget).
 * *SerializedSelectedTaxaIds*  
 In case categories are specifically selected, the IDs of the selected categories are serialized and populated in this property. For example:
 **["3f47d0b8-2d22-6e58-888c-ff0000bfc4e0"]**
