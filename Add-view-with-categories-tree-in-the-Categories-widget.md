@@ -13,7 +13,7 @@ To enable hiearachy mode of the *Categories* widget, perform the following:
 2. After the widget designer is shown, click *Advanced* button  
 3. In the field **FlattenHierarchy** enter **False**  
 
-**Note:** After setting this option to *False*, the widget will start performing additional call to the database for each taxon in order to retrieve his children. This may decrease the performance of the widget for a very large taxonomy.
+**Note:** After setting this option to *False*, the widget will start performing additional call to the database for each taxon in order to retrieve its children. This may decrease the performance of the widget for a very large taxonomy.
 
 ## Add the new view
 To add a new view to the widget, perform the following:  
