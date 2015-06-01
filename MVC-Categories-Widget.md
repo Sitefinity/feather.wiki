@@ -32,7 +32,7 @@ To do this, click _Edit_ button in the upper-right corner of the widget. In the 
     The count of all items to which the category is assigned is displayed.
 
     * _Show empty categories_  
-    categories that are not assigned to any item are displayed.
+    Categories that are not assigned to any item are displayed.
 
     * *Sort categories*  
     By default, the categories are sorted by Title (A-Z). You can select a different sorting criterion:  
