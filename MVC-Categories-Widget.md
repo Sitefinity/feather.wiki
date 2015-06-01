@@ -16,7 +16,7 @@ To do this, click _Edit_ button in the upper-right corner of the widget. In the 
     All top level categories will be displayed in the list.  
 
     * _All categories under paritcular category_  
-    All direct children of a specifically selected category will be shown in the list.  
+    All direct children of a specifically selected category will be displayed in the list.  
     To select a category, click the *Select* button.
 
     * _Selected categories..._  
