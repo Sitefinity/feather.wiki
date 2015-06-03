@@ -101,13 +101,13 @@ Expand *More options* section to apply additional CSS classes to the *Image gall
 In *Advanced* settings, you specify individual properties of the widget:
 
 * *DetailsPageId*  
-Gets the ID of the page you selected in the *Selected existing page...* option in the *Single item settings* tab page.
+Gets the ID of the page you have selected in the *Selected existing page...* option in the *Single item settings* tab.
 
 * *DetailTemplateName*  
-Gets the template you selected in the *Detail template* dropdown in the *Single item settings* tab page.
+Gets the template you have selected in the *Detail template* dropdown in the *Single item settings* tab.
 
 * *ListTemplateName*  
-Gets the template you chose in the *List template* dropdown in the *List settings* tab page.
+Gets the template you have chosen in the *List template* dropdown in the *List settings* tab.
 
 * *OpenInSamePage*  
 Defines whether when you click on an image thumbnail to open the detail view in a new window. The default value is *False*. 
@@ -120,7 +120,7 @@ Model settings display all properties directly bound to the *Image Gallery* widg
 Gets and sets an additional CSS class to the image detail view.
 
 * *DisplayMode*  
-Gets the value you selected in the *Simple List settings* tab page:
+Gets the value you have selected in the *List settings* tab:
 	* *Paging*  
     This is the default option.
 	* *Limit*
@@ -140,7 +140,7 @@ Defines the number of images per page when paging is enabled. The default value 
 Gets and sets an additional CSS class to the list view.
 
 * *ParentFilterMode*  
-Gets the option that you chose for libraries in the *Content* tab page. The possible values you can choose from are:
+Gets the option that you have chosen for libraries in the *Content* tab. The possible values are:
 
  * *All*  
     This is the default option.
@@ -152,7 +152,7 @@ If you have more than one providers added, you can use an image provider differe
   **NOTE**: If you leave this property value empty, the default image provider is used.
 
 * *SelectionMode*  
-Gets the option that you chose for images under *Narrow selection by...* in the *Content* tab page. The possible values you can choose from are:
+Gets the option that you have chosen for images under *Narrow selection by...* in the *Content* tab. The possible values are:
 
 	* *AllItems*  
     This is the default option.
