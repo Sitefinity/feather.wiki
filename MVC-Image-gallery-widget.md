@@ -16,22 +16,22 @@ For more information, see [Multisite: Manage multiple sites](http://docs.sitefin
 
 1. Select one of the following:
 
-   * _From all libraries_  
-   All images that are uploaded and published will be displayed in the gallery.
+* _From all libraries_  
+All images that are uploaded and published will be displayed in the gallery.
 
-   * _From selected libraries only..._  
-   A custom selection of libraries is displayed.
-   To select one or more libraries from which you want to display images, click the *Select* button.
+* _From selected libraries only..._  
+A custom selection of libraries is displayed.
+To select one or more libraries from which you want to display images, click the *Select* button.
 
-   * _From currently opened library_  
-   All published images from the currently opened library will be displayed in the gallery.
+* _From currently opened library_  
+All published images from the currently opened library will be displayed in the gallery.
 
 2. Under _Narrow the selection_ you can further specify which images to display by choosing one of the following:
 
-   * *All published images*  
-   This is selected by default and displays all images selected in the previous step.
+* *All published images*  
+This is selected by default and displays all images selected in the previous step.
 
-   * _Selection of images..._  
+* _Selection of images..._  
    You can narrow the displayed images, using categories, tags, and dates. Select one or more of the following:
     * _Categories..._  
    Select categories from which to display images.
@@ -70,9 +70,9 @@ By default, last published images are listed on top. You can select a different 
 * _List template_  
 Select the template you want to use to list images on the webpage.
 Select one of the following:
- * _ThumbnailStrip_  
+ * _ThumbnailStrip_    
 The Image gallery displays a horizontal strip of image thumbnails. When you click an image from the strip, a preview of the image is displayed above the thumbnail strip.
- * _ImageGallery_
+ * _ImageGallery_   
 The images are displayed as thumbnails. When clicked, the image is displayed together with image title, the user that has uploaded the image, the date of upload.
  * _OverlayGallery_  
 The images are displayed as thumbnails. When clicked, the image is displayed as an overlay of the page together with its title.
