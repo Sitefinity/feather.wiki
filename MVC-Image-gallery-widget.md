@@ -117,7 +117,7 @@ Defines whether when you click on a image thumbnail to open the detail view in a
 Model settings display all properties directly bound to the *Image Gallery* widget model. Access these properties by clicking the *Model* button in *Advanced* settings.
 
 * *DetailCssClass*  
-Gets and sets an additional CSS class to the detail view of an image.
+Gets and sets an additional CSS class to the image detail view.
 
 * *DisplayMode*  
 Gets the value you selected in the *Simple List settings* tab page:
