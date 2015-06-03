@@ -62,7 +62,7 @@ Provides option for configuring size of image thumbnails. This size applies to t
 * _List template_  
 Select the template you want to use to list images on the webpage. Choose one of the following options:
  * _ThumbnailStrip_    
-The Image gallery displays a horizontal strip of image thumbnails. When you click an image from the strip, a preview of the image is displayed above the thumbnail strip.
+The _Image gallery_ displays a horizontal strip of image thumbnails. When you click an image from the strip, a preview of the image is displayed above the thumbnail strip.
  * _ImageGallery_   
 The images are displayed as thumbnails. When clicked, the image is displayed together with image title, the user that has uploaded the image, the date of upload.
  * _OverlayGallery_  
