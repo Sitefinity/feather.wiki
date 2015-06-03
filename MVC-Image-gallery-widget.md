@@ -54,7 +54,7 @@ By default, last published images are listed on top. You can select a different 
 	* *By Title (A-Z)*
 	* *By Title (Z-A)*
 	* *As set in Advanced mode*  
-	To sort the list of images by property that is not defined in the sort dropdown menu, you must add a new sorting expression in the designer’s *Advanced* mode. For example, to sort images using the *Extension* property of image, navigate to *Advanced -> Model* and, for *SortExpression*, add *Extension ASC*. As a result, in the sort dropdown menu, the *As set in Advanced mode* option is selected by default.
+	To sort the list of images by property that is not defined in the sort dropdown, you must add a new sorting expression in the designer’s *Advanced* mode. For example, to sort images using the *Extension* property of image, navigate to *Advanced -> Model* and, for *SortExpression*, add *Extension ASC*. As a result, in the sort dropdown, the *As set in Advanced mode* option is selected by default.
 
 * *Thumbnail size*  
 Provides option for configuring size of image thumbnails. This size applies to the thumbnails of the images when widget is in List mode.
