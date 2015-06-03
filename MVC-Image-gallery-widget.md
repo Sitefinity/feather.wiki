@@ -28,7 +28,7 @@ This is selected by default and displays all images selected in the previous ste
 * _Selection of images..._  
    You can narrow the displayed images, using categories, tags, and dates. Select one or more of the following:
     * _Categories..._  
-   Click the Select button to select the categories from which you want to display images.
+   Click Select button to select the categories from which you want to display images.
     * _Tags..._  
    Click Select button to select the tags, so that images tagged with those particular tags will be displayed. 
     * _Date..._  
