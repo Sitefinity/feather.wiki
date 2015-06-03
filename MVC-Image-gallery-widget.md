@@ -117,7 +117,7 @@ Defines whether when you click on an image thumbnail to open the detail view in 
 Model settings display all properties directly bound to the *Image Gallery* widget model. Access these properties by clicking the *Model* button in *Advanced* settings.
 
 * *DetailCssClass*  
-Gets and sets an additional CSS class to the image detail view.
+Gets and sets additional CSS classes to the image detail view.
 
 * *DisplayMode*  
 Gets the value you have selected in the *List settings* tab:
@@ -137,7 +137,7 @@ Filters images based on an additional filter expression.
 Defines the number of images per page when paging is enabled. The default value is **20**.
 
 * *ListCssClass*  
-Gets and sets an additional CSS class to the list view.
+Gets and sets additional CSS classes to the list view.
 
 * *ParentFilterMode*  
 Gets the option that you have chosen for libraries in the *Content* tab. The possible values are:
