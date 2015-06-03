@@ -80,7 +80,7 @@ Single item settings define how individual images are displayed. Choose one of t
 * *Open single item in...*  
 Select one of the following options:
  * *Auto-generated page*  
-When you click a image, it is displayed in an automatically generated page with the same layout as the list page.
+When you click an image, it is displayed in an automatically generated page with the same layout as the list page.
 
  * *Selected existing page...*  
 Select a page from the list of existing pages that has the desired layout. When you click on the image, it is displayed in this specific page.
@@ -110,7 +110,7 @@ Gets the template you selected in the *Detail template* dropdown in the *Single 
 Gets the template you chose in the *List template* dropdown in the *List settings* tab page.
 
 * *OpenInSamePage*  
-Defines whether when you click on a image thumbnail to open the detail view in a new window. The default value is *False*. 
+Defines whether when you click on an image thumbnail to open the detail view in a new window. The default value is *False*. 
 
 ###Model settings
 
@@ -148,7 +148,7 @@ Gets the option that you chose for libraries in the *Content* tab page. The poss
  * *CurrentlyOpen*
 
 * *ProviderName*  
-If you have more than one providers added, you can use a image provider different than the default one. To do this, specify the name of this provider.  
+If you have more than one providers added, you can use an image provider different than the default one. To do this, specify the name of this provider.  
   **NOTE**: If you leave this property value empty, the default image provider is used.
 
 * *SelectionMode*  
