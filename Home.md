@@ -27,6 +27,7 @@
 <a href="wiki/Registration-Widget">Registration</a><br>
 <a href="wiki/Image-widget">Image</a><br>
 <a href="wiki/Document-link">Document link</a><br>
+<a href="wiki/MVC-Image-gallery-widget">Image gallery</a><br>
 <a href="wiki/Documents-list-widget">Documents list</a><br>
 <a href="wiki/Video-gallery-widget">Video Gallery</a><br>
 <a href="wiki/Users-list-widget">Users list</a><br>
