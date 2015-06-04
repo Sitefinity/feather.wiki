@@ -10,10 +10,16 @@ You must check how the [*Categories* widget](https://github.com/Sitefinity/feath
 To enable hiearachy mode of the *Categories* widget, perform the following:  
 
 1. Click *Edit* in the upper right corner of the widget  
-2. After the widget designer is shown, click *Advanced* button  
-3. In the field **FlattenHierarchy** enter **False**  
+2. In *Which categories to display?* select one of the following options:
+    * Top level categories only
+    * All categories under particular category...
+    * Only categories used by content type...  
+3. Click on the *Advanced* button 
+4. In the field **FlattenHierarchy** enter **False**  
 
-**Note:** After setting this option to *False*, the widget will start performing additional call to the database for each taxon in order to retrieve its children. This may decrease the performance of the widget for a very large taxonomy.
+    **Note:** After setting this option to *False*, the widget will start performing additional call to the database for each taxon in order to retrieve its children. This may decrease the performance of the widget for a very large taxonomy.  
+
+5. Click on the *Save* button
 
 ## Add the new view
 To add a new view to the widget, perform the following:  
