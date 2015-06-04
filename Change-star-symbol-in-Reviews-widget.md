@@ -1,4 +1,4 @@
-Following Feather convention for providing better control over the page markup, [Reviews widget](https://github.com/Sitefinity/feather-docs/wiki/Reviews-widget) allows you to change sybmol used for rating by simply editing the markup of the widget. To achieve this follow the walkthrough:
+Following Feather convention for providing better control over the page markup, [Reviews widget](wiki/Reviews-widget) allows you to change sybmol used for rating by simply editing the markup of the widget. To achieve this follow the walkthrough:
 
 1. Find template that you are using for reviews widget:
     * In case you are using resource package they are located in *SitefinityWebApp/ResourcePackages/[__Package Name__]/MVC/Views/Reviews/* .
