@@ -134,6 +134,8 @@ Now you can implement the view that shows the message from the model, populated 
 ```
 The **Raw** helper method is introduced in MVC 3 and it helps to output any HTML without encoding it.
 
+Please note that the razor syntax highlighting and intellisense in Visual Studio do not work in the external project. See [Issue #1804](https://github.com/Sitefinity/feather/issues/1804#issuecomment-104561981)
+
 ## Add the widget in Sitefinity
 
 1.	Build the project that contains the new widget.

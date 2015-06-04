@@ -32,12 +32,17 @@
 [JavaScript](JavaScript-widget)  
 [Breadcrumb](MVC-breadcrumb-widget)  
 [Language selector](MVC-language-selector-widget)   
-[Site selector](MVC-Site-selector-widget)
+[Site selector](MVC-Site-selector-widget)  
+[Embed code](Embed-code-widget)  
+[Tags](MVC-Tags-widget)  
+[Categories](MVC-Categories-Widget)
 
 **Customize Stock Widgets**  
 [Change widget templates](Change-MVC-widget-templates)  
 [Add related data to News widget](Add-related-data-to-News-widget)  
 [Add predefined styles to widget](Adding-predefined-styles-to-widget)  
+[Asociate comments and reviews widgets with an item](Asociate-comments-and-reviews-widgets-with-an-item)  
+[Add view with categories tree in the Categories widget](Add-view-with-categories-tree-in-the-Categories-widget)  
 
 **Dynamic Widget**  
 [Dynamic Content](Dynamic-Content-Widget)  

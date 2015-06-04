@@ -34,7 +34,10 @@
 <a href="wiki/JavaScript-widget">JavaScript</a><br>
 <a href="wiki/MVC-breadcrumb-widget">Breadcrumb</a><br>
 <a href="wiki/MVC-language-selector-widget">Language selector</a><br>
-<a href="wiki/MVC-Site-selector-widget">Site selector</a>
+<a href="wiki/MVC-Site-selector-widget">Site selector</a><br>
+<a href="wiki/Embed-code-widget">Embed code</a><br>
+<a href="wiki/MVC-Tags-widget">Tags</a><br>
+<a href="wiki/MVC-Categories-Widget">Categories</a><br>
 
 </p>
 </blockquote>
@@ -45,7 +48,9 @@
 <blockquote>
 <a href="Change-MVC-widget-templates">Change widget templates</a><br>
 <a href="Add-related-data-to-News-widget">Add related data to News widget</a><br>
-<a href="Adding-predefined-styles-to-widget">Add predefined styles to widget</a>  </p>
+<a href="Adding-predefined-styles-to-widget">Add predefined styles to widget</a><br>
+<a href="Asociate-comments-and-reviews-widgets-with-an-item">Asociate comments and reviews widgets with an item</a><br>
+<a href="Add-view-with-categories-tree-in-the-Categories-widget">Add view with categories tree in the Categories widget</a>  </p>
 </blockquote>
 </td>
 </tr>
