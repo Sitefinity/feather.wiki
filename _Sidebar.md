@@ -42,6 +42,7 @@
 [Add related data to News widget](Add-related-data-to-News-widget)  
 [Add predefined styles to widget](Adding-predefined-styles-to-widget)  
 [Asociate comments and reviews widgets with an item](Asociate-comments-and-reviews-widgets-with-an-item)  
+[Change star symbol in Reviews widget](Change-star-symbol-in-Reviews-widget)  
 [Add view with categories tree in the Categories widget](Add-view-with-categories-tree-in-the-Categories-widget)  
 
 **Dynamic Widget**  
