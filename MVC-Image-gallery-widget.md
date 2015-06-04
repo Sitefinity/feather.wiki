@@ -88,7 +88,7 @@ Select a page from the list of existing pages that has the desired layout. When 
     **NOTE**: The page on which you want the image displayed, must have an _Image gallery_ widget added.
 
 * *Image size*  
-Provides option for configuring size of images. In the dropdown box, all predefined image sizes appear.
+Provides option for configuring size of the image. In the dropdown box, all predefined image sizes appear.
 
 * *Detail template*  
 Select the template you want to use to display image's details on the webpage.
@@ -148,7 +148,7 @@ Gets the option that you have chosen for libraries in the *Content* tab. The pos
  * *CurrentlyOpen*
 
 * *ProviderName*  
-If you have more than one providers added, you can use an image provider different than the default one. To do this, specify the name of this provider.  
+If you have more than one provider added, you can use an image provider different than the default one. To do this, specify the name of this provider.  
   **NOTE**: If you leave this property value empty, the default image provider is used.
 
 * *SelectionMode*  
@@ -173,7 +173,7 @@ In case image libraries are specifically selected, the IDs of the selected libra
 Contains serialized settings for size of the thumbnails. Specified size is used in the frontend of the *Image Gallery* widget when displayed in List mode.
 
 * *SerializedImageSizeModel*  
-Contains serialized settings for size of the images. Specified size is used in the frontend of the *Image Gallery* widget when displayed in Details mode.
+Contains serialized settings for size of the image. Specified size is used in the frontend of the *Image Gallery* widget when displayed in Details mode.
 
 * *SortExpression*  
 Adds additional sorting expression for the images. The default value is **PublicationDate DESC**. 
