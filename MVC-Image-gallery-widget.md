@@ -36,7 +36,7 @@ This is selected by default and displays all images selected in the previous ste
 
 ###List settings
 
-List settings define how imageс are listed by the *Image gallery* widget. Choose one of the following options:
+List settings define how images are listed by the *Image gallery* widget. Choose one of the following options:
 
 * *Use paging*  
 The system divides the image thumbnails into pages. In the input field you specify how many image thumbnails per page you want to display.
