@@ -26,10 +26,10 @@ angular.module('designer').requires.push('sfSelectors');
 3. In your **DesignerView._YourView_.cshtml** place the following tag somewhere in the html:
 
     ```html
-<sf-list-selector sf-dynamic-items-selector sf-item-type="itemType" sf-selected-item="selectedItem" sf-selected-item-id="selectedId" sf-provider="provider"/>
+<sf-list-selector sf-dynamic-items-selector sf-item-type="itemType" sf-master="true" sf-selected-item="selectedItem" sf-selected-item-id="selectedId" sf-provider="provider" sf-master="true" />
     ```
 
-You can use the attributes **sf-selected-item** and **sf-selected-item-id** to access the selected value. If multiple selection of items is enabled, you must use  **sf-selected-items** and **sf-selected-ids**. For more information on multiple selection of items, see [Using a multiple items selector](https://github.com/Sitefinity/feather/wiki/Use-a-multiple-content-item-selector).
+**sf-master** attribute indicates what kind of items will be displayed. Only "master" items will be loaded when it is set to "true". In this case the deleted items (which are stored in recycle bin) will be omitted. Set this attribute to "false" ("false" is the default value in case you don't add this attribute to the selector)  In case you want to display the deleted items as well. You can use the attributes **sf-selected-item** and **sf-selected-item-id** to access the selected value. If multiple selection of items is enabled, you must use  **sf-selected-items** and **sf-selected-ids**. For more information on multiple selection of items, see [Using a multiple items selector](https://github.com/Sitefinity/feather/wiki/Use-a-multiple-content-item-selector).
 
 Use the **sf-provider** attribute to select with which provider you want to work. The attribute value must be a property in your scope that contains the name of the provider.
 
@@ -58,5 +58,5 @@ string itemType = "Telerik.Sitefinity.DynamicTypes.Model.MyCustomModule.Customty
 By default every dynamic content type has a required short text field named **Title** that is utilized for identification in the user interface. You can change the identifier field in the administration page for the content type. To reflect the change, in the selector you have to use the attribute **sf-identifier-field** as shown in the line below.
 
 ```html
-<sf-list-selector sf-dynamic-items-selector sf-identifier-field="Title" sf-item-type="itemType" sf-selected-item-id="selectedId"/>
+<sf-list-selector sf-dynamic-items-selector sf-master="true" sf-identifier-field="Title" sf-item-type="itemType" sf-selected-item-id="selectedId" />
 ```
