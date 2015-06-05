@@ -182,3 +182,6 @@ Contains serialized settigns for size of the videos. Specified size is used in t
 
 * *SortExpression*  
 Adds additional sorting expression for the videos. The default value is **PublicationDate DESC**. 
+
+* *UrlKeyPrefix*  
+Gets or sets the URL key prefix. Used when building or evaluating URLs for paging and filtering.
