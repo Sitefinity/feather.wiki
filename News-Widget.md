@@ -140,3 +140,6 @@ In case news items are items you specifically selected, the IDs of the selected 
 
 * *SortExpression*  
 Adds additional sorting expression for the news items. The default value is **PublicationDate DESC**. 
+
+* *UrlKeyPrefix*  
+Gets or sets the URL key prefix. Used when building or evaluating URLs for paging and filtering.
