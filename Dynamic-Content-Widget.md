@@ -166,6 +166,8 @@ In case you specifically selected dynamic content items based on their parent, t
 * *SortExpression*  
 Adds an additional sorting expression for the dynamic content items. The default value is **PublicationDate DESC**.
 
+* *UrlKeyPrefix*  
+Gets or sets the URL key prefix. Used when building or evaluating URLs for paging and filtering.
 ----------
 
 
