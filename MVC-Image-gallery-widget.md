@@ -177,3 +177,6 @@ Contains serialized settings for size of the image. Specified size is used in th
 
 * *SortExpression*  
 Adds additional sorting expression for the images. The default value is **PublicationDate DESC**. 
+
+* *UrlKeyPrefix*  
+Gets or sets the URL key prefix. Used when building or evaluating URLs for paging and filtering.
