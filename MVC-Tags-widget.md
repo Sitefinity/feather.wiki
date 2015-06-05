@@ -126,3 +126,6 @@ Specifies the taxonomy ID which taxons will be displayed. By default the selecte
 * *TaxonomyProviderName*  
 If you have more than one provider added to the selected taxonomy, you can use a provider different than the default one. To do this, specify the name of this taxonomy provider.  
   **NOTE**: If you leave this property value empty, the default provider is used.
+
+* *UrlKeyPrefix*  
+Gets or sets the URL key prefix. Used when building and evaluating URLs together with ContentView controls.
