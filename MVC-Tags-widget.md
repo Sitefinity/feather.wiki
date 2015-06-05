@@ -129,3 +129,10 @@ If you have more than one provider added to the selected taxonomy, you can use a
 
 * *UrlKeyPrefix*  
 Gets or sets the URL key prefix. Used when building and evaluating URLs together with ContentView controls.
+
+* *UrlEvaluationMode*  
+Use this property to specify the url evaluation mode filter - URL segments or query string. Supported options:
+  * *UrlPath* - This is the default option. The url has the following structure:
+http://[sitefinity]/page/-in-tags/tags/site1-tag1
+  * *QueryString* - Generates the url in the following format:
+http://[sitefinity]/page?taxonomy=tags&propertyName=tags&taxon=site1-tag1
