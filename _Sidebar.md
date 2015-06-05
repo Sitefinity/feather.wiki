@@ -11,6 +11,7 @@
 [Use Link selector in Content Block](Use-Link-selector-in-Content-block-widget)  
 [Image](Image-widget)    
 [Document link](Document-link)  
+[Image gallery](MVC-Image-gallery-widget)    
 [Documents list](Documents-list-widget)  
 [Video gallery](Video-gallery-widget)   
 [Users list](Users-list-widget)   
