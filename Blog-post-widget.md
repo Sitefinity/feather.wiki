@@ -161,3 +161,6 @@ In case blogs are specifically selected, the IDs of the selected blogs are seria
 
 * *SortExpression*  
 Adds additional sorting expression for the blog posts. The default value is **PublicationDate DESC**. 
+
+* *UrlKeyPrefix*  
+Gets or sets the URL key prefix. Used when building or evaluating URLs for paging and filtering.
