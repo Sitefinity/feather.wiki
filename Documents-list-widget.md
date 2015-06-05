@@ -166,3 +166,6 @@ In case documents libraries are specifically selected, the IDs of the selected l
 
 * *SortExpression*  
 Adds additional sorting expression for the documents. The default value is **PublicationDate DESC**. 
+
+* *UrlKeyPrefix*  
+Gets or sets the URL key prefix. Used when building or evaluating URLs for paging and filtering.
