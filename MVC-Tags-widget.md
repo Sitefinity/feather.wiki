@@ -137,5 +137,5 @@ http://[sitefinity]/page/-in-tags/tags/site1-tag1
   * *QueryString* - Generates the url in the following format:
 http://[sitefinity]/page?taxonomy=tags&propertyName=tags&taxon=site1-tag1
 
-* *TaxaCountLimit *  
+* *TaxaCountLimit*  
 Use this property to specify the maximum number of taxa to be displayed.
