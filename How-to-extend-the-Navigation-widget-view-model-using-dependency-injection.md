@@ -1,6 +1,6 @@
 ###Prerequisites
 
-- Ninject - To bind a new implementation for the navigation model you will need Ninject installed on your web application project. You can install it using the Package Manager console by typing:
+- Ninject - To bind a new implementation for the navigation model you will need Ninject installed on your web application project. Check if you have a reference to Ninject. Otherwise you can install it using the Package Manager console by typing:
 ```
    Install-Package Ninject
 ```
@@ -87,7 +87,7 @@ It should override the _InstantiateNodeViewModel_ method and its overloads:
 ###Modify the view to use the new view model
 
 Lets use _NavigationView.Tabs_ as a starting point. Now wherever the nodes are being enumerated make sure to specify the new view model class and print the node's _Description_:
-```razor
+```html
 	@foreach(CustomNodeViewModel node in nodes)
     {
         <li class="@GetClass(node)">
@@ -98,7 +98,7 @@ Lets use _NavigationView.Tabs_ as a starting point. Now wherever the nodes are b
 
 ###Rebinding the model to the new implementation
 
-Now the only thing that is left is to replace the original implementation of the Navigation widget model with the new one. This can be done on _Bootstrapper.Initialized_ event.
+Now the only thing that is left is to replace the original implementation of the Navigation widget model with the new one. This can be done on _Bootstrapper.Initialized_ event. Place this code in your _Global.asax_ file:
 ```csharp
     protected void Application_Start(object sender, EventArgs e)
     {
