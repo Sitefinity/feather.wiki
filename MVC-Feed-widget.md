@@ -17,7 +17,7 @@ After you have dragged the *Feed* widget on your page you must configure it to d
         The system displays a clickable link on the page that leads to the RSS feed.   
        * *Link in the browser address-bar only*   
         The system does not display a clickable link on the page, but the browser automatically detects the RSS feed published by the page, and displays it in the address bars of Mozilla Firefox, Safari, and Google Chrome or in the toolbar of Internet Explorer.
-4. In *Text to display* input field, enter the text which is displayed as title of the feed.
+4. In *Text to display* input field, enter the text which is displayed as title of the feed.  
     By default the title of the feed is displayed, or if the feed was created when creating a blog, the name of the blog is displayed.
 5. You can choose to open the feed in a new window, by selecting *Open this link in a new window* checkbox
 6. In *Tooltip* input field, you can add a tooltip text for the feed that is displayed when you hover over the RSS link
