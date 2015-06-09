@@ -45,7 +45,7 @@
 [Asociate comments and reviews widgets with an item](Asociate-comments-and-reviews-widgets-with-an-item)  
 [Change star symbol in Reviews widget](Change-star-symbol-in-Reviews-widget)  
 [Add view with categories tree in the Categories widget](Add-view-with-categories-tree-in-the-Categories-widget)  
-[How to extend the Navigation widget view model using dependency injection?](How-to-extend-the-Navigation-widget-view-model-using-dependency-injection%3F)
+[How to extend the Navigation widget view model using dependency injection](How-to-extend-the-Navigation-widget-view-model-using-dependency-injection)
 
 **Dynamic Widget**  
 [Dynamic Content](Dynamic-Content-Widget)  
