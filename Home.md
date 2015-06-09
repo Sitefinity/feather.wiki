@@ -52,7 +52,8 @@
 <a href="Adding-predefined-styles-to-widget">Add predefined styles to widget</a><br>
 <a href="Asociate-comments-and-reviews-widgets-with-an-item">Asociate comments and reviews widgets with an item</a><br>
 <a href="Change-star-symbol-in-Reviews-widget">Change star symbol in Reviews widget</a><br>
-<a href="Add-view-with-categories-tree-in-the-Categories-widget">Add view with categories tree in the Categories widget</a>  </p>
+<a href="Add-view-with-categories-tree-in-the-Categories-widget">Add view with categories tree in the Categories widget</a><br>
+<a href="How-to-extend-the-Navigation-widget-view-model-using-dependency-injection%3F">How to extend the Navigation widget view model using dependency injection?</a>  </p>
 </blockquote>
 </td>
 </tr>
