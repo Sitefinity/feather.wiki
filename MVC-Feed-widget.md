@@ -9,7 +9,7 @@ After you have dragged the *Feed* widget on your page you must configure it to d
 2. Select the feed to be displayed on the page by clicking *Select* button.
     From the list of feeds that appears, select one feed and click *Done selecting*.
 
-    **NOTE:** The Feed widget can display only one feed, if you want to display more feeds, add more Feed widgets to your page.
+    **NOTE:** The *Feed* widget can display only one feed, if you want to display more feeds, add more *Feed* widgets to your page.
 3. Choose how to display the feed by selecting one of the following in *Insert…* radio button group:    
        * *Links both in the page and in the browser address-bar*  
         The system displays a clickable link on the page that leads to the RSS feed. The browser also automatically detects the RSS feed published by the page, and displays it in the address bars of Mozilla Firefox, Safari, and Google Chrome or in the toolbar of Internet Explorer.   
