@@ -1,4 +1,4 @@
-In this article we will demonstrate how to generate a detail template for the *MVC Dynamic content widget* that renders an *MVC Image gallery* widget inside itself. The gallery widget will display the related images of the dynamic item that is shown in the details view.
+In this article we will demonstrate how to generate a detail template for the *MVC Dynamic content widget* that renders a *MVC Image gallery* widget inside itself. The gallery widget will display the related images of the dynamic item that is shown in the details view.
 
 ##Create a related images field##
 1. Go to Sitefinity's administration panel -> *Administration*-> *Module builder* and create a dynamic type. For more information how to use the *Module builder*, see [Dynamic modules and the Module Builder](http://docs.sitefinity.com/overview-dynamic-modules-and-the-module-builder)  
