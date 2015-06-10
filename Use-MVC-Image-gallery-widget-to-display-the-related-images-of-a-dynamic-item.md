@@ -1,0 +1,1 @@
+In this article we will demonstrate how to generate a detail template for the *MVC Dynamic content widget* that renders an *MVC Image gallery* widget inside itself which display the related images of the dynamic item that is shown in the details view.
