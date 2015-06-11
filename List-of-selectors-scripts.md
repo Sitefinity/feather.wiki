@@ -31,6 +31,11 @@ The following article lists all available scripts according to the selectors str
        * sf-dynamic-items-selector.sf-cshtml
        * sf-dynamic-items-selector.js
 
+* feeds
+       * sf-feed-selector.js
+       * sf-feed-selector.sf-cshtml
+       * sf-feeds-service.js
+
  * identity
        * sf-roles-service.js
        * sf-role-selector.sf-cshtml
