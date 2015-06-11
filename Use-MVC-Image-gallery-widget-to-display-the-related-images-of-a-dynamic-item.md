@@ -64,7 +64,7 @@ Here is an example how to declare the parameter:
 If you set a list template for the *Image gallery* widget that requires redirecting to another page to show the image's details, you will have to specify the *Id* of the page.  
 
 ####Show the image's details on auto-generated page####
-To achieve this scenario you will have to drag and drop another *Image gallery* widget in the page using the Sitefinity's page editor. This is required because the rendered in the details template *Image gallery* is not part of the Sitefinity's MVC lifecycle and it is not aware that it have to render its *Details* action too.
+To achieve this scenario you will have to drag and drop another *Image gallery* widget in the page using the Sitefinity's page editor. This is required because the rendered in the details template *Image gallery* is not part of the Sitefinity's MVC lifecycle and it is not aware that it have to render its *Details* action too. For more information how to configure the *Image gallery*, see [MVC Image gallery widget](https://github.com/Sitefinity/feather/wiki/MVC-Image-gallery-widget).
 
 After you have droped the second *Image gallery* in the page editor, you have to click its *Edit* button and in the field *Which images to display?* you have to filter the images in a such way that no images are displayed. This configuration will guarantee that the second *Image gallery* will display only an image's details when an image is selected from the first *Image gallery*.  
 
