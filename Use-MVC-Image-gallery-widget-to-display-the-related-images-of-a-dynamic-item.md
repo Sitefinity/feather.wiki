@@ -160,7 +160,7 @@ Adds additional sorting expression for the images.
 ####ImageGallerySettingsViewModel####
 Specifically for the *Image gallery* you can use this class that inherits from *ContentListSettingsViewModel* and adds the additional property:
 * *SerializedThumbnailSizeModel*  
-Contains serialized settings for size of the thumbnails. Specified size is used in the frontend of the *Image Gallery* widget when displayed in List mode.
+Contains serialized settings for size of the thumbnails. Specified size is used in the frontend of the *Image Gallery* widget when displayed in List mode. The value of this property should be JSON serialized object of type *Telerik.Sitefinity.Frontend.Media.Mvc.Models.Image.ImageSizeModel*.
 
 **NOTE:** You have to add the namespace of the class in the *Dynamic widget*'s details template:  
 ```
