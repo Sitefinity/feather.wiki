@@ -5,3 +5,5 @@ In this article we will demonstrate how to generate a detail template for the *M
 2. In your dynamic type edit window, click the *Add a field...* button.  
 3. In the *Add a field* dialog enter a name for your field, set it to be of type *Related media* and select *Images* in the field *What kind of media this field will manage?*.  
     For more information how to work with related data, see [Content relations: Related data](http://docs.sitefinity.com/content-relations-related-data)  
+4. Click *Continue*
+5. In the field *Display selected items on the frontend using...* sele
