@@ -63,7 +63,31 @@ Here is an example how to declare the parameter:
 ###Change the related image's details page###
 If you set a list template for the *Image gallery* widget that requires redirecting to another page to show the image's details, you will have to specify the *Id* of the page.  
 
-####Show the image details on the current page####
+####Show the image's details on auto-generated page####
 To achieve this scenario you will have to drag and drop another *Image gallery* widget in the page using the Sitefinity's page editor. This is required because the rendered in the details template *Image gallery* is not part of the Sitefinity's MVC lifecycle and it is not aware that it have to render its *Details* action too.
 
-After you have droped the second *Image gallery* in the page editor, you have to click its *Edit* button and in the field *Which images to display?* you have to filter the images in a such way that not a single image is display.
+After you have droped the second *Image gallery* in the page editor, you have to click its *Edit* button and in the field *Which images to display?* you have to filter the images in a such way that no images are displayed. This configuration will guarantee that the second *Image gallery* will display only an image's details when an image is selected from the first *Image gallery*.  
+
+####Show the image's details on existing page####
+To configure the *Image gallery* to use an existing page, modify the *Html.Action* call to be similar as the one below:
+```
+@*Start images field*@
+@Html.Action("RelatedData",
+    "ImageGallery",
+    new {relatedItem = Model.Item.DataItem,
+    relatedDataViewModel = new RelatedDataViewModel()
+    {
+        RelatedItemType = "Telerik.Sitefinity.DynamicTypes.Model.TestModule.Testtype",
+        RelatedFieldName= "images",
+        RelationTypeToDisplay = "Child"
+    },
+    templateName = "ImageGallery",
+    detailPageId = new Guid("c932d7ac-1b58-68c8-81c1-ff00009bcc4f"),
+    openInSamePage = false})
+@*End images field*@
+```
+The important parameters here are:
+* *detailPageId* - the *Id* of the page you want to display the image's details
+* *openInSamePage* - should be *false*
+
+**NOTE:** The details page should contains configured *Image gallery* widget.
