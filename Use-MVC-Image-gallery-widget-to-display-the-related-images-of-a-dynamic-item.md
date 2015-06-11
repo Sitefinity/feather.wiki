@@ -95,7 +95,70 @@ The important parameters here are:
 **NOTE:** The details page should contains configured *Image gallery* widget.
 
 ###Modify the Image gallery's list settings###
-The traditional way of using the *Image gallery* in the page editor allows us to use the widget's designer to modify the widget's model. Here we can achieve the same effect by passing a view model with the settings to the *ImageGalleryController*'s *RelatedData* action.  
+The traditional way of using the *Image gallery* in the page editor allows us to use the widget's designer to modify the widget's model. Here we can achieve the same effect by passing a view model with the settings to the *ImageGalleryController*'s *RelatedData* action method. These are the same setting described in the section *Model settings* of the article [MVC Image gallery widget](https://github.com/Sitefinity/feather/wiki/MVC-Image-gallery-widget).
+
 The code bellow demonstrates how to achieve this scenario:
 ```
+@*Start images field*@
+@Html.Action("RelatedData",
+    "ImageGallery",
+    new {relatedItem = Model.Item.DataItem,
+    relatedDataViewModel = new RelatedDataViewModel()
+    {
+        RelatedItemType = "Telerik.Sitefinity.DynamicTypes.Model.TestModule.Testtype",
+        RelatedFieldName= "images",
+        RelationTypeToDisplay = "Child"
+    },
+    settingsViewModel = new ImageGallerySettingsViewModel()
+    {
+  	EnableSocialSharing = true,
+  	ItemsPerPage = 2,
+  	ListCssClass = "sf-related-images",
+  	SerializedThumbnailSizeModel = @"{""thumbnail"":{""url"":null,""name"":""thumb80""},""displayMode"":""Thumbnail"",""customSize"":null}"
+    }})
+@*End images field*@
 ```
+The *settingsViewModel* parameter is used for passing the view model.
+The view model classes are available in Feather:  
+
+####ContentListSettingsViewModel####
+This is the base view model class for passing settings to the controller. It contains the following properties:
+
+* *DisplayMode*  
+The value that determines how the list will be displayed:
+	* *Paging*  
+    This is the default option.
+	* *Limit*
+	* *All*
+
+* *EnableSocialSharing*  
+To enable users to share your content in Facebook, Google+, Twitter, and so on, set the value of this property to **True**. By default, the value is **False**.  
+  **NOTE**: The way your content is shared also depends on the settings that you applied in [Basic settings](http://www.sitefinity.com/documentation/documentationarticles/user-guide/basic-settings/social-sharing).
+
+* *FilterExpression*  
+Filters images based on an additional filter expression.
+
+* *ItemsPerPage*  
+Defines the number of images per page when paging is enabled. The default value is **20**.
+
+* *ListCssClass*  
+Gets and sets additional CSS classes to the list view.
+
+* *SelectionMode*  
+Gets the option that you have chosen for images under *Narrow selection by...* in the *Content* tab. The possible values are:
+
+	* *AllItems*  
+    This is the default option.
+	* *FilteredItems*
+
+* *SerializedAdditionalFilters*  
+In case images are filtered based on a date, tags, or categories, the IDs of the selected filter criterions are serialized and populated in that field. 
+
+* *SortExpression*  
+Adds additional sorting expression for the images. The default value is **PublicationDate DESC**. 
+
+* *SerializedThumbnailSizeModel*  
+Contains serialized settings for size of the thumbnails. Specified size is used in the frontend of the *Image Gallery* widget when displayed in List mode.
+
+* *SerializedImageSizeModel*  
+Contains serialized settings for size of the image. Specified size is used in the frontend of the *Image Gallery* widget when displayed in Details mode.
