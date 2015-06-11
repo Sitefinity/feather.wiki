@@ -1,9 +1,9 @@
-This tutorial demonstrates how to add a feed selector in a designer's view. For more information on Feeds, see [Publishing system: Feeds](http://docs.sitefinity.com/publishing-system-feeds). For more information on selectors in MVC, see principles of [using a content selector](https://github.com/Sitefinity/feather/wiki/Use-a-single-content-item-selector).
+This tutorial demonstrates how to add a feed selector in a designer's view. For more information on feeds, see [Publishing system: Feeds](http://docs.sitefinity.com/publishing-system-feeds). For more information on selectors in MVC, see principles of [using a content selector](https://github.com/Sitefinity/feather/wiki/Use-a-single-content-item-selector).
 
 ![Image title](Documentation/Images/feedSelector.JPG)
 
 ###  Prerequisites
-You have created at least one feed. For more information, see [Create feeds](http://docs.sitefinity.com/create-feeds)
+You have created at least one feed. For more information, see [Create feeds](http://docs.sitefinity.com/create-feeds).
 
 ### Adding a feed selector
 
