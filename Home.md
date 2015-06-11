@@ -148,6 +148,7 @@
 <a href="Use-a-blog-post-selector">Use a blog post selector</a><br> 
 <a href="Use-a-file-url-selector">Use a file url selector</a><br> 
 <a href="Use-a-user-selector">Use a user selector</a><br> 
+<a href="Use-a-feed-selector">Use a feed selector</a><br> 
 <a href="List-of-selectors-scripts">List of selectors scripts</a>  </p>
 </blockquote>
 </td>
