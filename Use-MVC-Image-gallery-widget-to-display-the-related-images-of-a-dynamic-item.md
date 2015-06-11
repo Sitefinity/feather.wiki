@@ -73,20 +73,20 @@ After you have droped the second *Image gallery* in the page editor, you have to
 ####Show the image's details on existing page####
 To configure the *Image gallery* to use an existing page, modify the *Html.Action* call to be similar as the one below:
 ```
-@*Start images field*@
+@*Start MyRelatedImages field*@
 @Html.Action("RelatedData",
     "ImageGallery",
     new {relatedItem = Model.Item.DataItem,
     relatedDataViewModel = new RelatedDataViewModel()
     {
-        RelatedItemType = "Telerik.Sitefinity.DynamicTypes.Model.TestModule.Testtype",
-        RelatedFieldName= "images",
+        RelatedItemType = "Telerik.Sitefinity.DynamicTypes.Model.MyModule.MyType",
+        RelatedFieldName= "MyRelatedImages",
         RelationTypeToDisplay = "Child"
     },
     templateName = "ImageGallery",
     detailPageId = new Guid("c932d7ac-1b58-68c8-81c1-ff00009bcc4f"),
     openInSamePage = false})
-@*End images field*@
+@*End MyRelatedImages field*@
 ```
 The important parameters here are:
 * *detailPageId* - the *Id* of the page you want to display the image's details
@@ -99,24 +99,24 @@ The traditional way of using the *Image gallery* in the page editor allows us to
 
 The code bellow demonstrates how to achieve this scenario:
 ```
-@*Start images field*@
+@*Start MyRelatedImages field*@
 @Html.Action("RelatedData",
     "ImageGallery",
     new {relatedItem = Model.Item.DataItem,
     relatedDataViewModel = new RelatedDataViewModel()
     {
-        RelatedItemType = "Telerik.Sitefinity.DynamicTypes.Model.TestModule.Testtype",
-        RelatedFieldName= "images",
+        RelatedItemType = "Telerik.Sitefinity.DynamicTypes.Model.MyModule.MyType",
+        RelatedFieldName= "MyRelatedImages",
         RelationTypeToDisplay = "Child"
     },
     settingsViewModel = new ImageGallerySettingsViewModel()
     {
   	EnableSocialSharing = true,
-  	ItemsPerPage = 2,
+  	ItemsPerPage = 10,
   	ListCssClass = "sf-related-images",
   	SerializedThumbnailSizeModel = @"{""thumbnail"":{""url"":null,""name"":""thumb80""},""displayMode"":""Thumbnail"",""customSize"":null}"
     }})
-@*End images field*@
+@*End MyRelatedImages field*@
 ```
 The *settingsViewModel* parameter is used for passing the view model.
 The view model classes are available in Feather:  
@@ -155,10 +155,14 @@ Gets the option that you have chosen for images under *Narrow selection by...* i
 In case images are filtered based on a date, tags, or categories, the IDs of the selected filter criterions are serialized and populated in that field. 
 
 * *SortExpression*  
-Adds additional sorting expression for the images. The default value is **PublicationDate DESC**. 
+Adds additional sorting expression for the images.
 
+####ImageGallerySettingsViewModel####
+Specifically for the *Image gallery* you can use this class that inherits from *ContentListSettingsViewModel* and adds the additional property:
 * *SerializedThumbnailSizeModel*  
 Contains serialized settings for size of the thumbnails. Specified size is used in the frontend of the *Image Gallery* widget when displayed in List mode.
 
-* *SerializedImageSizeModel*  
-Contains serialized settings for size of the image. Specified size is used in the frontend of the *Image Gallery* widget when displayed in Details mode.
+**NOTE:** You have to add the namespace of the class in the *Dynamic widget*'s details template:  
+```
+@using Telerik.Sitefinity.Frontend.Media.Mvc.Models.ImageGallery;
+```
