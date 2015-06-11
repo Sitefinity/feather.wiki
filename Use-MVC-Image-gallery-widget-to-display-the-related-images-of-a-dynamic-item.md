@@ -33,11 +33,11 @@ The following code shows how the *Image gallery* widget is rendered:
         }})
 @*End MyRelatedImages field*@
 ```  
-We are using the ASP.NET MVC's helper method *Html.Action* to render the *RelatedData* action of the *ImageGalleryController*. To modify the model of the *Image gallery* we have to pass the desired settings as a params to the *Html.Action* method.
+We are using the ASP.NET MVC's helper method *Html.Action* to render the *RelatedData* action of the *ImageGalleryController*. To modify the model of the *Image gallery* we have to pass the desired settings as a parameters to the *Html.Action* method.
 
 ###Chage the list template of the Image gallery###
 To change the default *OverlayGallery* template, add a new parameter *templateName* to the *Html.Action*.  
-You can choose of the following values:
+You can choose one of the following values:
 * *ImageGallery*  
 * *OverlayGallery*  
 * *SimpleList*  
@@ -61,10 +61,10 @@ Here is an example how to declare the parameter:
 ```
 
 ###Change the related image's details page###
-If you set a list template for the *Image gallery* widget that requires redirecting to another page to show the image's details, you will have to specify the *Id* of the page.  
+If you set a list template that requires redirection to another page to show the image's details, you will have to perform one of the following procedures.  
 
 ####Show the image's details on auto-generated page####
-To achieve this scenario you will have to drag and drop another *Image gallery* widget in the page using the Sitefinity's page editor. This is required because the rendered in the details template *Image gallery* is not part of the Sitefinity's MVC lifecycle and it is not aware that it have to render its *Details* action too.  
+To achieve this scenario you will have to drag and drop another *Image gallery* widget in the page using the Sitefinity's page editor. This is required because the *Image gallery* that is rendered in the details template is not part of the Sitefinity's MVC lifecycle and it is not aware that it have to render its *Details* action too.  
 
 For more information how to configure the *Image gallery*, see [MVC Image gallery widget](https://github.com/Sitefinity/feather/wiki/MVC-Image-gallery-widget).
 
@@ -118,7 +118,7 @@ The code bellow demonstrates how to achieve this scenario:
     }})
 @*End MyRelatedImages field*@
 ```
-The *settingsViewModel* parameter is used for passing the view model.
+The *settingsViewModel* parameter is used for passing the view model.  
 The view model classes are available in Feather:  
 
 ####ContentListSettingsViewModel####
@@ -158,9 +158,9 @@ In case images are filtered based on a date, tags, or categories, the IDs of the
 Adds additional sorting expression for the images.
 
 ####ImageGallerySettingsViewModel####
-Specifically for the *Image gallery* you can use this class that inherits from *ContentListSettingsViewModel* and adds the additional property:
+Specifically for the *Image gallery* you can use this class that inherits from *ContentListSettingsViewModel* and adds the property:
 * *SerializedThumbnailSizeModel*  
-Contains serialized settings for size of the thumbnails. Specified size is used in the frontend of the *Image Gallery* widget when displayed in List mode. The value of this property should be JSON serialized object of type *Telerik.Sitefinity.Frontend.Media.Mvc.Models.Image.ImageSizeModel*.
+Contains serialized settings for size of the thumbnails. Specified size is used in the frontend of the *Image Gallery* widget when displayed in List mode. The value of this property should be a JSON serialized object of type *Telerik.Sitefinity.Frontend.Media.Mvc.Models.Image.ImageSizeModel*.
 
 **NOTE:** You have to add the namespace of the class in the *Dynamic widget*'s details template:  
 ```
