@@ -9,7 +9,7 @@ In this article we will demonstrate how to generate a detail template for the *M
 5. In the field *Display selected items on the frontend using...* select *Custom* from the dropdown.  
 6. In the *Type or Virtual path of the custom widget* textbox enter the full type name of the *Image gallery controller*:  
     ```
-Telerik.Sitefinity.Frontend.Media.Mvc.Controllers.ImageGalleryController
+Telerik.Sitefinity.Frontend.Media.Mvc.Controllers.ImageGalleryController, Telerik.Sitefinity.Frontend.Media
     ```
 7. Click *Done*.
 8. Click *Finish* and in the displayed dialog check the option *Update widget templates as well*.  
