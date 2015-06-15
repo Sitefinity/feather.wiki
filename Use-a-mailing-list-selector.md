@@ -1,6 +1,6 @@
 This tutorial demonstrates how to add a mailing list selector in a designer's view. For more information on Mailing lists in Sitefinity, see [Mailing lists](http://docs.sitefinity.com/mailing-lists). For more information on selectors in MVC, see principles of [using a content selector](https://github.com/Sitefinity/feather/wiki/Use-a-single-content-item-selector).
 
-![Image title](Documentation/Images/mailingListSelector.JPG)
+![Image title](Documentation/Images/mailingListSelector.png)
 
 ###  Prerequisites
 You must have at least one mailing list created in order to use the selector. For more information, see [Create mailing lists](http://docs.sitefinity.com/create-mailing-lists).
