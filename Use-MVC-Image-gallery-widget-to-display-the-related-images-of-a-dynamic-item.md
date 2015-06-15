@@ -111,7 +111,7 @@ The code bellow demonstrates how to achieve this scenario:
     },
     settingsViewModel = new Telerik.Sitefinity.Frontend.Media.Mvc.Models.ImageGallery.ImageGallerySettingsViewModel()
     {
-  	EnableSocialSharing = true,
+  	      EnableSocialSharing = true,
   	ItemsPerPage = 10,
   	ListCssClass = "sf-related-images",
   	SerializedThumbnailSizeModel = @"{""thumbnail"":{""url"":null,""name"":""thumb80""},""displayMode"":""Thumbnail"",""customSize"":null}"
