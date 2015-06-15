@@ -110,6 +110,7 @@
 [Use a file url selector](Use-a-file-url-selector)  
 [Use a user selector](Use-a-user-selector)   
 [Use a feed selector](Use-a-feed-selector)   
+[Use a mailing list selector](Use-a-mailing-list-selector)   
 [List of selectors scripts](List-of-selectors-scripts)  
 
 **Use Custom Directives**  
