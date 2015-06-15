@@ -109,7 +109,7 @@ The code bellow demonstrates how to achieve this scenario:
         RelatedFieldName= "MyRelatedImages",
         RelationTypeToDisplay = "Child"
     },
-    settingsViewModel = new ImageGallerySettingsViewModel()
+    settingsViewModel = new Telerik.Sitefinity.Frontend.Media.Mvc.Models.ImageGallery.ImageGallerySettingsViewModel()
     {
   	EnableSocialSharing = true,
   	ItemsPerPage = 10,
