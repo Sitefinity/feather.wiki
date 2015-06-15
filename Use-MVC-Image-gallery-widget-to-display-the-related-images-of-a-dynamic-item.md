@@ -126,10 +126,10 @@ This is the base view model class for passing settings to the controller. It con
 
 * *DisplayMode*  
 The value that determines how the list will be displayed:
-	* *Paging*  
+	* * Telerik.Sitefinity.Frontend.Mvc.Models.ListDisplayMode.Paging*  
     This is the default option.
-	* *Limit*
-	* *All*
+	* * Telerik.Sitefinity.Frontend.Mvc.Models.ListDisplayMode.Limit*
+	* * Telerik.Sitefinity.Frontend.Mvc.Models.ListDisplayMode.All*
 
 * *EnableSocialSharing*  
 To enable users to share your content in Facebook, Google+, Twitter, and so on, set the value of this property to **True**. By default, the value is **False**.  
