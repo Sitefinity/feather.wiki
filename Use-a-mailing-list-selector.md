@@ -3,7 +3,7 @@ This tutorial demonstrates how to add a mailing list selector in a designer's vi
 ![Image title](Documentation/Images/mailingListSelector.JPG)
 
 ###  Prerequisites
-You must have at least one mailing list created in order to use the selector. For more information, see [Create mailing lists](http://docs.sitefinity.com/create-mailing-lists)
+You must have at least one mailing list created in order to use the selector. For more information, see [Create mailing lists](http://docs.sitefinity.com/create-mailing-lists).
 
 ### Adding a mailing list selector
 
