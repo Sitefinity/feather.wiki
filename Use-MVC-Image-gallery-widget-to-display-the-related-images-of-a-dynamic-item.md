@@ -147,9 +147,9 @@ Gets and sets additional CSS classes to the list view.
 * *SelectionMode*  
 Gets the option that you have chosen for images under *Narrow selection by...* in the *Content* tab. The possible values are:
 
-	* *AllItems*  
+	* *Telerik.Sitefinity.Frontend.Mvc.Models.SelectionMode.AllItems*  
     This is the default option.
-	* *FilteredItems*
+	* *Telerik.Sitefinity.Frontend.Mvc.Models.SelectionMode.FilteredItems*
 
 * *SerializedAdditionalFilters*  
 In case images are filtered based on a date, tags, or categories, the IDs of the selected filter criterions are serialized and populated in that field. 
