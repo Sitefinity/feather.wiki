@@ -21,7 +21,12 @@ Since Feather is released weekly, the version shipped with Sitefinity that you j
 1. Open your Sitefinity project in Visual Studio
 2. Right-click SitefinityWebApp -> Manage Nuget Packages.. -> Sitefinity Nuget Repository
 3. Install package **Telerik.Sitefinity.Feather**
-4. Build your project
+
+##### 2.3 Update Assembly Info
+1. Open the AssemblyInfo.cs file and add the following code line (If it doesn't already exist):
+using Telerik.Sitefinity.Frontend.Mvc.Infrastructure.Controllers.Attributes;
+[assembly: ControllerContainer] 
+2. Build your project
 
 ### 3 Verify the installation
 1. Go to **Pages** in Sitefinity backend and click "Create a page".
