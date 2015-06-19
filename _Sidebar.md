@@ -39,6 +39,7 @@
 [Categories](MVC-Categories-Widget)  
 [Feed](MVC-Feed-widget)   
 [Subscribe form](MVC-Subscribe-form-widget)
+[Unsubscribe form](MVC-Unsubscribe-Form-Widget)
 
 **Customize Stock Widgets**  
 [Change widget templates](Change-MVC-widget-templates)  
