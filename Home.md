@@ -39,7 +39,8 @@
 <a href="wiki/Embed-code-widget">Embed code</a><br>
 <a href="wiki/MVC-Tags-widget">Tags</a><br>
 <a href="wiki/MVC-Categories-Widget">Categories</a><br>
-<a href="wiki/MVC-Feed-Widget">Feed</a>
+<a href="wiki/MVC-Feed-Widget">Feed</a><br/>
+<a href="wiki/MVC-Subscribe-form-widget">Subscribe form</a>
 
 </p>
 </blockquote>
