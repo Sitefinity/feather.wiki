@@ -40,7 +40,8 @@
 <a href="wiki/MVC-Tags-widget">Tags</a><br>
 <a href="wiki/MVC-Categories-Widget">Categories</a><br>
 <a href="wiki/MVC-Feed-Widget">Feed</a><br/>
-<a href="wiki/MVC-Subscribe-form-widget">Subscribe form</a>
+<a href="wiki/MVC-Subscribe-form-widget">Subscribe form</a><br/>
+<a href="wiki/MVC-Unsubscribe-Form-Widget">Unsubscribe form</a>
 
 </p>
 </blockquote>
