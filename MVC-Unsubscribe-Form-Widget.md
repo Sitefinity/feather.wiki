@@ -8,12 +8,12 @@ After you have dragged the *Unsubscribe form* widget on your page you must confi
     The _Unsubscribe_ window appears.
 2. Select _Unsubscribe by_ option:
   * Link (included in newsletter)  
-![Image title](Documentation/Images/unsunscribeLinkOption.png)
+![Image title](Documentation/Images/unsunscribeLinkOption.jpg)
      1. In the text editor, enter the text displayed when a user unsubscribes from an email campaign.
      2. Use _Insert dynamic data_ in the text dropdown box to insert different placeholders in your email campaign, such as the name and the email of the subscriber or different properties of the mailing list.  
    For example, your message can start like this _Dear {|Subscriber.FirstName|}, you have successfully unsubscribed from our monthly newsletter_. The message can appear like this: _Dear John, you have successfully unsubscribed from our monthly newsletter_.
   * Email address   
-![Image title](Documentation/Images/unsunscribeEmailOption.png)
+![Image title](Documentation/Images/unsunscribeEmailOption.jpg)
      1. Select the mailing list from which the user will be unsubsribed by clicking *Select* button.  
     From the list of mailing lists that appears, select one mailing list and click *Done selecting*.
      2. Select option for *When the form is successfully submitted...*:   
