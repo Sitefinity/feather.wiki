@@ -4,7 +4,7 @@ The advantages of using the IoC design pattern are the following:
 
 * Reduces class coupling
 
-* Increases code reusing
+* Increases code reuse
 
 * Improves code maintainability
 
