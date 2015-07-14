@@ -198,7 +198,7 @@
 <p><strong>Samples</strong><br>
 <blockquote>
 <a href="Create-a-MVC-List-widget">Create a MVC List widget</a><br>
-<a href="DevMagazine-site-overview">Complete website</a>  </p>
+<a href="DevMagazine-site-overview">Complete website</a>  </p> <br>
 <a href="Create-the-attribute-routed-Books-widget">Create the attribute routed Books widget</a>
 </blockquote>
 </td>
