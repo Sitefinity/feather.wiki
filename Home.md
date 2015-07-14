@@ -103,6 +103,7 @@
 <a href="How-to-implement-action-that-filters-by-category-or-tag">Filter by category or tag</a><br>
 <a href="Helper-methods-for-getting-localized-data">Get localized data</a><br>
 <a href="Helper-methods-for-enabling-the-Inline-Editing-feature">Enable Inline Editing</a>  </p>
+<a href="Create-the-attribute-routed-Books-widget">Create the attribute routed Books widget</a>
 </blockquote>
 </td>
 
