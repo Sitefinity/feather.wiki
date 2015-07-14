@@ -190,6 +190,7 @@
 <a href="Retrieve-the-URL-reference-to-an-embedded-resource">Retrieve the URL reference to an embedded resource</a><br>
 <a href="Localize-labels-of-client-components">Localize labels of client components</a><br>
 <a href="wiki/Enable-new-designers-in-widgets-created-with-Thunder">Enable new designers in widgets created with Thunder</a><br>
+<a href="Use-relative-routes-API">Use relative routes API</a><br>
 </blockquote>
 </p>
 </td>
