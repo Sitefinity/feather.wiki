@@ -1,10 +1,6 @@
-If you upgrade to the latest version of Feather, you need to install Feather from the Sitefinity's public package repository.
-## Add a custom nuget feed in VisualStudio
-1. In VS open Tools -> Options -> NuGet Package Manager -> Package Sources
-2. Add new package source: Name: Sitefinity NuGet Repository | Source: http://nuget.sitefinity.com/nuget
+# Page moved
 
-##Install Feather Nuget package
-1. Open your Sitefinity project in Visual Studio
-2. Right-click SitefinityWebApp -> Manage Nuget Packages.. -> Sitefinity Nuget Repository
-3. Install package **Telerik.Sitefinity.Feather**
-4. Build your project
+This article has been moved to the official Sitefinity documentation portal at the following URL:  
+http://docs.sitefinity.com/install-feather-as-a-nuget-package
+
+Please visit the [Feather section](http://docs.sitefinity.com/feather) in the portal for full documentation about Feather framework.

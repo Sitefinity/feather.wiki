@@ -1,5 +1,6 @@
-_This page is for internal use, it collects link to pages not linked from anywhere else in the wiki._
+# Page moved
 
-[[Client-API-Reference]]  
-[[Constructor-dependency-injection-for-controller-using-Ninject]]  
-[[How-to-use-resource-from-a-package]] - Needs revirion
+This article has been moved to the official Sitefinity documentation portal at the following URL:  
+http://docs.sitefinity.com/orphaned-pages
+
+Please visit the [Feather section](http://docs.sitefinity.com/feather) in the portal for full documentation about Feather framework.

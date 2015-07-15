@@ -1,8 +1,6 @@
-**[[Work with widget templates]]**  
-How to use Feather widgets, how to edit and create new widget templates.  
+# Page moved
 
-**[[Use a framework package]]**  
-What are Feather packages, how to use them and how to create new packages.  
+This article has been moved to the official Sitefinity documentation portal at the following URL:  
+http://docs.sitefinity.com/frontend-development
 
-**[[Frameworks integration]]**  
-How Bootstrap, Foundation and Semantic UI are integrated with Feather.  
+Please visit the [Feather section](http://docs.sitefinity.com/feather) in the portal for full documentation about Feather framework.

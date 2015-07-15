@@ -1,49 +1,6 @@
-This tutorial demonstrates how to add a user selector in a designer's view. For more information on Users in Sitefinity, see [Users](http://docs.sitefinity.com/overview-users). For more information on selectors in MVC, see principles of [using a content selector](https://github.com/Sitefinity/feather/wiki/Use-a-single-content-item-selector).
+# Page moved
 
-###  Prerequisites
-You must have at least one user created in order to use the selector. For more information, see [Create and delete users](http://docs.sitefinity.com/administration-create-and-delete-users).
+This article has been moved to the official Sitefinity documentation portal at the following URL:  
+http://docs.sitefinity.com/use-a-user-selector
 
-### Adding a user selector
-
-1. In your **DesignerView._YourView_.json** file you have to add a **scripts** array. The content of the file should be similar to:
-
-    ```json
-{
-  "priority": 1,
-  "components" : ["sf-user-selector"]
-}
-    ```
-
-**NOTE**: For more information on the scripts that you must load, see [List of selectors scripts](https://github.com/Sitefinity/feather/wiki/List-of-selectors-scripts).
-
-2. In your designerview-_yourview_.js place the following snippet right before the definition of your custom view controller:
-
-    ```js
-var designerModule = angular.module('designer');
-angular.module('designer').requires.push('sfSelectors');
-    ```
-3. In your **DesignerView._YourView_.cshtml** place the following tag somewhere in the html:
-
-    ```html
-<sf-list-selector sf-user-selector sf-selected-item="selectedItem" sf-selected-item-id="selectedId" sf-provider="provider"/>
-    ```
-
-You can use the attributes **sf-selected-item** and **sf-selected-item-id** to access the selected value. The values of the attributes are scope properties that you must have added in your widgets controller:
-
- <pre lang="c#"><code>
-public object SelectedItem
-        {
-            get;
-            set;
-        }
-
-public string SelectedId
-        {
-            get;
-            set;
-        }
-</code></pre>
-
-If multiple selection of items is enabled, you must use  **sf-selected-items** and **sf-selected-ids**. For more information on multiple selection of items, see [Using a multiple items selector](https://github.com/Sitefinity/feather/wiki/Use-a-multiple-content-item-selector).
-
-Use the **sf-provider** attribute to select with which provider you want to work. The attribute value must be a property in your scope that contains the name of the provider.
+Please visit the [Feather section](http://docs.sitefinity.com/feather) in the portal for full documentation about Feather framework.

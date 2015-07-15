@@ -1,6 +1,6 @@
-Since version 7.3 of Sitefinity, Feather is part of the Sitefinity modules. Follow the steps below to install it.
+# Page moved
 
-1. Go to Administration -> Modules & Services.
-2. Find **Feather** module, click its actions link and then click **Install**.
+This article has been moved to the official Sitefinity documentation portal at the following URL:  
+http://docs.sitefinity.com/activate-feather-module
 
-**NOTE:** Since Feather is released weekly, the version shipped with Sitefinity that you just activated is already out of date. If you want the latest one, you can [install it as a Nuget package](Install-Feather-as-a-Nuget-Package).
+Please visit the [Feather section](http://docs.sitefinity.com/feather) in the portal for full documentation about Feather framework.

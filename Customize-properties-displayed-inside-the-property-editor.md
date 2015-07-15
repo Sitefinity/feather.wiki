@@ -1,32 +1,6 @@
-When you create a new Mvc widget Feather will automatically add a property editor for it. This way you can easy modify its property values while editing a page.
+# Page moved
 
-Feather creates this property editor for you based on the public properties that you have in your widget controller. 
-Still you can customize how Feather displays the properties in the editor by using the following attributes depending on your preferences:
+This article has been moved to the official Sitefinity documentation portal at the following URL:  
+http://docs.sitefinity.com/customize-properties-displayed-inside-the-property-editor
 
-•	BrowsableAttribute
-
-If you add this attribute to a property of the widget it won’t be displayed in the property editor:
-
-```CSharp
-[Browsable(false)]
-IList<NodeViewModel> Nodes { get; }
-```
-
-•	DisplayNameAttribute
-
-If you add this attribute to a property of the widget its title will be displayed according to the specified value:
-
-```CSharp
-[DisplayName("Css class")]
-string CssClass { set; get; } 
-```
-
-•	TypeConverterAttribute
-
-You can add this attribute to a property to specify whether a complex property should be displayed in depth. For example if you add this attribute to a model property it will be displayed like this: 
-
-```CSharp
-[TypeConverter(typeof(ExpandableObjectConverter))]
-public INavigationModel Model { set; get; }
-```
-![expandable property](Documentation/Images/DesignerFirstLevel.png)![child properties](Documentation/Images/designerSecondLevel.png)
+Please visit the [Feather section](http://docs.sitefinity.com/feather) in the portal for full documentation about Feather framework.

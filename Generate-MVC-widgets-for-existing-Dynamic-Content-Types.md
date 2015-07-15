@@ -1,11 +1,6 @@
-When Feather module is activated it will start adding new MVC Dynamic Content Widget for every new Dynamic Content Type which you create. 
+# Page moved
 
-In some cases you may want to create MVC widget for some of the existing Dynamic Content Types in your application, or simply regenerate the existing widgets. To achieve this follow the tutorial:
+This article has been moved to the official Sitefinity documentation portal at the following URL:  
+http://docs.sitefinity.com/generate-mvc-widgets-for-existing-dynamic-content-types
 
-1. Download [DynamicModulesRegenerator.zip](Documentation/Files/DynamicModulesRegenerator.zip?raw=true)
-2. Extract the 3 files into the root directory of your web application
-3. Build the app
-4. Go to http://yourdomain:xxx/DynamicModulesRegenerator.aspx, which should look like this:
-
-  ![Update dynamic types](Documentation/Images/UpdateCTWidgets.png)
-5. Select for which content types you want to create/regenerate MVC dynamic content widget and press “Update selected types“ button. In case you want to create/regenerate MVC dynamic content widgets for all types click “Update all” button.
+Please visit the [Feather section](http://docs.sitefinity.com/feather) in the portal for full documentation about Feather framework.

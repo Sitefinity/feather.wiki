@@ -1,31 +1,6 @@
-You can show related data in the news widget following these steps:
+# Page moved
 
-## Add related data to the news items:
+This article has been moved to the official Sitefinity documentation portal at the following URL:  
+http://docs.sitefinity.com/add-related-data-to-news-widget
 
-1. Go to the backend of Sitefinity and navigate to the Content->News
-2. Add custom field named “_RelatedNews_” and set its type to “_Related data_” and its Data type to “_News_”
-3. Create a couple of news and set the “_RelatedNews_” field of any of the news to custom selection of the rest.
-
-## Display the related news:
-
-1. Create new template for the Detail view - Create file _Detail.DetailPageRelatedData.cshtml_ inside _SitefinityWebApp/Mvc/Views/News_ and copy into it the content of _Detail.DetailPage.cshtml_ . 
-For more details about creating new MVC widget template check [this article](https://github.com/Sitefinity/feather/wiki/Change-MVC-widget-templates)
-2. Add the following code at the bottom of the _Detail.DetailPageRelatedData.cshtml_
-
-```HTML
-@using Telerik.Sitefinity.RelatedData
-
-<div class="sfMultiRelatedItmsWrp">
-    <h2 class="sfrelatedItmTitle">Related news</h2>
-    <ul class="sfrelatedList sflist">
-       	@foreach (var relatedItem in Model.Item.Fields.RelatedNews)
-        {
-            <li class="sfrelatedListItem sflistitem">
-                @Html.ActionLink((string)relatedItem.Fields.Title, (string)relatedItem.Fields.ItemDefaultUrl)    
-            </li>
-        }
-    </ul>
-</div>
-```
-
-_instead of **RelatedNews** add the name of your related data field._
+Please visit the [Feather section](http://docs.sitefinity.com/feather) in the portal for full documentation about Feather framework.
