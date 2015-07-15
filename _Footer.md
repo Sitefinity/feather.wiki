@@ -1,1 +1,1 @@
-[Home](Home) | [Getting Started](getting-started) | [What's new](https://github.com/Sitefinity/feather/releases/latest)  | [Upgrade Instructions](upgrade-instructions) | [FAQ](FAQ)
+[Home](Home) | (https://github.com/Sitefinity/feather/releases/latest)  | [Upgrade Instructions](upgrade-instructions) | [FAQ](FAQ)
