@@ -1,6 +1,5 @@
-# Page moved
+# Page deleted
 
-This article has been moved to the official Sitefinity documentation portal at the following URL:  
-http://docs.sitefinity.com/orphaned-pages
+This article has been deleted as no longer relevant.
 
 Please visit the [Feather section](http://docs.sitefinity.com/feather) in the portal for full documentation about Feather framework.
