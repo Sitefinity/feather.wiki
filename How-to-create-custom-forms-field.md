@@ -15,7 +15,7 @@ If needed, save the solution file.
 8. Under folder *Views*, create a new folder and name it *YesNoField*.
 9. In the new project, you should reference the following assemblies:
 
-````
+```csharp
 System.Web
 System.Web.Helpers
 System.Web.Mvc
@@ -27,19 +27,17 @@ Telerik.Sitefinity.Model
 Telerik.Sitefinity.Mvc
 Telerik.Sitefinity.Frontend
 Telerik.Sitefinity.Frontend.Forms
-````
+```
 
 ## Create the custom model, the controller, and the view
 
 1. Under *MyFirstFormsField* class library, expand the *Properties*.
 2. Open *AssemblyInfo.cs* and insert the following:
 
-    ````
-
+    ```csharp
         using Telerik.Sitefinity.Frontend.Mvc.Infrastructure.Controllers.Attributes;
-
         [assembly: ControllerContainer]
-    ````
+    ```
     
 3. Create the custom model
 
@@ -53,7 +51,7 @@ Telerik.Sitefinity.Frontend.Forms
 
     b. Open *YesNoFieldModel.cs* file and paste the following code:
 
-    ````
+```csharp
 namespace MyFirstFormsField.Mvc.Models
 {
     public class YesNoFieldModel : FormFieldModel
@@ -98,7 +96,7 @@ namespace MyFirstFormsField.Mvc.Models
         private string noTitle;
     }
 }
-    ````
+```
         
 4. Create the controller
 
@@ -106,7 +104,7 @@ namespace MyFirstFormsField.Mvc.Models
 
     b. Open *YesNoFieldController.cs* file and paste the following code:
 
-    ````
+```csharp
 namespace MyFirstFormsField.Mvc.Controllers
 {
     [ControllerToolboxItem(Name = "MvcYesNo", Title = "Yes/No", Toolbox = FormsConstants.FormControlsToolboxName, SectionName = "Custom Fields")]
@@ -134,10 +132,9 @@ namespace MyFirstFormsField.Mvc.Controllers
         private YesNoFieldModel model;
     }
 }
-    ````
-
-        
-    For your convinience while creating new form fields your controller can inherit *FormFieldControllerBase<T>* . This way you will not have to implement any actions by yourself and your field will be compatible with the forms functionality in Sitefinity. The *FormFieldControllerBase<T>* provides two actions - *Write* and *Read* which will be invoked depending of the forms widget settings. If you want to implement some custom logic in these actions you can just override them.
+```
+     
+For your convenience while creating new form fields your controller can inherit *FormFieldControllerBase<T>* . This way you will not have to implement any actions by yourself and your field will be compatible with the forms functionality in Sitefinity. The *FormFieldControllerBase<T>* provides two actions - *Write* and *Read* which will be invoked depending of the forms widget settings. If you want to implement some custom logic in these actions you can just override them.
 
 5. Create the view
 
@@ -152,7 +149,7 @@ namespace MyFirstFormsField.Mvc.Controllers
 
     c. Open the file and paste the following code:
 
-    ````
+```csharp
 @model MyFirstFormsField.Mvc.Models.YesNoFieldModel
 
 <div>
@@ -164,7 +161,7 @@ namespace MyFirstFormsField.Mvc.Controllers
     <p>@Model.MetaField.Description</p>
 </div>
 
-    ````
+```
 
     #### View for field Read mode:
 
@@ -174,7 +171,7 @@ namespace MyFirstFormsField.Mvc.Controllers
 
     c. Open the file and paste the following code:
 
-    ````
+```csharp
 @model MyFirstFormsField.Mvc.Models.YesNoFieldModel
 
 <div>
@@ -182,7 +179,7 @@ namespace MyFirstFormsField.Mvc.Controllers
     <p>@Model.Value</p>
 </div>
 
-    ````
+```
 
 ## Register the field in Sitefinity
 
